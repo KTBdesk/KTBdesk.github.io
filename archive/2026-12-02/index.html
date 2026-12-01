@@ -1,0 +1,661 @@
+<title>KTB 데스크 · 2026-12-02</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b;
+    --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;
+    --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+    --sans:system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root{
+      --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+      --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+      --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+      --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}}
+  :root[data-theme="light"]{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b; --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;}
+  :root[data-theme="dark"]{
+    --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+    --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+    --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+    --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1400px;margin:0 auto;padding:26px 22px 46px}
+  section{margin-top:22px}
+  .sec-h{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:10px;margin:0 0 12px}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .sec-h .n{font-family:var(--mono);color:var(--ink3);font-weight:600}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
+  .mast h1{margin:0;font-size:24px;letter-spacing:-.01em;font-weight:800}
+  .mast h1 b{color:var(--gold)}
+  .mast .sub{color:var(--ink2);font-size:12.5px;margin-top:4px}
+  .upd{display:inline-block;margin-top:9px;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);background:var(--flat-bg);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 12px}
+  .upd b{color:var(--ink);font-weight:800}
+  .contact{margin-top:7px;font-size:11.5px;color:var(--ink2)}
+  .contact b{color:var(--ink);font-weight:600}
+  .contact a{color:var(--gold);text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  .contact .sep{color:var(--line);margin:0 8px}
+  .brand{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+  .brand .emblem{height:26px;width:auto;flex:none;display:block}
+  .brand .bn{font-size:14.5px;font-weight:800;letter-spacing:-.01em;color:#00857a}
+  .brand .bn .en{color:var(--ink3);font-weight:600;font-size:11.5px;margin-left:6px;letter-spacing:.01em}
+  @media (prefers-color-scheme:dark){.brand .bn{color:#2fb3a6}}
+  :root[data-theme="dark"] .brand .bn{color:#2fb3a6}
+  :root[data-theme="light"] .brand .bn{color:#00857a}
+  .lang{display:flex;gap:5px;justify-content:flex-end;margin-bottom:7px}
+  .lang a{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);text-decoration:none;padding:1px 7px;border:1px solid var(--line);border-radius:4px}
+  .lang a.on{color:var(--gold);border-color:var(--gold-soft)}
+  .histwrap{display:flex;justify-content:flex-end;align-items:center;gap:5px;margin-bottom:7px;font-size:11px;color:var(--ink3)}
+  .histwrap select{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--ink2);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:2px 5px;cursor:pointer}
+  .asof{text-align:right;font-size:11.5px;color:var(--ink2);line-height:1.7}
+  .asof .d{font-family:var(--mono);color:var(--ink);font-size:13px;font-weight:700}
+  .tag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:3px;padding:1px 6px}
+
+  .keys{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap}
+  .keychip{flex:1;min-width:150px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:9px 13px}
+  .keychip.hot{border-left-color:var(--down)}
+  .keychip .dd{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);letter-spacing:.03em}
+  .keychip.hot .dd{color:var(--down)}
+  .keychip .ev{font-size:13px;font-weight:600;margin-top:2px}
+  .keychip .dt{font-family:var(--mono);font-size:10.5px;color:var(--ink3);margin-top:1px}
+
+  .cal{columns:2;column-gap:16px}
+  @media(max-width:720px){.cal{columns:1}}
+  .cal .row{break-inside:avoid;display:flex;align-items:center;gap:9px;padding:5px 0;border-bottom:1px solid var(--line2);font-size:12.5px}
+  .cal .cd{font-family:var(--mono);font-weight:700;color:var(--ink);white-space:nowrap;font-size:12px}
+  .cal .cw{color:var(--ink3);font-size:11px}
+  .pill{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;white-space:nowrap}
+  .pill.auc{color:var(--auc);background:var(--auc-bg)} .pill.rate{color:var(--rate);background:var(--rate-bg)} .pill.cpi{color:var(--cpi);background:var(--cpi-bg)} .pill.fut{color:var(--long);background:var(--long-bg)}
+  .cal .ev{color:var(--ink2)}
+  .cal .row.today{background:var(--panel2);border-radius:5px;padding-left:6px;padding-right:6px}
+
+  .mc{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+  @media(max-width:820px){.mc{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .box p{margin:0 0 8px;font-size:13px;color:var(--ink2)} .box p:last-child{margin-bottom:0} .box p b{color:var(--ink)}
+  .ctable{width:100%;border-collapse:collapse;font-size:12.5px}
+  .ctable th,.ctable td{padding:5px 8px;text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line2)}
+  .ctable th{font-family:var(--sans);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .ctable td:first-child,.ctable th:first-child{text-align:left;font-weight:700;color:var(--ink)}
+  .ctable tr:last-child td{border-bottom:0}
+  .zbar{color:var(--short);font-weight:700} .hot{color:var(--down)} .cool{color:var(--up)}
+
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 13px 11px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .chd{display:flex;justify-content:space-between;align-items:baseline}
+  .chd .name{font-weight:800;font-size:16px}
+  .chd .name span{color:var(--ink3);font-weight:500;font-size:11px;margin-left:2px}
+  .chd .px{font-family:var(--mono);font-size:18px;font-weight:800}
+  .pxwrap{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15}
+  .pxsub{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--ink3);margin-top:1px}
+  .pxsub b{color:var(--gold)}
+  .chg{font-family:var(--mono);font-size:11.5px;font-weight:600}
+  .chg.u{color:var(--up)} .chg.d{color:var(--down)} .chg.f{color:var(--ink3)}
+
+  .bands{display:flex;flex-direction:column;gap:9px}
+  .bd .bl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;flex-wrap:wrap;gap:0 6px}
+  .bd .bl .k{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);font-weight:700}
+  .bd .bl .r{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--ink)}
+  .bd .bl .r .lo{color:var(--long)} .bd .bl .r .hi{color:var(--short)} .bd .bl .r .sep{color:var(--ink3);margin:0 3px}
+  .track{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--long) 22%,transparent),var(--panel2),color-mix(in srgb,var(--short) 22%,transparent));border:1px solid var(--line2)}
+  .dot{position:absolute;top:50%;width:11px;height:11px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--gold-soft)}
+
+  .pos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:9px;border-top:1px solid var(--line2)}
+  .badge{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+  .badge.long{color:var(--long);background:var(--long-bg)} .badge.short{color:var(--short);background:var(--short-bg)} .badge.flat{color:var(--flat);background:var(--flat-bg)}
+  .pos .act{font-size:11.5px;color:var(--ink);font-weight:600}
+  .pos .meta{flex-basis:100%;font-family:var(--mono);font-size:10px;color:var(--ink3);text-align:left;line-height:1.55}
+
+  .low{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.low{grid-template-columns:1fr}}
+  .flow table{width:100%;border-collapse:collapse;font-size:12px}
+  .flow th,.flow td{padding:6px 9px;text-align:right;font-family:var(--mono);border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+  .flow th{font-family:var(--sans);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .flow td:first-child,.flow th:first-child{text-align:left;color:var(--ink2)}
+  .flow tr:last-child td{border-bottom:0}
+  .flow .pl{color:var(--up)} .flow .mn{color:var(--down)}
+  .pv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .pv li{display:flex;gap:9px;font-size:12.5px;color:var(--ink2)}
+  .pv .t{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink);background:var(--panel2);border:1px solid var(--line2);border-radius:4px;padding:1px 6px;height:fit-content;white-space:nowrap;min-width:32px;text-align:center}
+  .pv b{color:var(--ink)}
+  .live{font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:#fff;background:var(--down);padding:1px 7px;border-radius:3px;vertical-align:middle}
+  @media(prefers-reduced-motion:no-preference){.live{animation:pulse 2.2s infinite}}
+  @keyframes pulse{50%{opacity:.45}}
+  .feed-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+  .feed-item{display:flex;gap:13px;padding:10px 15px;border-bottom:1px solid var(--line2)}
+  .feed-item:last-child{border-bottom:0}
+  .feed-item:first-child{background:color-mix(in srgb,var(--gold) 6%,transparent)}
+  .feed-item.urgent{background:color-mix(in srgb,var(--short) 12%,transparent)}
+  .ubadge{font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--down);padding:1px 5px;border-radius:3px;margin-right:5px;vertical-align:middle}
+  .feed-time{font-family:var(--mono);font-size:11px;color:var(--ink3);white-space:nowrap;min-width:104px;font-weight:600;padding-top:1px}
+  .feed-msg{font-size:13px;color:var(--ink);white-space:pre-wrap;line-height:1.55}
+  .feed-empty{padding:16px;color:var(--ink3);font-size:12.5px;text-align:center}
+  .foot{margin-top:20px;font-size:11px;color:var(--ink3);line-height:1.7;border-top:1px solid var(--line);padding-top:12px}
+  .foot b{color:var(--ink2)}
+  .cols{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:24px;align-items:start}
+  .colmain{min-width:0}
+  .colside{position:sticky;top:14px;align-self:start;min-width:0}
+  .colside section{margin-top:0}
+  .colside .feed-list{max-height:calc(100vh - 46px);overflow-y:auto;overscroll-behavior:contain}
+  .colside .feed-item{flex-direction:column;gap:4px;padding:11px 14px}
+  .colside .feed-time{min-width:0;font-size:10.5px}
+  .colside .feed-msg{font-size:12.5px;line-height:1.5}
+  .feed-body{flex:1;min-width:0}
+  .feed-msg.clip{max-height:16.5em;overflow:hidden;position:relative}
+  .feed-msg.clip:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.4em;background:linear-gradient(to bottom,transparent,var(--panel))}
+  .feed-item:first-child .feed-msg.clip:after{background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--gold) 6%,var(--panel)))}
+  .feed-more{margin-top:7px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--gold);background:none;border:1px solid var(--line);border-radius:4px;padding:3px 9px;cursor:pointer}
+  .feed-more:hover{border-color:var(--gold-soft)}
+  @media(max-width:1180px){.cols{grid-template-columns:1fr}.colside{position:static}.colside section{margin-top:22px}.colside .feed-list{max-height:none}.colside .feed-item{flex-direction:row;gap:13px}.colside .feed-time{min-width:104px;font-size:11px}.colside .feed-msg{font-size:13px}}
+  @media print{.cols{display:block}.colside{position:static}.colside section{margin-top:22px}.colside .feed-list{max-height:none;overflow:visible}.feed-msg.clip{max-height:none}.feed-msg.clip:after{display:none}.feed-more{display:none}}
+  /* fold */
+  section.fold>.sec-h{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+  section.fold>.sec-h::after{order:1}
+  section.fold>.sec-h .fold-t{order:2;font-family:var(--mono);font-size:10px;font-weight:600;color:var(--ink2);text-transform:none;letter-spacing:0;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card,transparent);white-space:nowrap}
+  section.fold.closed>.sec-h{margin-bottom:0}
+  section.fold.closed>.sec-h .fold-t{color:var(--gold);border-color:var(--gold)}
+  section.fold.closed>*:not(.sec-h){display:none}
+  @media print{section.fold.closed>*:not(.sec-h){display:block}section.fold>.sec-h .fold-t{display:none}}
+  /* trd */
+  .tcard .bands{gap:12px}
+  .trd{display:flex;flex-direction:column;gap:5px}
+  .trd .trh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .trd .tn{font-weight:800;font-size:13px;color:var(--ink)} .trd .tn span{color:var(--ink3);font-weight:500;font-size:10.5px;margin-left:3px}
+  .trd .tp{font-family:var(--mono);font-size:12.5px;font-weight:800;white-space:nowrap} .trd .tp.u{color:var(--up)} .trd .tp.d{color:var(--down)}
+  .trd .trl{font-family:var(--mono);font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums} .trd .trl b{color:var(--ink);font-size:13.5px} .trd .trl .arr{color:var(--ink3);margin:0 5px}
+  .trd .track{background:linear-gradient(90deg,color-mix(in srgb,var(--short) 22%,transparent),var(--panel2),color-mix(in srgb,var(--long) 22%,transparent))}
+  .trd .tick{position:absolute;top:-4px;width:2px;height:14px;border-radius:1px;background:var(--ink3);transform:translateX(-50%)}
+  .trd .trm{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-family:var(--mono);font-size:10px;color:var(--ink3);white-space:nowrap}
+  .trd .trm .ok{color:var(--up);font-weight:700;overflow:hidden;text-overflow:ellipsis}
+  /* v1110 */
+  .play{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:14px 16px 12px}
+  .play .pk{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .play .pv1{margin:5px 0 0;font-size:20px;line-height:1.38;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+  .play .pv1 em{font-style:normal;color:var(--gold);white-space:nowrap}
+  .play .psub{margin:6px 0 0;font-size:12.5px;color:var(--ink2)}
+  .plays{margin-top:12px}
+  .play{container-type:inline-size}
+  .ply{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,1.15fr) minmax(64px,auto);grid-template-areas:"rk ph lv pn" ". ws ws ws";gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
+  .ply .rk{grid-area:rk;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink3)}
+  .ply .ph{grid-area:ph;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px}
+  .ply .nm{font-size:14.5px;font-weight:800;color:var(--ink)}
+  .ply .sb{font-size:10.5px;color:var(--ink3)}
+  .ply .ws{grid-area:ws;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .ply .why{font-size:11.5px;line-height:1.45;color:var(--ink2);display:flex;gap:7px}
+  .ply .why b{flex:none;min-width:36px;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink3);padding-top:1px}
+  .ply .lv4{grid-area:lv;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .ply .lv4 span{display:flex;flex-direction:column;gap:1px;background:var(--panel2);border-radius:6px;padding:5px 6px;min-width:0}
+  .ply .lv4 i{font-style:normal;font-size:9.5px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ply .lv4 b{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.25}
+  .ply .pn{grid-area:pn;font-family:var(--mono);font-size:14px;font-weight:800;text-align:right;color:var(--ink2);white-space:nowrap}
+  .ply .pn.u{color:var(--up)} .ply .pn.d{color:var(--down)}
+  @container (max-width:700px){.ply{grid-template-columns:18px minmax(0,1fr) auto;grid-template-areas:"rk ph pn" "lv lv lv" "ws ws ws"}.ply .pn{font-size:13px}}
+  @container (max-width:420px){.ply .lv4{gap:4px}.ply .lv4 span{padding:4px 5px}.ply .lv4 b{font-size:11px}.ply .lv4 i{font-size:9px}.ply.minor .ws{display:none}.ply .nm{font-size:14px}}
+  .play.top{padding:12px 14px 4px}
+  .rgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .rg{background:var(--panel2);border-radius:8px;padding:8px 11px;display:flex;flex-direction:column;gap:1px;min-width:0}
+  .rg .rk2{font-size:10.5px;font-weight:700;color:var(--ink3);letter-spacing:.03em}
+  .rg .rv{font-family:var(--mono);font-size:19px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.3}
+  .rg .rv .lo{color:var(--long)} .rg .rv .hi{color:var(--short)} .rg .rv i{font-style:normal;font-weight:500;color:var(--ink3);margin:0 5px}
+  .rg .rs{font-family:var(--mono);font-size:10.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .rg .rs b{color:var(--gold)}
+  .rg.sm .rv{font-size:15px;line-height:1.65}
+  .p3h{margin:10px 0 5px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .p3r{display:grid;grid-template-columns:14px auto auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm lv pn";gap:3px 9px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2)}
+  .p3r .rk{grid-area:rk;font-family:var(--mono);font-size:12.5px;font-weight:800;color:var(--ink3)}
+  .p3r .badge{grid-area:bd} .p3r .nm{grid-area:nm;font-size:14px;font-weight:800;white-space:nowrap}
+  .p3r .lvt{grid-area:lv;min-width:0;font-size:12px;color:var(--ink2)} .p3r .lvt b{color:var(--ink);font-family:var(--mono);font-size:12px}
+  .p3r .pn{grid-area:pn;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink2);white-space:nowrap;text-align:right}
+  .p3r .pn.u{color:var(--up)} .p3r .pn.d{color:var(--down)}
+  @container (max-width:640px){.p3r{grid-template-columns:14px auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm pn" ". lv lv lv"}.p3r .nm{white-space:normal}}
+  @container (max-width:420px){.rgs{grid-template-columns:1fr 1fr;gap:6px}.rg{padding:7px 9px}.rg .rv{font-size:15px}.rg .rv i{margin:0 3px}.rg.sm .rv{font-size:13px}}
+  .play.dtl{margin-top:0;border-top:1px solid var(--line);padding-top:2px}
+  .play.dtl .ply:first-child{border-top:0}
+  .badge.obs{color:var(--ink2);background:var(--panel2)}
+  .dont{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:10px;border-top:1px solid var(--line2);font-size:11.5px}
+  .dont .dk{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--short)}
+  .dont .dx{color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  .dont .dx::before{content:"✕ ";color:var(--short);font-weight:700}
+  @media(max-width:560px){.play{padding:12px 12px 10px}.play .pv1{font-size:17px}}
+  .nums{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:12px}
+  .num{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-width:0}
+  .num .k{font-size:10px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .num .v{font-family:var(--mono);font-size:14.5px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap}
+  .num .c{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);white-space:nowrap}
+  .num .c.u{color:var(--up)} .num .c.d{color:var(--down)}
+  @media(max-width:1500px){.nums{grid-template-columns:repeat(5,minmax(0,1fr))}}
+  @media(max-width:560px){.nums{gap:5px}.num{padding:6px 6px}.num .v{font-size:12px}.num .c{font-size:10px}.num .k{font-size:9.5px}}
+  .play+.nums+.keys,.nums+.keys{margin-top:10px}
+  .keychip.hot{color:var(--ink)}
+  @media(max-width:560px){.mast .sub{display:none}.keychip{min-width:100%}}
+  .lad{display:flex;flex-direction:column}
+  .lr{display:grid;grid-template-columns:36px 1fr 1.35fr 50px;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line2);font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+  .lr:last-child{border-bottom:0}
+  .lr span{text-align:right} .lr span:first-child{text-align:left}
+  .lr.lh{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.05em;color:var(--ink3);padding-top:0}
+  .lr .lt{font-weight:800;color:var(--ink)}
+  .lr .la i{font-style:normal;font-size:10px;color:var(--ink3);margin-left:3px}
+  .lr .ld{font-weight:800;color:var(--up)}
+  .lr.near{background:var(--flat-bg);border-radius:5px;padding-left:6px;padding-right:6px;border-bottom-color:transparent}
+  .lr.near .ld{color:var(--gold)}
+  /* /v1110 */
+</style>
+
+<div class="wrap">
+  <div class="mast">
+    <div>
+      <h1>KTB 데스크</h1>
+      <div class="sub">일정 · 커브 괴리 · 레벨 밴드 &amp; 포지션 · 수급 · 리뷰/프리뷰</div>
+      <div class="upd">매일 <b>08:30~09:00</b> KST 업데이트 · 전일 뉴욕 19:30 종가 반영</div>
+    </div>
+    <div class="asof">
+      <div class="lang"><a class="on" href="index.html">KTB</a><a href="us.html">UST</a><a class="on" href="index.html">KO</a><a href="en.html">EN</a></div>
+      <div class="histwrap">📅 <select id="histsel" aria-label="지난 리포트"><option>지난 리포트</option></select></div>
+      <span class="tag">Desk Daily</span><br>
+      리포트 <span class="d">2026-12-02 (수)</span><br>
+      12-01 종가 기준
+    </div>
+  </div>
+
+  <div class="cols">
+  <div class="colmain">
+  <!--BODY-->
+  <section class="play top">
+    <div class="rgs">
+      <div class="rg"><span class="rk2">3년 선물 예상 밴드</span><span class="rv"><b class="lo">103.43</b><i>~</i><b class="hi">103.60</b></span><span class="rs">예상시초 <b>103.53</b> (−14틱)</span></div>
+      <div class="rg"><span class="rk2">10년 선물 예상 밴드</span><span class="rv"><b class="lo">108.47</b><i>~</i><b class="hi">109.33</b></span><span class="rs">예상시초 <b>109.02</b> (−43틱)</span></div>
+      <div class="rg sm"><span class="rk2">미 2Y 예상 밴드</span><span class="rv"><b class="lo">4.7937</b><i>~</i><b class="hi">4.9363</b></span><span class="rs">12/1 종가 4.849 · +8.9bp</span></div>
+      <div class="rg sm"><span class="rk2">미 10Y 예상 밴드</span><span class="rv"><b class="lo">5.006</b><i>~</i><b class="hi">5.1024</b></span><span class="rs">12/1 종가 5.067 · +11.0bp</span></div>
+    </div>
+    <div class="p3h">추천 포지션 · 12월 롤(12/15) 계절성 반영 — 2016~2025년</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">지금</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 4.85bp(11/24 종가) → 12/1 종가 5.60bp</b> · 12/1 하루 3.2bp 확대(2년 +8.9 · 5년 +12.1) · 250일 최저 2.4에서 반등 · 12월 롤 전 확대 7/10</span><span class="pn u">+0.75bp 이익</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">이익</span><span class="nm">3-10-30 버터 — 10년 매도</span><span class="lvt"><b>11/24 아침 추천 · −5.5 → 12/1 종가 −13.0</b> · 11/25 −0.5(250일 최고)에서 12.5bp 하락 · 12/1은 변화 없음 · 이익의 대부분은 10-30 축소(15.0 → 3.7) · 30년은 강세 입찰 시 매도</span><span class="pn u">+7.5bp 이익</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge obs">작게</span><span class="nm">선물 3-10 스티프너</span><span class="lvt"><b>11/24 아침 추천 · 18.7 → 12/1 종가 15.6</b> · 12/1 하루 1.3bp 축소 · 12월 들어서면서 스팁 전환 진행 판단 · 롤 뒤 연말까지 최근 6년 중 5번 확대 — 작게 두고 롤 전후 증액</span><span class="pn d">−3.1bp 손실</span></div>
+      <div class="p3r"><span class="rk">4</span><span class="badge obs">작게</span><span class="nm">현물 교체 26-5 → 25-4</span><span class="lvt"><b>11/24 아침 추천 · 1.1 → 12/1 종가 2.8bp</b> · 12/1 하루 0.3bp 확대 · <b>12/16 국고 바이백(0.2조) 대상에 매수 종목 25-4 포함</b> — 작게</span><span class="pn d">−1.7bp 손실</span></div>
+  </section>
+
+  <div class="nums">
+    <div class="num"><div class="k">국고 3년</div><div class="v">3.688</div><div class="c d">+1.3bp</div></div>
+    <div class="num"><div class="k">국고 10년</div><div class="v">3.855</div><div class="c d">+1.0bp</div></div>
+    <div class="num"><div class="k">국고 30년</div><div class="v">3.892</div><div class="c d">+0.7bp</div></div>
+    <div class="num"><div class="k">3선</div><div class="v">103.67</div><div class="c d">−5틱</div></div>
+    <div class="num"><div class="k">10선</div><div class="v">109.45</div><div class="c d">−4틱</div></div>
+    <div class="num"><div class="k">미 2Y</div><div class="v">4.849</div><div class="c d">+8.9bp</div></div>
+    <div class="num"><div class="k">미 10Y</div><div class="v">5.067</div><div class="c d">+11.0bp</div></div>
+    <div class="num"><div class="k">원달러</div><div class="v">1,326.1</div><div class="c f">+1.3</div></div>
+    <div class="num"><div class="k">WTI</div><div class="v">86.41</div><div class="c f">+4.87%</div></div>
+    <div class="num"><div class="k">코스피</div><div class="v">5,285</div><div class="c f">+1.21%</div></div>
+  </div>
+
+  <div class="keys">
+    <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>커브는 앞쪽 여지가 작고 드라이버는 뒤쪽 — 플랫 포지션은 이익실현이 유효, 12월 들어서면서 스팁 전환 진행(11/30 판단 유지).</b> 30년 입찰은 3.830~3.870에 강하게 낙찰 — 30년은 강세 입찰 시 매도. 미국은 금리가 오를 때 뒤쪽이 취약한 구간</div><div class="dt">오늘 3선 103.43~103.60 · 10선 108.47~109.33</div></div>
+    <div class="keychip hot"><div class="dd">12-01 한국</div><div class="ev">코스피 +1.21%(5,285) 속 전 구간 약보합 — <b>3년 3.688(+1.3) · 10년 3.855(+1.0) · 30년 3.892(+0.7)</b> · 3선 −5틱 · 10선 −4틱. 30년 26-8 0.6조 낙찰 3.830~3.870 · 외국인 3선 +2,334 · 10선 +1,833</div><div class="dt">3-10 16.7 · 10-30 3.7</div></div>
+    <div class="keychip"><div class="dd">오늘 · 밤사이 미국</div><div class="ev"><b>미 10년 5.067(+11.0)로 5% 상회 · 2년 4.849(+8.9)</b> — WTI 86.41(+4.87%)과 추가 인상 경계. 한-미 10년 −121.2(−10.0 · 60일 최저). 오늘 08:00 11월 소비자물가 · 통안 1년 0.6조 입찰(10:00~10:10)</div><div class="dt">12/4 미 고용 · 12/9 FOMC</div></div>
+  </div>
+
+  <section>
+    <h3 class="sec-h"><span class="n">01</span> 레벨 밴드 &amp; 낙찰 barrier</h3>
+    <div class="cards">
+
+      <div class="card">
+        <div class="chd"><div class="name">3년 <span>KTB Fut · 12월물</span></div><div class="pxwrap"><span class="px">103.67</span><span class="pxsub">예상시초 <b>103.53</b> <span style="color:var(--down)">(−14틱)</span></span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">데일리 예상 밴드</span><span class="r"><span class="lo">103.43</span><span class="sep">~</span><span class="hi">103.60</span></span></div>
+            <div class="track"><div class="dot" style="left:100%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">12/1 고저</span><span class="r"><span class="lo">103.60</span><span class="sep">~</span><span class="hi">103.75</span></span></div>
+            <div class="track"><div class="dot" style="left:46%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge obs">앞쪽은 여지가 작다</span><span class="act">고평 5.2틱 · 3.696%</span><span class="meta">12/1 103.60~103.75(시가 103.72 · 15틱) · 저가는 12/1 예상 밴드 하단 103.60 · 3년 3.688은 11/9 낙찰 3.650 +3.8bp<br>외국인 +2,334(290,910 · 6개월 최대) · 증권 −3,339(−236,885 · 6개월 최저) · 미결제 −265</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">10년 <span>KTB Fut · 12월물</span></div><div class="pxwrap"><span class="px">109.45</span><span class="pxsub">예상시초 <b>109.02</b> <span style="color:var(--down)">(−43틱)</span></span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">데일리 예상 밴드</span><span class="r"><span class="lo">108.47</span><span class="sep">~</span><span class="hi">109.33</span></span></div>
+            <div class="track"><div class="dot" style="left:100%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">12/1 고저</span><span class="r"><span class="lo">109.27</span><span class="sep">~</span><span class="hi">109.78</span></span></div>
+            <div class="track"><div class="dot" style="left:35%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge obs">드라이버는 뒤쪽</span><span class="act">고평 6.6틱 · 3.852%</span><span class="meta">12/1 109.27~109.78(시가 109.61 · 51틱) · 12/1 예상 밴드(109.05~109.91) 안 · 10년 3.855는 11/16 낙찰 3.985 −13.0bp<br>외국인 +1,833(130,215 · 6개월 최대) · 증권 −1,857(−71,710 · 6개월 최저) · 미결제 −1,399 · 한-미 10년 −121.2bp</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">낙찰 barrier <span>현재 금리 − 최근 낙찰</span></div></div>
+        <div class="lad">
+          <div class="lr lh"><span>만기</span><span>현재</span><span>낙찰</span><span>거리</span></div>
+          <div class="lr near"><span class="lt">2Y</span><span>3.710</span><span class="la">3.690 <i>11/30</i></span><span class="ld">+2.0</span></div>
+          <div class="lr near"><span class="lt">3Y</span><span>3.688</span><span class="la">3.650 <i>11/9</i></span><span class="ld">+3.8</span></div>
+          <div class="lr near"><span class="lt">5Y</span><span>3.732</span><span class="la">3.715 <i>11/23</i></span><span class="ld">+1.7</span></div>
+          <div class="lr"><span class="lt">10Y</span><span>3.855</span><span class="la">3.985 <i>11/16</i></span><span class="ld">−13.0</span></div>
+          <div class="lr"><span class="lt">20Y</span><span>3.938</span><span class="la">4.000 <i>11/24</i></span><span class="ld">−6.2</span></div>
+          <div class="lr near"><span class="lt">30Y</span><span>3.892</span><span class="la">3.870 <i>12/1</i></span><span class="ld">+2.2</span></div>
+          <div class="lr"><span class="lt">50Y</span><span>3.844</span><span class="la">4.040 <i>11/13</i></span><span class="ld">−19.6</span></div>
+        </div>
+        <div class="pos"><span class="badge flat">2년 · 3년 · 5년 · 30년 낙찰 위</span><span class="act">3년 +3.8bp · 30년 +2.2bp · 2년 +2.0bp · 5년 +1.7bp</span><span class="meta">3년 3.688은 11/9 낙찰 3.650 +3.8bp(전일 +2.5bp) · 5년 26-9 3.732는 11/23 낙찰 3.715 +1.7bp · 2년 26-7 3.710은 11/30 낙찰 3.690 +2.0bp · 30년 26-8 3.892는 12/1 낙찰 3.830~3.870의 상단보다 +2.2bp<br>20년 −6.2bp · 10년 26-6 −13.0bp · 신규 26-13 3.775(낙찰 3.940, −16.5bp) · 26-12 3.657(낙찰 3.645, +1.2bp) · 50년 −19.6bp</span></div>
+      </div>
+
+    </div>
+    <p style="margin:10px 0 0;font-size:11px;color:var(--ink3)">※ 데일리 예상 밴드는 담당자 제시값 (예상시초 3선 103.53 · 10선 109.02). 둘째 밴드는 <b>12/1 고저</b>(3선 103.60~103.75 · 10선 109.27~109.78). dot은 <b>12-01 종가</b>. 낙찰 barrier는 현재 금리 − 최근 낙찰금리(bp) — 양수면 낙찰보다 높은 금리(입찰 물량이 손실인 자리). 30년은 12/1 낙찰(26-8 3.830~3.870) 가운데 상단 3.870 기준, 2년은 11/30 낙찰(26-7 3.690), 20년은 11/24 낙찰(26-10 4.000), 50년은 11/13 낙찰(26-11 4.040) 기준.</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">02</span> 다가오는 일정</h3>
+    <div class="cal">
+      <div class="row today"><span class="cd">12/2</span><span class="cw">수</span><span class="pill cpi">지표</span><span class="ev"><b>11월 소비자물가(08:00) · 통안 1년 0.6조 입찰(10:00~10:10)</b> <span class="cw">00:00 미 11월 ISM 제조업 · 10월 구인건수 · 22:15 미 11월 ADP 고용</span></span></div>
+      <div class="row"><span class="cd">12/4</span><span class="cw">금</span><span class="pill cpi">지표</span><span class="ev"><b>미 11월 고용(22:30)</b> <span class="cw">시장 전망 약 +9만(전월 +16.5만) · 실업률 4.1% · 00:00 미 11월 ISM 서비스업</span></span></div>
+      <div class="row"><span class="cd">12/7</span><span class="cw">월</span><span class="pill auc">입찰</span><span class="ev"><b>국고 3년 26-12 0.5조 — 신규물로 입찰</b> <span class="cw">11/9 낙찰 3.645 · 26-12 3.657 · 12/9 통안 2년 2.0조</span></span></div>
+      <div class="row"><span class="cd">12/9</span><span class="cw">수</span><span class="pill rate">금리</span><span class="ev"><b>FOMC(SEP)</b> <span class="cw">25bp 인상은 거의 전부 반영 · 50bp 인상 가능성도 일부 반영 · 12/10 22:30 미 11월 CPI · 12/11 국고 50년 26-11 0.15조</span></span></div>
+      <div class="row"><span class="cd">12/14</span><span class="cw">월</span><span class="pill auc">입찰</span><span class="ev"><b>국고 10년 26-13 0.4조 — 신규물로 입찰</b> <span class="cw">11/16 낙찰 3.940 · 26-13 3.775 · 12/15 국채선물 12월물 롤 · 12/16 국고 바이백 0.2조(25-6 · 23-1 · 25-4) · 통안 3년 0.7조</span></span></div>
+      <div class="row"><span class="cd">12/21</span><span class="cw">월</span><span class="pill auc">입찰</span><span class="ev"><b>국고 5년 26-9 0.2조</b> <span class="cw">11/23 낙찰 3.715 · 12/22 국고 20년 26-10 0.15조(11/24 낙찰 4.000)</span></span></div>
+      <div class="row"><span class="cd">1/14</span><span class="cw">목</span><span class="pill rate">금리</span><span class="ev"><b>2027년 첫 금통위</b> <span class="cw">이후 2/25(수정 전망) · 4/9 · 5/27(수정 전망) — 강세의 정점으로 보는 회의는 빠르면 2/25, 유력하게는 5/27</span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">03</span> 추천 포지션 상세</h3>
+    <div class="play dtl">
+      <div class="ply">
+        <div class="rk">2</div>
+        <div class="ph"><span class="badge long">커브</span><span class="nm">3-10-30 버터 — 10년 매도 · 3년 + 30년 매수</span><span class="sb">11/24 아침 추천 · 진입 −5.5 → 11/25 −0.5(250일 최고) → 12/1 종가 −13.0 · +7.5bp 이익 · 30년은 강세 입찰 시 매도</span></div>
+        <div class="lv4"><span><i>3-10-30</i><b>−13.0</b></span><span><i>60일 z</i><b>+0.89</b></span><span><i>60일 평균</i><b>−20.9</b></span><span><i>250일 범위</i><b>−61.4~−0.5</b></span></div>
+        <div class="pn u">+7.5bp 이익</div>
+        <div class="ws"><div class="why"><b>근거</b><span>3년 + 30년 − 2×10년 = −13.0bp로 전일과 같다(3년 +1.3 · 10년 +1.0 · 30년 +0.7). 250일 최고 부근(−5.5 · z +2.28)에서 10년 매도를 추천했고 11/25 −0.5까지 오른 뒤 −13.0. 이익의 대부분은 10-30 축소(11/23 15.0 → 3.7)에서 나왔고 3-10은 20.5 → 16.7.</span></div><div class="why"><b>리스크</b><span>10-30 3.7은 60일 최저 — 이 시점부터 12월 롤까지 10-30은 10번 중 7번 확대(평균 +2.5bp). 12/1 30년 입찰은 3.830~3.870에 강하게 낙찰됐고 26-8 종가 3.892는 낙찰 상단보다 2.2bp 높다. 26-8 대차는 22,635(18.78%)로 입찰 뒤에도 +190.</span></div></div>
+      </div>
+      <div class="ply">
+        <div class="rk">3</div>
+        <div class="ph"><span class="badge long">커브</span><span class="nm">선물 3-10 스티프너 — 3선 매수 · 10선 매도</span><span class="sb">11/24 아침 추천 · 진입 18.7 → 12/1 종가 15.6 · −3.1bp 손실 · 12월 들어서면서 스팁 전환이 진행될 것으로 판단 — 작게 두고 롤 전후 증액</span></div>
+        <div class="lv4"><span><i>현물 3-10</i><b>16.7</b></span><span><i>선물 3-10</i><b>15.6</b></span><span><i>60일 평균</i><b>33.4 · 28.5</b></span><span><i>IRS 3-10</i><b>1.3</b></span></div>
+        <div class="pn d">−3.1bp 손실</div>
+        <div class="ws"><div class="why"><b>근거</b><span>12/1 현물 3-10 16.7(−0.3) · 선물 3-10 15.6(−1.3) — 내재금리가 3선 +1.7bp · 10선 +0.4bp로 움직여 선물 쪽이 더 좁혀졌다. 현물 3-10은 250일 범위 14.2~54.8의 하위 2%. 12월 롤 뒤 연말까지는 최근 6년 중 5번 확대(평균 +7.4bp).</span></div><div class="why"><b>리스크</b><span>이 시점부터 롤(12/15)까지 현물 3-10은 10번 중 7번 축소(평균 −1.4bp) — 계절성으로는 롤 뒤가 확대 구간. 외국인 3선 누적 매수 290,910은 6개월 최대. IRS 3-10은 1.3bp로 현물보다 훨씬 평평하다.</span></div></div>
+      </div>
+      <div class="ply">
+        <div class="rk">1</div>
+        <div class="ph"><span class="badge long">미국</span><span class="nm">미 2-5 스티프너 — 2년 매수 · 5년 매도</span><span class="sb">11/25 마감 추천 · 진입 4.85bp → 12/1 종가 5.60bp · +0.75bp 이익 — 작게</span></div>
+        <div class="lv4"><span><i>미 2-5</i><b>5.60bp</b></span><span><i>60일 z</i><b>−1.42</b></span><span><i>60일 평균</i><b>13.3</b></span><span><i>250일 범위</i><b>2.4~27.4</b></span></div>
+        <div class="pn u">+0.75bp 이익</div>
+        <div class="ws"><div class="why"><b>근거</b><span>미 2-5는 5.60bp로 250일 최저(2.4 · 11/30)에서 하루 3.2bp 확대 — 12/1 2년 +8.9bp · 5년 +12.1bp로 뒤쪽이 더 밀렸다. 2-10 21.75(+2.1) · 2-5-10 10.55(−4.3). 12월 롤 전 확대는 10번 중 7번.</span></div><div class="why"><b>리스크</b><span>약세의 배경은 유가 급등(WTI +4.87%)과 추가 인상 경계 — 12/4 고용 · 12/9 FOMC에서 단기 금리가 다시 주도하면 플랫으로 되돌 수 있다. 작게 유지.</span></div></div>
+      </div>
+      <div class="ply minor">
+        <div class="rk">4</div>
+        <div class="ph"><span class="badge obs">종목 교체</span><span class="nm">현물 교체 26-5 → 25-4 — 3년 지표 매도 · 25-4 매수</span><span class="sb">11/24 아침 추천 · 진입 1.1 → 12/1 종가 2.8bp · −1.7bp 손실 · 12/16 국고 바이백 대상에 25-4 포함 — 작게</span></div>
+        <div class="lv4"><span><i>25-4 − 26-5</i><b>+2.8bp</b></span><span><i>3M 평균</i><b>−9.1</b></span><span><i>3M z</i><b>+1.80</b></span><span><i>12/16 바이백</i><b>0.2조</b></span></div>
+        <div class="pn d">−1.7bp 손실</div>
+        <div class="ws"><div class="why"><b>근거</b><span>25-4 3.716은 3년 지표 26-5 3.688보다 2.8bp 높다 — 3M 평균은 9.1bp 낮았다(z +1.80). 12/1 하루 0.3bp 더 벌어졌다(26-5 +1.3 · 25-4 +1.6) — 25-4 대차 +571. 12/16 국고 바이백 0.2조의 대상 종목(25-6 · 23-1 · 25-4)에 25-4가 들어 있다.</span></div><div class="why"><b>리스크</b><span>매도 종목 26-5는 3선 바스켓이라 롤(12/15) 전 더 비싸지는 경향. 12/7 3년 입찰은 신규 26-12로 진행돼 26-5에는 추가 공급이 없다. 바이백은 세 종목 합계 0.2조로 규모가 작다.</span></div></div>
+      </div>
+      <div class="dont"><span class="dk">하지 않는다</span><span class="dx">12/15 롤 전 스팁 포지션 증액</span><span class="dx">반도체 가격 하락 확인 전 강세 정점 예단</span><span class="dx">요건 미달 포지션(선물 고평 차익 · 20-30 · 10-30)</span></div>
+    </div>
+    <p style="margin:8px 0 0;font-size:11px;color:var(--ink3)">※ 커브 · 선물 · 금리 레벨의 괴리가 크거나 추세가 나온 포지션만 적는다. 요건 미달로 올리지 않은 것 — 선물 고평 차익(3선 5.6 → 5.2틱 · 10선 1.6 → 6.6틱) · 20-30 −4.6(z −1.51) · 10-30 3.7(z −1.64 · 60일 최저) · 3-5-10 7.9(z +1.66 · 5년이 3년 · 10년 대비 250일 중 가장 비싼 수준).</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">04</span> 매크로 현안 &amp; 커브 괴리</h3>
+    <div class="mc">
+      <div class="box">
+        <p><b>12/1 — 30년 입찰을 소화하며 약보합, 밤사이 미국은 유가 급등에 큰 폭 약세.</b> 코스피 +1.21%(5,284.58) · 코스닥 −0.66%. 국고 <b>3년 3.688(+1.3) · 10년 3.855(+1.0) · 30년 3.892(+0.7)</b>, 3선 −5틱(103.67) · 10선 −4틱(109.45) — 10선은 109.27~109.78(51틱)로 장중 변동이 컸다. 3-10 16.7(−0.3) · 10-30 3.7(−0.3 · 60일 최저). 이후 미국은 WTI 86.41(+4.87%)과 추가 인상 경계로 2년 4.849(+8.9) · 10년 5.067(+11.0) — 10년이 5%를 넘었다.</p>
+        <p><b>뷰 — 앞쪽은 여지가 작고 드라이버는 뒤쪽, 12월 들어서면서 스팁 전환(11/30 판단 유지).</b> 앞쪽은 통화정책 이슈가 이미 다 나와 추가 강세 · 약세 여지가 크지 않고, 플랫 포지션은 이익실현이 유효하다는 판단 그대로. 30년은 강세 입찰 시 매도 — 12/1 입찰은 일부 물량이 장내 금리보다 3~4bp 낮게 낙찰될 만큼 강했다. 3-10-30 버터 10년 매도는 −13.0으로 전일과 같고 이익 7.5bp. → 오늘 3선 103.43~103.60(예상시초 103.53) · 10선 108.47~109.33(예상시초 109.02), 미 2Y 4.7937~4.9363 · 10Y 5.006~5.1024.</p>
+        <p><b>30년 입찰 — 3.830~3.870 낙찰, 보험 · 기금이 36%.</b> 0.6조 입찰에 낙찰금리 폭이 4bp였다. 보험 · 기금은 26-8을 2,149 순매수(입찰의 35.8% · 11월 입찰 때는 45.9%)해 전일 −393에서 매수로 돌아섰다. 외국인은 26-8을 샀지만 경과물(24-8 −900 · 21-2 −673 · 23-7 −600 · 25-9 −595)을 팔아 10년 초과 −2,357. 26-8 종가 3.892는 낙찰 상단 3.870보다 2.2bp 높다.</p>
+        <p><b>미국 · 수급 — 약세는 뒤쪽이 주도, 한-미 10년 −121.2.</b> 미 2년 +8.9 · 5년 +12.1 · 10년 +11.0bp로 2-10 21.75(+2.1) — 금리가 오를 때 뒤쪽이 더 취약하다는 판단과 같은 방향이고, 2년 4.849는 앞쪽 위주 델타 보유가 유효하다고 본 4.83~4.85 구간. 한-미 10년은 −121.2(−10.0)로 60일 최저. 외국인 3선 +2,334 · 10선 +1,833(누적 290,910 · 130,215 · 6개월 최대), 현물 국채 −3,277. 강세의 정점은 반도체 가격 하락이 성장률 전망에 반영되는 금통위(빠르면 2/25 · 유력 5/27).</p>
+      </div>
+      <div class="box">
+        <table class="ctable">
+          <thead><tr><th>커브</th><th>12-01(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead>
+          <tbody>
+            <tr><td>3Y−기준</td><td>43.8</td><td class="hot">+1.3</td><td class="zbar">−2.16σ</td></tr>
+            <tr><td>3-5</td><td>4.4</td><td class="cool">−0.3</td><td class="zbar">−1.80σ</td></tr>
+            <tr><td>3-30</td><td>20.4</td><td class="cool">−0.6</td><td class="zbar">−1.72σ</td></tr>
+            <tr><td>3-5-10 버터</td><td>7.9</td><td class="hot">+0.3</td><td class="zbar">+1.66σ</td></tr>
+            <tr><td>10-30</td><td>3.7</td><td class="cool">−0.3</td><td class="zbar">−1.64σ</td></tr>
+            <tr><td>2-5</td><td>2.2</td><td class="cool">−0.5</td><td class="zbar">−1.62σ</td></tr>
+            <tr><td>5-30</td><td>16.0</td><td class="cool">−0.3</td><td class="zbar">−1.56σ</td></tr>
+            <tr><td>3-10</td><td>16.7</td><td class="cool">−0.3</td><td class="zbar">−1.52σ</td></tr>
+            <tr><td>20-30</td><td>−4.6</td><td class="hot">+0.4</td><td class="zbar">−1.51σ</td></tr>
+            <tr><td>선물 3-10</td><td>15.6</td><td class="cool">−1.3</td><td class="zbar">−1.42σ</td></tr>
+            <tr><td>2-3</td><td>−2.2</td><td class="cool">−0.2</td><td class="zbar">−1.25σ</td></tr>
+            <tr><td>2-3-5 버터</td><td>6.6</td><td class="cool">−0.1</td><td class="zbar">−1.15σ</td></tr>
+            <tr><td>5-10</td><td>12.3</td><td>0.0</td><td class="zbar">−1.11σ</td></tr>
+            <tr><td>3-10-30 버터</td><td>−13.0</td><td>0.0</td><td class="zbar">+0.89σ</td></tr>
+            <tr><td>10-20-30 버터</td><td>−12.9</td><td class="hot">+1.1</td><td class="zbar">−0.79σ</td></tr>
+            <tr><td>5-10-30 버터</td><td>−8.6</td><td class="cool">−0.3</td><td class="zbar">−0.56σ</td></tr>
+            <tr><td>30-50</td><td>−4.8</td><td class="hot">+0.1</td><td class="zbar">+0.36σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ 커브는 <b>12-01 국고 지표물 현물 금리</b> 기준(3사 평균 · 2년 26-7) · z는 <b>60영업일 롤링, 자체 히스토리</b><br>※ <b>3-10 16.7(−0.3)</b> — 250일 최저 14.2(11/27) · 3-5 4.4(−0.3 · 250일 최저) · 2-3 −2.2(−0.2) · 2-5 2.2(−0.5) · 선물 3-10 15.6(−1.3) · 5-10 12.3(0.0) · 3-30 20.4(−0.6)<br>※ <b>3-10-30 −13.0(0.0)</b> · 5-10-30 −8.6(−0.3) · 3-5-10 7.9(+0.3 · 250일 상위 1%) · 10-30 3.7(−0.3 · 60일 최저) · 20-30 −4.6(+0.4) · <b>3Y−기준금리 43.8(+1.3)</b> · <b>KR10−US10 −121.2(−10.0 · 60일 최저)</b> · 본드스왑 3년 −3.1(+0.2) · 10년 −18.5(−0.8) · IRS 3-10 1.3(−1.3) · CD−기준금리 15.0<br>※ IRS는 1 · 2 · 3 · 5 · 10년만 당일 값이고 나머지 만기는 근사치</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">05</span> 선물 이론가 괴리 &amp; 바스켓 <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">12-01 · 2026년 12월물 · 잔존 13일</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>종목</th><th>종가</th><th>현물가격</th><th>시장 베이시스</th><th>이론가</th><th>고저평</th></tr></thead>
+          <tbody>
+            <tr><td>3년 <span style="color:var(--ink3);font-size:10px">KTB3F2612 · 내재 3.696%</span></td><td>103.67</td><td>103.642</td><td class="pl">+2.8틱</td><td>103.618</td><td class="mn">고평 5.2틱</td></tr>
+            <tr><td>10년 <span style="color:var(--ink3);font-size:10px">KTB10F2612 · 내재 3.852%</span></td><td>109.45</td><td>109.414</td><td class="pl">+3.6틱</td><td>109.384</td><td class="mn">고평 6.6틱</td></tr>
+          </tbody>
+        </table>
+        <table style="margin-top:10px">
+          <thead><tr><th>바스켓</th><th>Spot</th><th>Forward</th><th>F−S</th><th>대차 비중</th><th>외국인 비중</th></tr></thead>
+          <tbody>
+            <tr><td>3선 · 25-10</td><td>3.685</td><td>3.696</td><td>+1.1</td><td>10.86%</td><td>15.18%</td></tr>
+            <tr><td>3선 · 26-5 <span style="color:var(--ink3);font-size:10px">3Y 지표 · 11/9 낙찰 3.650</span></td><td>3.688</td><td>3.697</td><td>+0.9</td><td>5.33%</td><td>8.82%</td></tr>
+            <tr><td>3선 · 26-3 <span style="color:var(--ink3);font-size:10px">5Y 구지표</span></td><td>3.745</td><td>3.751</td><td>+0.6</td><td>7.03%</td><td>42.23%</td></tr>
+            <tr><td>10선 · 25-11</td><td>3.858</td><td>3.861</td><td>+0.3</td><td>2.58%</td><td>33.16%</td></tr>
+            <tr><td>10선 · 26-6 <span style="color:var(--ink3);font-size:10px">10Y 지표 · 11/16 낙찰 3.985</span></td><td>3.855</td><td>3.858</td><td>+0.3</td><td>2.39%</td><td>33.25%</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>3선 고평 5.6 → 5.2틱 · 10선 1.6 → 6.6틱.</b> 3선 −5틱 · 10선 −4틱 — 10선은 현물(10년 +1.0bp)보다 덜 밀려 시장 베이시스가 −1.5 → +3.6틱. 외국인 3선 +2,334 · 10선 +1,833, 증권 3선 −3,339 · 10선 −1,857. 내재금리는 3선 3.696(+1.7) · 10선 3.852(+0.4), 지표는 3년 +1.3 · 10년 +1.0. PVBP 3선 2.8772 · 10선 8.6917, 잔존 13일(롤 12/15)<br>· 12/1 고저 3선 103.60~103.75(시가 103.72, 15틱) · 10선 109.27~109.78(시가 109.61, 51틱) · 거래량 173,012 · 95,747 · 미결제 3선 519,147(−265) · 10선 235,933(−1,399)</p>
+      </div>
+      <div class="box flow">
+        <table>
+          <thead><tr><th>종목쌍 (우측−좌측)</th><th>스프레드</th><th>1D</th><th>3M 평균</th><th>z(3M)</th></tr></thead>
+          <tbody>
+            <tr><td>25-10 vs <b>26-5</b> <span style="color:var(--ink3);font-size:10px">3Y 지표 · 11/9 낙찰 3.650</span></td><td>0.3</td><td class="pl">−0.5</td><td>5.4</td><td class="zbar">−2.03σ</td></tr>
+            <tr><td>26-7 vs <b>25-4</b> <span style="color:var(--ink3);font-size:10px">11/18 · 12/16 바이백 대상</span></td><td>0.6</td><td class="mn">+0.1</td><td>−4.0</td><td class="zbar">+1.94σ</td></tr>
+            <tr><td>25-10 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">5Y 구지표 · 3선 바스켓</span></td><td>6.0</td><td>0.0</td><td>22.4</td><td class="zbar">−1.91σ</td></tr>
+            <tr><td>25-4 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">5Y 구지표 · 3선 바스켓</span></td><td>2.9</td><td class="mn">+0.2</td><td>26.1</td><td class="zbar">−1.82σ</td></tr>
+            <tr><td>25-8 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">5Y 구지표 · 3선 바스켓</span></td><td>0.5</td><td class="mn">+0.5</td><td>3.4</td><td class="zbar">−1.82σ</td></tr>
+            <tr><td>25-4 vs <b>26-5</b> <span style="color:var(--ink3);font-size:10px">3Y 지표 · 11/9 낙찰 3.650</span></td><td>−2.8</td><td class="pl">−0.3</td><td>9.1</td><td class="zbar">−1.80σ</td></tr>
+            <tr><td>26-5 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">5Y 구지표 · 3선 바스켓</span></td><td>5.7</td><td class="mn">+0.5</td><td>17.0</td><td class="zbar">−1.77σ</td></tr>
+            <tr><td>24-12 vs <b>25-4</b> <span style="color:var(--ink3);font-size:10px">11/18 · 12/16 바이백 대상</span></td><td>1.8</td><td class="mn">+0.8</td><td>8.3</td><td class="zbar">−1.58σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>전 종목 +1~2bp 약보합 — 종목 간 상대 가치는 거의 그대로.</b> 3선 바스켓 25-10 3.685(+1.8) · 3년 지표 26-5 3.688(+1.3) · 24-12 3.698(+0.8) · 25-4 3.716(+1.6). 25-10은 26-5보다 0.3bp 낮고(3M 평균은 5.4bp 낮음 · z −2.03), 26-5는 25-4보다 2.8bp 낮다(3M 평균은 9.1bp 높음 · z −1.80). 외국인은 25-1 +1,904 매수 · 24-12 −1,004 매도로 1년 안팎에서 종목을 바꿨다. 25-4는 12/16 국고 바이백(0.2조 · 25-6 · 23-1 · 25-4) 대상. 2년 지표 26-7 3.710(+1.5) — 11/30 낙찰 3.690보다 2.0bp, 26-5보다 2.2bp 높다(z −1.55). 5년 구지표 26-3 3.745(+1.8)는 25-8 3.740보다 0.5bp 높다(3M 평균 +3.4bp · z −1.82). 신규 3년 26-12 3.657(+1.3) — 낙찰 3.645보다 1.2bp 높고 지표 26-5보다 3.1bp 낮다. 신규 10년 26-13 3.775(+1.5) — 낙찰 3.940보다 16.5bp, 지표 26-6보다 8.0bp 낮다<br>· z는 11/5 3M 통계에 이후 16일을 더한 근사치(11/18 · 11/19는 종목별 금리 없음)</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">06</span> 수급 · 선물 포지션</h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>외국인 선물 순매수 (계약)</th><th>3선</th><th>10선</th></tr></thead>
+          <tbody>
+            <tr><td>당일 (12-01)</td><td class="pl">+2,334</td><td class="pl">+1,833</td></tr>
+            <tr><td>누적 순매수 (포지션)</td><td class="pl">+290,910</td><td class="pl">+130,215</td></tr>
+            <tr><td>5일</td><td class="pl">+36,384</td><td class="pl">+14,579</td></tr>
+            <tr><td>10일</td><td class="pl">+85,114</td><td class="pl">+40,387</td></tr>
+            <tr><td>20일</td><td class="pl">+121,928</td><td class="pl">+46,143</td></tr>
+          </tbody>
+        </table>
+        <table style="margin-top:10px">
+          <thead><tr><th>투자자별 (12-01)</th><th>3선</th><th>10선</th></tr></thead>
+          <tbody>
+            <tr><td>외국인</td><td class="pl">+2,334</td><td class="pl">+1,833</td></tr>
+            <tr><td>증권</td><td class="mn">−3,339</td><td class="mn">−1,857</td></tr>
+            <tr><td>은행</td><td class="mn">−745</td><td class="pl">+1,297</td></tr>
+            <tr><td>투신</td><td class="pl">+1,956</td><td class="mn">−110</td></tr>
+            <tr><td>보험</td><td class="mn">−1,070</td><td class="mn">−767</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11.5px;color:var(--ink3)"><b>외국인 3선 +2,334 · 10선 +1,833 — 매수 폭은 줄었지만 누적 290,910 · 130,215로 6개월 최대 경신.</b> 5영업일 3선 +36,384 · 10선 +14,579, 20영업일 +121,928 · +46,143. 증권은 3선 −3,339(누적 −236,885 · 6개월 최저) · 10선 −1,857(누적 −71,710 · 6개월 최저). 은행 −745 · +1,297, 투신 +1,956 · −110(10선 누적 −20,405 · 6개월 최저), 보험 −1,070 · −767. 미결제는 3선 −265 · 10선 −1,399. 외국인 현물은 국채 −3,277, 잔고 350.1조.</p>
+      </div>
+      <div class="box">
+        <ul class="pv">
+          <li><span class="t">리뷰</span><span>12-01 국고 <b>2년 +1.5 · 3년 +1.3 · 5년 +1.0 · 10년 +1.0 · 20년 +0.3 · 30년 +0.7 · 50년 +0.8bp</b>, 3선 −5틱(103.67) · 10선 −4틱(109.45). 코스피 5,284.6(+1.21%) · 코스닥 731.7(−0.66%) · 원달러 1,326.1(+1.3). 미국 2년 4.849(+8.9) · 10년 5.067(+11.0) · 나스닥 +1.31% · S&amp;P500 +0.81% · WTI 86.41(+4.87%).</span></li>
+          <li><span class="t">대차</span><span><b>증가: 25-4 +571(8,794 · 3.23%) · 10년 지표 26-6 +310(4,750 · 2.39%) · 30년 지표 26-8 +190(22,635 · 18.78% — 입찰로 상장 잔액이 늘어 비중은 19.59%에서 하락) · 25-10 +170(20,970 · 10.86%).</b> 상환은 25-8 −872(11,159 · 6.95% — 전일 +4,900) · 26-7 −360(1,194) · 26-5 −200 · 24-7 −200 · 25-9 −140.</span></li>
+          <li><span class="t">현물</span><span><b>외국인 국채 −3,277(10년 초과 −2,357 · 2년 이하 −1,364 · 5년 이하 −1,120 · 1년 이하 +2,133)</b> · 통안 −1,000, 5영업일 국채 −6,974 · 잔고 350.1조. 종목은 25-1 +1,904 · 26-8 +794 · 08-2 +604 매수, 24-12 −1,004 · 24-8 −900 · 26-1 −690 · 21-2 −673 매도. 은행 국채 +1,853(10년 이하 +1,363 · 통안 +1,000 · 기타 +6,807) · 보험 +1,921(10년 초과 +2,884) · 기금 +1,205(10년 초과 +1,705) · 투신 −112(10년 초과 −1,440 · 기타 +5,982). MMF 284.1조(−3.2조).</span></li>
+          <li><span class="t">전략</span><span><b>커브는 앞쪽 여지가 작고 드라이버는 뒤쪽 — 플랫 포지션은 이익실현이 유효, 12월 들어서면서 스팁 전환이 진행될 것이라는 11/30 판단 유지. 12/1 3-10 16.7(−0.3) · 선물 3-10 15.6(−1.3). 30년 입찰은 3.830~3.870에 강하게 낙찰 — 30년은 강세 입찰 시 매도. 3-10-30 버터 10년 매도는 이익 7.5bp(−5.5 → −13.0). 미국은 금리가 오를 때 뒤쪽이 더 취약한 구간 — 미 2년 4.83~4.85부터는 앞쪽 위주 델타 보유가 유효하다는 판단(12/1 종가 4.849). 오늘 3선 103.43~103.60(예상시초 103.53) · 10선 108.47~109.33(예상시초 109.02), 미 2Y 4.7937~4.9363 · 10Y 5.006~5.1024.</b></span></li>
+          <li><span class="t">크레딧</span><span><b>크레딧 매수세 둔화 — 은행채 · 공사채는 국고 지표보다 강한 매수가 드물고, 여전채도 한 단계 약해짐.</b> 은행채는 6개월 이내만 일부 매수, 9개월~3년은 커브가 평평해 매수 유인이 약함. 2~3년 대기 매수는 이어지나 거래는 국고 지표 수준 안팎, 일부 특은채만 지표 −0.5~1bp. 공사채는 2~3년이 지표 −3~4bp에 거래되던 모습이 줄고 절대금리 4.05%를 넘는 종목 위주로 선별 매수. 여전채는 매도 물량이 쌓이며 지표 −3~4bp에서 −2~3bp로 약해졌으나 2~3년 카드채는 지표 −3bp 이상 유지. 금리차 — 은행채 AAA 3년 34.3(−0.2) · 카드 AA+ 50.9(0.0) · 특수채 AAA 33.1(0.0) · 회사채 AA 60.8(−0.2).</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">07</span> 장외 현물 순매수 — 외국인 vs 국내 기관 <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">12-01 · 억원 · 국고</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>만기 구간</th><th>외국인 당일</th><th>외국인 5영업일 (11/25~12/1)</th></tr></thead>
+          <tbody>
+            <tr><td>1년 이하</td><td class="pl">+2,133</td><td class="mn">−510</td></tr>
+            <tr><td>2년 이하</td><td class="mn">−1,364</td><td class="pl">+1,726</td></tr>
+            <tr><td>3년 이하</td><td class="mn">−183</td><td class="mn">−255</td></tr>
+            <tr><td>5년 이하</td><td class="mn">−1,120</td><td class="mn">−4,186</td></tr>
+            <tr><td>10년 이하</td><td class="mn">−385</td><td class="mn">−321</td></tr>
+            <tr><td>10년 초과</td><td class="mn">−2,357</td><td class="mn">−3,429</td></tr>
+            <tr><td><b>국고 계</b></td><td class="mn"><b>−3,277</b></td><td class="mn"><b>−6,974</b></td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>매수는 25-1 +1,904 · 30년 지표 26-8 +794 · 08-2 +604 · 24-13 +380, 매도는 24-12 −1,004 · 24-8 −900 · 26-1 −690 · 21-2 −673.</b> 10년 초과는 −2,357 — 입찰에서 26-8을 샀지만 경과물(24-8 · 21-2 · 23-7 · 25-9) 매도가 더 컸다(5영업일 −3,429). 1년 안팎은 25-1 매수 · 24-12 매도로 종목 교체. 선물은 3선 +2,334 · 10선 +1,833. 5영업일 통안 −1,500 · 공사채 +1,000 · 기타 +1,900. 잔고 350.1조.</p>
+      </div>
+      <div class="box flow">
+        <table>
+          <thead><tr><th>기관 (12-01)</th><th>국고 계</th><th style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px">10년 초과</th></tr></thead>
+          <tbody>
+            <tr><td>보험</td><td class="pl">+1,921</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="pl">+2,884</td></tr>
+            <tr><td>기금</td><td class="pl">+1,205</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="pl">+1,705</td></tr>
+            <tr><td>은행</td><td class="pl">+1,853</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−191</td></tr>
+            <tr><td>투신</td><td class="mn">−112</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−1,440</td></tr>
+            <tr><td>외국인</td><td class="mn">−3,277</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−2,357</td></tr>
+            <tr><td><b>합계</b></td><td class="pl"><b>+1,590</b></td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="pl"><b>+601</b></td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>보험 · 기금 10년 초과 +4,589 — 30년 입찰의 36%를 인수.</b> 26-8 +2,149(전일 −393에서 전환 · 11월 입찰 때 비중은 45.9%) · 26-10 +620 · 26-2 +360 · 21-2 +220 · 25-9 +200으로 지표물과 경과물을 함께 샀고, 매도는 23-11 −623 · 17-1 −500. 5영업일로는 보험 10년 이하 −2,858 · 10년 초과 +6,192, 기금 10년 초과 +3,070. 은행은 국채 +1,853(25-11 +1,000 매수 · 26-5 −770 · 24-13 −410 매도) · 통안 +1,000 · 공사채 +1,211 · 기타 +6,807. 투신은 국채 −112(25-4 +500 매수 · 26-3 −470 · 26-8 −390 매도) · 공사채 +1,000 · 기타 +5,982. MMF 284.1조(−3.2조).</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">08</span> 대차잔고 <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">12-01 기준 · 억원</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>종목</th><th>잔량</th><th>상장 대비</th><th>전일비</th><th>주간</th><th>월간</th></tr></thead>
+          <tbody>
+            <tr><td>26-2 <span style="color:var(--ink3);font-size:10px">30Y 구지표</span></td><td>23,870</td><td>8.39%</td><td class="mn">+30</td><td class="pl">−1,600</td><td class="pl">−3,510</td></tr>
+            <tr><td>26-8 <span style="color:var(--ink3);font-size:10px">30Y 지표 · 12/1 낙찰 3.830~3.870</span></td><td>22,635</td><td>18.78%</td><td class="mn">+190</td><td class="mn">+4,283</td><td class="mn">+3,235</td></tr>
+            <tr><td>25-10 <span style="color:var(--ink3);font-size:10px">3선 바스켓</span></td><td>20,970</td><td>10.86%</td><td class="mn">+170</td><td class="pl">−1,020</td><td class="pl">−6,430</td></tr>
+            <tr><td>26-3 <span style="color:var(--ink3);font-size:10px">5Y 구지표 · 3선 바스켓</span></td><td>15,145</td><td>7.03%</td><td class="pl">−28</td><td class="mn">+280</td><td class="pl">−1,083</td></tr>
+            <tr><td>25-3</td><td>12,058</td><td>5.88%</td><td class="mn">+100</td><td class="mn">+300</td><td class="pl">−2,600</td></tr>
+            <tr><td>25-8</td><td>11,159</td><td>6.95%</td><td class="pl">−872</td><td class="mn">+3,988</td><td class="mn">+3,541</td></tr>
+            <tr><td>26-5 <span style="color:var(--ink3);font-size:10px">3Y 지표 · 11/9 낙찰 3.650</span></td><td>10,140</td><td>5.33%</td><td class="pl">−200</td><td class="pl">−1,560</td><td class="pl">−3,190</td></tr>
+            <tr><td>25-4 <span style="color:var(--ink3);font-size:10px">11/18 · 12/16 바이백 대상</span></td><td>8,794</td><td>3.23%</td><td class="mn">+571</td><td class="mn">+492</td><td class="pl">−794</td></tr>
+            <tr><td>26-1 <span style="color:var(--ink3);font-size:10px">11/18 바이백 대상</span></td><td>7,504</td><td>3.99%</td><td>0</td><td class="mn">+4,959</td><td class="mn">+4,913</td></tr>
+            <tr><td>24-7 <span style="color:var(--ink3);font-size:10px">10/21 바이백 대상</span></td><td>5,974</td><td>5.75%</td><td class="pl">−200</td><td class="pl">−789</td><td class="pl">−2,078</td></tr>
+            <tr><td>26-9 <span style="color:var(--ink3);font-size:10px">5Y 지표 · 11/23 낙찰 3.715</span></td><td>5,123</td><td>4.64%</td><td class="mn">+100</td><td class="pl">−89</td><td class="pl">−4,967</td></tr>
+            <tr><td>26-6 <span style="color:var(--ink3);font-size:10px">10Y 지표 · 11/16 낙찰 3.985</span></td><td>4,750</td><td>2.39%</td><td class="mn">+310</td><td class="pl">−670</td><td class="pl">−4,850</td></tr>
+            <tr><td>25-11 <span style="color:var(--ink3);font-size:10px">10선 바스켓</span></td><td>4,565</td><td>2.58%</td><td>0</td><td class="pl">−3,300</td><td class="pl">−3,198</td></tr>
+            <tr><td>25-9 <span style="color:var(--ink3);font-size:10px">20Y 구지표</span></td><td>3,880</td><td>5.99%</td><td class="pl">−140</td><td class="pl">−270</td><td class="pl">−1,010</td></tr>
+            <tr><td>25-5 <span style="color:var(--ink3);font-size:10px">10Y 비지표</span></td><td>3,711</td><td>2.75%</td><td class="pl">−30</td><td class="pl">−1,470</td><td class="pl">−1,770</td></tr>
+            <tr><td>24-11</td><td>2,744</td><td>1.67%</td><td class="mn">+20</td><td class="mn">+20</td><td class="mn">+20</td></tr>
+            <tr><td>26-7 <span style="color:var(--ink3);font-size:10px">2Y 지표 · 11/30 낙찰 3.690</span></td><td>1,194</td><td>1.18%</td><td class="pl">−360</td><td class="mn">+890</td><td class="pl">−3,540</td></tr>
+            <tr><td>26-10 <span style="color:var(--ink3);font-size:10px">20Y 지표 · 11/24 낙찰 4.000</span></td><td>1,190</td><td>3.95%</td><td class="mn">+10</td><td class="pl">−1,370</td><td class="pl">−1,590</td></tr>
+            <tr><td>26-12 <span style="color:var(--ink3);font-size:10px">3Y 신규 · 11/9 낙찰 3.645 · 12/7 입찰</span></td><td>500</td><td>4.55%</td><td>0</td><td>0</td><td class="mn">+500</td></tr>
+            <tr><td>26-11 <span style="color:var(--ink3);font-size:10px">50Y 지표 · 11/13 낙찰 4.040</span></td><td>0</td><td>0.00%</td><td>0</td><td>0</td><td class="pl">−700</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>증가: 25-4 +571(8,794 · 3.23%) · 10년 지표 26-6 +310(4,750 · 2.39%) · 30년 지표 26-8 +190(22,635 · 18.78% — 한 주간 +4,283).</b> 3선 바스켓 25-10 +170(20,970 · 10.86%) · 25-3 +100 · 26-9 +100. 상환은 25-8 −872(11,159 · 6.95%) · 2년 지표 26-7 −360(1,194 · 1.18%) · 3년 지표 26-5 −200(10,140 · 5.33%) · 24-7 −200 · 25-9 −140.</p>
+      </div>
+    </div>
+  </section>
+  </div><!--/colmain-->
+  <aside class="colside">
+  <section>
+    <h3 class="sec-h"><span class="n">09</span> 시황 피드 <span class="live">LIVE</span></h3>
+    <div id="feed" class="feed-list"><div class="feed-empty">불러오는 중…</div></div>
+  </section>
+  </aside>
+  </div><!--/cols-->
+  <script>
+  (function(){
+    var el=document.getElementById('feed');
+    function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+    function fmt(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+    function render(d){
+      var es=(d&&d.entries)||[];
+      if(!es.length){el.innerHTML='<div class="feed-empty">아직 업데이트가 없습니다.</div>';return;}
+      el.innerHTML=es.map(function(e){return '<div class="feed-item'+(e.u?' urgent':'')+'"><div class="feed-time">'+esc(e.t)+'</div><div class="feed-body"><div class="feed-msg clip">'+(e.u?'<span class="ubadge">긴급</span>':'')+fmt(e.m)+'</div></div></div>';}).join('');
+      Array.prototype.forEach.call(el.querySelectorAll('.feed-msg.clip'),function(m){
+        if(m.scrollHeight<=m.clientHeight+4){m.classList.remove('clip');return;}
+        var b=document.createElement('button');b.className='feed-more';b.textContent='더보기';
+        b.onclick=function(){b.textContent=m.classList.toggle('clip')?'더보기':'접기';};
+        m.parentNode.appendChild(b);});
+    }
+    function load(){fetch('../../feed.json?_='+Date.now()).then(function(r){return r.json();}).then(render).catch(function(){el.innerHTML='<div class="feed-empty">피드를 불러오지 못했습니다.</div>';});}
+    load();setInterval(load,60000);
+  })();
+  </script>
+
+</div>
+<script>
+(function(){
+  var sel=document.getElementById('histsel'); if(!sel) return;
+  var inArc=location.pathname.indexOf('/archive/')>=0;
+  var root=inArc?'../../':'';
+  var parts=location.pathname.split('/');
+  var page=parts[parts.length-1]||'index.html';
+  fetch(root+'archive/dates.json?_='+Date.now()).then(function(r){return r.json();}).then(function(dates){
+    var cur=inArc?location.pathname.split('/archive/')[1].split('/')[0]:'latest';
+    var h='<option value="latest"'+(cur==='latest'?' selected':'')+'>최신</option>';
+    dates.slice().sort().reverse().forEach(function(d){h+='<option value="'+d+'"'+(cur===d?' selected':'')+'>'+d+'</option>';});
+    sel.innerHTML=h;
+    sel.onchange=function(){
+      var v=sel.value;
+      location.href=(v==='latest')?(root+page):(root+'archive/'+v+'/'+page);
+    };
+  }).catch(function(){ if(sel.parentNode) sel.parentNode.style.display='none'; });
+})();
+</script>
+<script>
+(function(){
+  var ko=true;
+  var L=ko?['펼치기 ▾','접기 ▴']:['Show ▾','Hide ▴'];
+  Array.prototype.forEach.call(document.querySelectorAll('section'),function(sec){
+    if(sec.closest&&sec.closest('aside'))return;
+    var h=sec.querySelector(':scope>.sec-h'),n=h&&h.querySelector('.n');
+    if(!n||parseInt(n.textContent,10)<3)return;
+    sec.classList.add('fold','closed');
+    var t=document.createElement('span');t.className='fold-t';h.appendChild(t);
+    h.setAttribute('role','button');h.tabIndex=0;
+    function upd(){t.textContent=sec.classList.contains('closed')?L[0]:L[1];h.setAttribute('aria-expanded',!sec.classList.contains('closed'));}
+    function tog(){sec.classList.toggle('closed');upd();}
+    h.addEventListener('click',tog);
+    h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}});
+    upd();
+  });
+})();
+</script>
