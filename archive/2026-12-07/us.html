@@ -1,0 +1,410 @@
+<title>US 금리 데일리 · 2026-12-07</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b;
+    --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;
+    --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+    --sans:system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root{
+      --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+      --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+      --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+      --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}}
+  :root[data-theme="light"]{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b; --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;}
+  :root[data-theme="dark"]{
+    --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+    --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+    --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+    --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:26px 22px 46px}
+  section{margin-top:22px}
+  .sec-h{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:10px;margin:0 0 12px}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .sec-h .n{font-family:var(--mono);color:var(--ink3);font-weight:600}
+  .mast{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
+  .mast h1{margin:0;font-size:24px;letter-spacing:-.01em;font-weight:800}
+  .mast .sub{color:var(--ink2);font-size:12.5px;margin-top:4px}
+  .upd{display:inline-block;margin-top:9px;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);background:var(--flat-bg);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 12px}
+  .upd b{color:var(--ink);font-weight:800}
+  .contact{margin-top:7px;font-size:11.5px;color:var(--ink2)}
+  .contact b{color:var(--ink);font-weight:600}
+  .contact a{color:var(--gold);text-decoration:none}
+  .contact .sep{color:var(--line);margin:0 8px}
+  .brand{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+  .brand .emblem{height:26px;width:auto;flex:none;display:block}
+  .lang{display:flex;gap:5px;justify-content:flex-end;margin-bottom:7px}
+  .lang a{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);text-decoration:none;padding:1px 7px;border:1px solid var(--line);border-radius:4px}
+  .lang a.on{color:var(--gold);border-color:var(--gold-soft)}
+  .histwrap{display:flex;justify-content:flex-end;align-items:center;gap:5px;margin-bottom:7px;font-size:11px;color:var(--ink3)}
+  .histwrap select{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--ink2);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:2px 5px;cursor:pointer}
+  .asof{text-align:right;font-size:11.5px;color:var(--ink2);line-height:1.7}
+  .asof .d{font-family:var(--mono);color:var(--ink);font-size:13px;font-weight:700}
+  .tag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:3px;padding:1px 6px}
+
+  .keys{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap}
+  .keychip{flex:1;min-width:150px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:9px 13px}
+  .keychip.hot{border-left-color:var(--down)}
+  .keychip .dd{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);letter-spacing:.03em}
+  .keychip.hot .dd{color:var(--down)}
+  .keychip .ev{font-size:13px;font-weight:600;margin-top:2px}
+  .keychip .dt{font-family:var(--mono);font-size:10.5px;color:var(--ink3);margin-top:1px}
+
+  .cal{columns:2;column-gap:16px}
+  @media(max-width:720px){.cal{columns:1}}
+  .cal .row{break-inside:avoid;display:flex;align-items:center;gap:9px;padding:5px 0;border-bottom:1px solid var(--line2);font-size:12.5px}
+  .cal .cd{font-family:var(--mono);font-weight:700;color:var(--ink);white-space:nowrap;font-size:12px}
+  .cal .cw{color:var(--ink3);font-size:11px}
+  .pill{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;white-space:nowrap}
+  .pill.auc{color:var(--auc);background:var(--auc-bg)} .pill.rate{color:var(--rate);background:var(--rate-bg)} .pill.cpi{color:var(--cpi);background:var(--cpi-bg)}
+  .cal .ev{color:var(--ink2)}
+  .cal .row.today{background:var(--panel2);border-radius:5px;padding-left:6px;padding-right:6px}
+
+  .mc{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+  @media(max-width:820px){.mc{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .box p{margin:0 0 8px;font-size:13px;color:var(--ink2)} .box p:last-child{margin-bottom:0} .box p b{color:var(--ink)}
+  .ctable{width:100%;border-collapse:collapse;font-size:12.5px}
+  .ctable th,.ctable td{padding:5px 8px;text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line2)}
+  .ctable th{font-family:var(--sans);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .ctable td:first-child,.ctable th:first-child{text-align:left;font-weight:700;color:var(--ink)}
+  .ctable tr:last-child td{border-bottom:0}
+  .zbar{color:var(--short);font-weight:700} .hot{color:var(--down)} .cool{color:var(--up)}
+
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 13px 11px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .chd{display:flex;justify-content:space-between;align-items:baseline}
+  .chd .name{font-weight:800;font-size:16px}
+  .chd .name span{color:var(--ink3);font-weight:500;font-size:11px;margin-left:2px}
+  .chd .px{font-family:var(--mono);font-size:18px;font-weight:800}
+  .pxwrap{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15}
+  .pxsub{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--ink3);margin-top:1px}
+  .pxsub b{color:var(--gold)}
+  .bands{display:flex;flex-direction:column;gap:9px}
+  .bd .bl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;flex-wrap:wrap;gap:0 6px}
+  .bd .bl .k{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);font-weight:700}
+  .bd .bl .r{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--ink)}
+  .bd .bl .r .lo{color:var(--long)} .bd .bl .r .hi{color:var(--short)} .bd .bl .r .sep{color:var(--ink3);margin:0 3px}
+  .track{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--long) 22%,transparent),var(--panel2),color-mix(in srgb,var(--short) 22%,transparent));border:1px solid var(--line2)}
+  .dot{position:absolute;top:50%;width:11px;height:11px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--gold-soft)}
+  .pos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:9px;border-top:1px solid var(--line2)}
+  .badge{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:5px;white-space:nowrap}
+  .badge.long{color:var(--long);background:var(--long-bg)} .badge.short{color:var(--short);background:var(--short-bg)} .badge.flat{color:var(--flat);background:var(--flat-bg)}
+  .pos .act{font-size:11.5px;color:var(--ink);font-weight:600}
+  .pos .meta{flex-basis:100%;font-family:var(--mono);font-size:10px;color:var(--ink3);text-align:left;line-height:1.55}
+  .foot{margin-top:20px;font-size:11px;color:var(--ink3);line-height:1.7;border-top:1px solid var(--line);padding-top:12px}
+  .foot b{color:var(--ink2)}
+  /* fold */
+  section.fold>.sec-h{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+  section.fold>.sec-h::after{order:1}
+  section.fold>.sec-h .fold-t{order:2;font-family:var(--mono);font-size:10px;font-weight:600;color:var(--ink2);text-transform:none;letter-spacing:0;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card,transparent);white-space:nowrap}
+  section.fold.closed>.sec-h{margin-bottom:0}
+  section.fold.closed>.sec-h .fold-t{color:var(--gold);border-color:var(--gold)}
+  section.fold.closed>*:not(.sec-h){display:none}
+  @media print{section.fold.closed>*:not(.sec-h){display:block}section.fold>.sec-h .fold-t{display:none}}
+  /* trd */
+  .tcard .bands{gap:12px}
+  .trd{display:flex;flex-direction:column;gap:5px}
+  .trd .trh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .trd .tn{font-weight:800;font-size:13px;color:var(--ink)} .trd .tn span{color:var(--ink3);font-weight:500;font-size:10.5px;margin-left:3px}
+  .trd .tp{font-family:var(--mono);font-size:12.5px;font-weight:800;white-space:nowrap} .trd .tp.u{color:var(--up)} .trd .tp.d{color:var(--down)}
+  .trd .trl{font-family:var(--mono);font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums} .trd .trl b{color:var(--ink);font-size:13.5px} .trd .trl .arr{color:var(--ink3);margin:0 5px}
+  .trd .track{background:linear-gradient(90deg,color-mix(in srgb,var(--short) 22%,transparent),var(--panel2),color-mix(in srgb,var(--long) 22%,transparent))}
+  .trd .tick{position:absolute;top:-4px;width:2px;height:14px;border-radius:1px;background:var(--ink3);transform:translateX(-50%)}
+  .trd .trm{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-family:var(--mono);font-size:10px;color:var(--ink3);white-space:nowrap}
+  .trd .trm .ok{color:var(--up);font-weight:700;overflow:hidden;text-overflow:ellipsis}
+  /* v1110 */
+  .play{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:14px 16px 12px}
+  .play .pk{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .play .pv1{margin:5px 0 0;font-size:20px;line-height:1.38;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+  .play .pv1 em{font-style:normal;color:var(--gold);white-space:nowrap}
+  .play .psub{margin:6px 0 0;font-size:12.5px;color:var(--ink2)}
+  .plays{margin-top:12px}
+  .play{container-type:inline-size}
+  .ply{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,1.15fr) minmax(64px,auto);grid-template-areas:"rk ph lv pn" ". ws ws ws";gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
+  .ply .rk{grid-area:rk;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink3)}
+  .ply .ph{grid-area:ph;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px}
+  .ply .nm{font-size:14.5px;font-weight:800;color:var(--ink)}
+  .ply .sb{font-size:10.5px;color:var(--ink3)}
+  .ply .ws{grid-area:ws;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .ply .why{font-size:11.5px;line-height:1.45;color:var(--ink2);display:flex;gap:7px}
+  .ply .why b{flex:none;min-width:36px;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink3);padding-top:1px}
+  .ply .lv4{grid-area:lv;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .ply .lv4 span{display:flex;flex-direction:column;gap:1px;background:var(--panel2);border-radius:6px;padding:5px 6px;min-width:0}
+  .ply .lv4 i{font-style:normal;font-size:9.5px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ply .lv4 b{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.25}
+  .ply .pn{grid-area:pn;font-family:var(--mono);font-size:14px;font-weight:800;text-align:right;color:var(--ink2);white-space:nowrap}
+  .ply .pn.u{color:var(--up)} .ply .pn.d{color:var(--down)}
+  @container (max-width:700px){.ply{grid-template-columns:18px minmax(0,1fr) auto;grid-template-areas:"rk ph pn" "lv lv lv" "ws ws ws"}.ply .pn{font-size:13px}}
+  @container (max-width:420px){.ply .lv4{gap:4px}.ply .lv4 span{padding:4px 5px}.ply .lv4 b{font-size:11px}.ply .lv4 i{font-size:9px}.ply.minor .ws{display:none}.ply .nm{font-size:14px}}
+  .play.top{padding:12px 14px 4px}
+  .rgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .rg{background:var(--panel2);border-radius:8px;padding:8px 11px;display:flex;flex-direction:column;gap:1px;min-width:0}
+  .rg .rk2{font-size:10.5px;font-weight:700;color:var(--ink3);letter-spacing:.03em}
+  .rg .rv{font-family:var(--mono);font-size:19px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.3}
+  .rg .rv .lo{color:var(--long)} .rg .rv .hi{color:var(--short)} .rg .rv i{font-style:normal;font-weight:500;color:var(--ink3);margin:0 5px}
+  .rg .rs{font-family:var(--mono);font-size:10.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .rg .rs b{color:var(--gold)}
+  .rg.sm .rv{font-size:15px;line-height:1.65}
+  .p3h{margin:10px 0 5px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .p3r{display:grid;grid-template-columns:14px auto auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm lv pn";gap:3px 9px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2)}
+  .p3r .rk{grid-area:rk;font-family:var(--mono);font-size:12.5px;font-weight:800;color:var(--ink3)}
+  .p3r .badge{grid-area:bd} .p3r .nm{grid-area:nm;font-size:14px;font-weight:800;white-space:nowrap}
+  .p3r .lvt{grid-area:lv;min-width:0;font-size:12px;color:var(--ink2)} .p3r .lvt b{color:var(--ink);font-family:var(--mono);font-size:12px}
+  .p3r .pn{grid-area:pn;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink2);white-space:nowrap;text-align:right}
+  .p3r .pn.u{color:var(--up)} .p3r .pn.d{color:var(--down)}
+  @container (max-width:640px){.p3r{grid-template-columns:14px auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm pn" ". lv lv lv"}.p3r .nm{white-space:normal}}
+  @container (max-width:420px){.rgs{grid-template-columns:1fr 1fr;gap:6px}.rg{padding:7px 9px}.rg .rv{font-size:15px}.rg .rv i{margin:0 3px}.rg.sm .rv{font-size:13px}}
+  .play.dtl{margin-top:0;border-top:1px solid var(--line);padding-top:2px}
+  .play.dtl .ply:first-child{border-top:0}
+  .badge.obs{color:var(--ink2);background:var(--panel2)}
+  .dont{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:10px;border-top:1px solid var(--line2);font-size:11.5px}
+  .dont .dk{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--short)}
+  .dont .dx{color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  .dont .dx::before{content:"✕ ";color:var(--short);font-weight:700}
+  @media(max-width:560px){.play{padding:12px 12px 10px}.play .pv1{font-size:17px}}
+  .nums{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:12px}
+  .num{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-width:0}
+  .num .k{font-size:10px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .num .v{font-family:var(--mono);font-size:14.5px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap}
+  .num .c{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);white-space:nowrap}
+  .num .c.u{color:var(--up)} .num .c.d{color:var(--down)}
+  @media(max-width:1500px){.nums{grid-template-columns:repeat(5,minmax(0,1fr))}}
+  @media(max-width:560px){.nums{gap:5px}.num{padding:6px 6px}.num .v{font-size:12px}.num .c{font-size:10px}.num .k{font-size:9.5px}}
+  .play+.nums+.keys,.nums+.keys{margin-top:10px}
+  .keychip.hot{color:var(--ink)}
+  @media(max-width:560px){.mast .sub{display:none}.keychip{min-width:100%}}
+  .lad{display:flex;flex-direction:column}
+  .lr{display:grid;grid-template-columns:36px 1fr 1.35fr 50px;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line2);font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+  .lr:last-child{border-bottom:0}
+  .lr span{text-align:right} .lr span:first-child{text-align:left}
+  .lr.lh{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.05em;color:var(--ink3);padding-top:0}
+  .lr .lt{font-weight:800;color:var(--ink)}
+  .lr .la i{font-style:normal;font-size:10px;color:var(--ink3);margin-left:3px}
+  .lr .ld{font-weight:800;color:var(--up)}
+  .lr.near{background:var(--flat-bg);border-radius:5px;padding-left:6px;padding-right:6px;border-bottom-color:transparent}
+  .lr.near .ld{color:var(--gold)}
+  /* /v1110 */
+</style>
+
+<div class="wrap">
+  <div class="mast">
+    <div>
+      <h1>US 금리 데일리</h1>
+      <div class="sub">일정 · 매크로 현안 &amp; 커브 괴리 · 레벨 밴드 — 미국 국채</div>
+      <div class="upd">매일 <b>08:30~09:00</b> KST 업데이트 · 전일 뉴욕 19:30 종가 반영</div>
+    </div>
+    <div class="asof">
+      <div class="lang"><a href="index.html">KTB</a><a class="on" href="us.html">UST</a><a class="on" href="us.html">KO</a><a href="us_en.html">EN</a></div>
+      <div class="histwrap">📅 <select id="histsel" aria-label="지난 리포트"><option>지난 리포트</option></select></div>
+      <span class="tag">Desk Daily</span><br>
+      리포트 <span class="d">2026-12-07 (월)</span><br>
+      12-04 미국 종가 기준
+    </div>
+  </div>
+
+  <!--BODY-->
+  <section class="play top">
+    <div class="rgs">
+      <div class="rg"><span class="rk2">미 2Y 예상 밴드</span><span class="rv"><b class="lo">4.776</b><i>~</i><b class="hi">4.849</b></span><span class="rs">12/4 종가 4.798 · 60일 평균 4.723</span></div>
+      <div class="rg"><span class="rk2">미 10Y 예상 밴드</span><span class="rv"><b class="lo">4.9774</b><i>~</i><b class="hi">5.056</b></span><span class="rs">12/4 종가 5.013 · 60일 평균 5.037</span></div>
+    </div>
+    <div class="p3h">추천 포지션</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">적중</span><span class="nm">앞쪽 위주 델타 보유</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/4 종가 4.798 — 판단 적중</b> · 12/4 고용 부진에 2년 −8.0bp · 10년 −7.8bp(5.091 → 5.013) · 금리가 오를 때 뒤쪽이 더 취약 — 앞쪽 위주 · 증액은 FOMC 전후 소폭 · CPI 전까지 완료</span><span class="pn u">+3.2~+5.2bp 이익</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">커브</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 진입 4.85bp(11/24 종가) → 12/4 종가 5.25bp</b> · 2년 매수 · 5년 매도 · 12/4 하루 1.15bp 축소(5년이 더 강세) · 60일 z −1.33 · 12월 롤 전 확대 7/10(2016~2025) — 작게</span><span class="pn u">+0.40bp 이익</span></div>
+  </section>
+
+  <div class="nums">
+    <div class="num"><div class="k">2년</div><div class="v">4.798</div><div class="c u">−8.0bp</div></div>
+    <div class="num"><div class="k">5년</div><div class="v">4.851</div><div class="c u">−9.2bp</div></div>
+    <div class="num"><div class="k">10년</div><div class="v">5.013</div><div class="c u">−7.8bp</div></div>
+    <div class="num"><div class="k">30년</div><div class="v">5.371</div><div class="c u">−5.4bp</div></div>
+    <div class="num"><div class="k">2-5</div><div class="v">5.25</div><div class="c f">−1.15bp</div></div>
+    <div class="num"><div class="k">나스닥</div><div class="v">24,187</div><div class="c f">−2.37%</div></div>
+    <div class="num"><div class="k">다우</div><div class="v">50,761</div><div class="c f">−0.77%</div></div>
+    <div class="num"><div class="k">WTI</div><div class="v">83.15</div><div class="c f">−1.43%</div></div>
+    <div class="num"><div class="k">S&amp;P500</div><div class="v">7,297</div><div class="c f">−1.47%</div></div>
+    <div class="num"><div class="k">달러/엔</div><div class="v">161.05</div><div class="c f">+0.33</div></div>
+  </div>
+
+  <div class="keys">
+    <div class="keychip hot"><div class="dd">12-04 미국</div><div class="ev">11월 비농업 고용 −0.6만(시장 전망 +9만 안팎) · 9~10월 합산 7.8만 하향에 금리 하락 — <b>2년 4.798(−8.0) · 10년 5.013(−7.8) · 30년 5.371(−5.4)</b>. 5년이 −9.2bp로 가장 강세 · 2-5 5.25(−1.15) · 2-10 21.45(+0.20)</div><div class="dt">나스닥 −2.37% · VIX 21.67</div></div>
+    <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>「2년 4.83~4.85부터 앞쪽 위주 델타 보유」 적중 — 2년 4.878 → 4.798(−8.0) · 10년 5.091 → 5.013(−7.8).</b> 금리가 오른다면 드라이버는 주식 강세 재개와 발행 증가, 뒤쪽이 취약. 증액은 FOMC 전후 소폭 · CPI 전까지 완료. 2-10 15~16에서 스티프너 진입 · 손절 3bp</div><div class="dt">오늘 2Y 4.776~4.849 · 10Y 4.9774~5.056</div></div>
+    <div class="keychip"><div class="dd">시장</div><div class="ev">다우 50,760.8(−0.77%) · S&amp;P500 7,297.1(−1.47%) · 나스닥 24,186.8(−2.37%) · WTI 83.15(−1.43%) · 금 3,783.3 · 비트코인 46,035(주말 4.2만 달러 부근까지 내린 뒤 반등) · 달러/엔 161.05(+0.33) · 원달러 1,322.7(+1.4) · <b>KR10−US10 −109.6(+3.8)</b></div><div class="dt">나스닥 −2.37%</div></div>
+  </div>
+
+  <section>
+    <h3 class="sec-h"><span class="n">01</span> 레벨 밴드</h3>
+    <div class="cards">
+
+      <div class="card">
+        <div class="chd"><div class="name">2년 <span>UST</span></div><div class="pxwrap"><span class="px">4.798</span><span class="pxsub">12/4 −8.0bp</span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">데일리 예상 밴드</span><span class="r"><span class="lo">4.776</span><span class="sep">~</span><span class="hi">4.849</span></span></div>
+            <div class="track"><div class="dot" style="left:30%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">60일 실현 레인지</span><span class="r"><span class="lo">4.395</span><span class="sep">~</span><span class="hi">4.932</span></span></div>
+            <div class="track"><div class="dot" style="left:75%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge flat">진입 구간 4.83~4.85 아래</span><span class="act">60일 평균 4.723</span><span class="meta">직전 매수 진입 4.78(10/20) 위 1.8bp · 11/5 정리 4.463<br>60일 z +0.65 · 2-5 5.25(250일 최저 2.4)</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">10년 <span>UST</span></div><div class="pxwrap"><span class="px">5.013</span><span class="pxsub">12/4 −7.8bp</span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">데일리 예상 밴드</span><span class="r"><span class="lo">4.9774</span><span class="sep">~</span><span class="hi">5.056</span></span></div>
+            <div class="track"><div class="dot" style="left:44%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">60일 실현 레인지</span><span class="r"><span class="lo">4.790</span><span class="sep">~</span><span class="hi">5.287</span></span></div>
+            <div class="track"><div class="dot" style="left:45%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge flat">금리 상승 시 뒤쪽이 취약</span><span class="act">60일 평균 5.037</span><span class="meta">직전 매수 진입 5.11(10/20) 아래 9.8bp · 11/5 저점 4.837<br>2-10 21.45 · KR10−US10 −109.6(+3.8)</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">30년 <span>UST</span></div><div class="pxwrap"><span class="px">5.371</span><span class="pxsub">12/4 −5.4bp</span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">10–30 스프레드</span><span class="r">35.85bp <span style="color:var(--ink3);font-size:10px">· 60일 z +0.03</span></span></div>
+            <div class="track"><div class="dot" style="left:43%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">2–5 스프레드</span><span class="r">5.25bp <span style="color:var(--ink3);font-size:10px">· 60일 z −1.33</span></span></div>
+            <div class="track"><div class="dot" style="left:12%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge flat">고용 부진에 금리 하락</span><span class="act">10-30 35.85</span><span class="meta">11/12 30년 입찰 5.441%(응찰률 2.36배) 뒤 5.371 — 낙찰보다 약 7.0bp 낮다<br>WTI 83.15(−1.43%) · VIX 21.67</span></div>
+      </div>
+
+    </div>
+    <p style="margin:10px 0 0;font-size:11px;color:var(--ink3)">※ 데일리 예상 밴드는 담당자 제시값(2Y 4.776~4.849 · 10Y 4.9774~5.056). dot은 <b>12-04 종가</b>.</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">02</span> 다가오는 일정</h3>
+    <div class="cal">
+      <div class="row"><span class="cd">12/4</span><span class="cw">금</span><span class="pill cpi">결과</span><span class="ev"><b>미 11월 비농업 고용 −0.6만</b> <span class="cw">시장 전망 +9만 안팎 · 9~10월 합산 7.8만 하향 · 12월 50bp 인상 반영은 5% 미만, 25bp가 기본</span></span></div>
+      <div class="row"><span class="cd">12/8</span><span class="cw">화</span><span class="pill cpi">지표</span><span class="ev"><b>미 10월 무역수지</b> <span class="cw">직전 −1,050억 달러</span></span></div>
+      <div class="row"><span class="cd">12/9</span><span class="cw">수</span><span class="pill rate">금리</span><span class="ev"><b>FOMC(SEP) — 결과는 한국시간 12/10 새벽</b> <span class="cw">25bp 인상은 기정사실로 반영 · 증액은 FOMC 전후 소폭</span></span></div>
+      <div class="row"><span class="cd">12/10</span><span class="cw">목</span><span class="pill cpi">지표</span><span class="ev"><b>미 11월 CPI(22:30)</b> <span class="cw">시장 전망 전월 대비 전체 · 근원 모두 0.2% · 이번에는 FOMC보다 CPI가 관건 — 전체 지수보다 근원</span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">03</span> 추천 포지션 상세</h3>
+    <div class="play dtl">
+      <div class="ply">
+        <div class="rk">1</div>
+        <div class="ph"><span class="badge long">델타</span><span class="nm">앞쪽 위주 델타 보유 — 2년 중심 매수</span><span class="sb">12/1 추천 · 진입 2년 4.83~4.85 → 12/4 종가 4.798 · +3.2~+5.2bp 이익 — 증액은 FOMC 전후 소폭 · CPI 전까지 완료</span></div>
+        <div class="lv4"><span><i>진입</i><b>2년 4.83~4.85</b></span><span><i>12/4 종가</i><b>4.798</b></span><span><i>60일 평균</i><b>4.723</b></span><span><i>증액</i><b>FOMC 전후 · CPI 전</b></span></div>
+        <div class="pn u">+3.2~+5.2bp 이익</div>
+        <div class="ws"><div class="why"><b>근거</b><span>금리가 오를 때 뒤쪽이 더 취약한 구간 — 2년 4.83~4.85부터는 앞쪽 위주 델타 보유가 유효하다는 판단. 12/4 미 11월 고용 −0.6만에 2년이 8.0bp 내려 4.798 — 진입 구간보다 3.2~5.2bp 아래로 판단 적중, 10년도 5.091 → 5.013(−7.8bp). 2년은 인상 후 정책금리 중간값 4.125% 대비 +67bp, 캐리를 고려해도 앞쪽이 유리.</span></div><div class="why"><b>리스크</b><span>12/9 FOMC(결과는 한국시간 12/10 새벽) · 12/10 CPI — 증액은 FOMC 전후 소폭, CPI 전까지 완료. 이번에는 FOMC보다 CPI가 관건(전체 지수보다 근원). 12/4 강세는 5년이 −9.2bp로 2년보다 컸다.</span></div></div>
+      </div>
+      <div class="ply">
+        <div class="rk">2</div>
+        <div class="ph"><span class="badge long">커브</span><span class="nm">미 2-5 스티프너 — 2년 매수 · 5년 매도</span><span class="sb">11/25 마감 추천 · 진입 4.85bp → 12/4 종가 5.25bp · +0.40bp 이익 — 작게</span></div>
+        <div class="lv4"><span><i>미 2-5</i><b>5.25bp</b></span><span><i>60일 z</i><b>−1.33</b></span><span><i>60일 평균</i><b>12.7</b></span><span><i>250일 범위</i><b>2.4~27.4</b></span></div>
+        <div class="pn u">+0.40bp 이익</div>
+        <div class="ws"><div class="why"><b>근거</b><span>미 2-5는 5.25bp(−1.15)로 진입 레벨(4.85)보다 0.40bp 넓다 — 12/4 고용 부진에 2년 −8.0bp · 5년 −9.2bp로 5년이 더 내려 이익이 1.55bp에서 0.40bp로 줄었다. 2-10 21.45(+0.20) · 5-10 16.20(+1.35) · 2-5-10 10.95(+2.50). 12월 롤 전 확대는 10번 중 7번.</span></div><div class="why"><b>리스크</b><span>12/9 FOMC · 12/10 CPI에서 5년이 다시 주도해 내리면 진입 레벨 4.85 아래로 좁혀질 수 있다 — 250일 최저는 2.4. 작게 유지.</span></div></div>
+      </div>
+      <div class="ply minor">
+        <div class="rk">3</div>
+        <div class="ph"><span class="badge obs">뷰</span><span class="nm">한국보다 미국 채권 — 추가 강세 요인이 더 크다</span><span class="sb">11/23 판단 유지 · 12/4 한-미 10년 금리차 +3.8bp</span></div>
+        <div class="lv4"><span><i>현재</i><b>4.798 · 5.013</b></span><span><i>KR10−US10</i><b>−109.6</b></span><span><i>전일 대비</i><b>+3.8</b></span><span><i>60일 z</i><b>−0.88</b></span></div>
+        <div class="pn u">미국 우위</div>
+        <div class="ws"><div class="why"><b>근거</b><span>한국보다 미국 채권의 추가 강세 요인이 더 크다는 판단 유지. KR10−US10 −109.6(+3.8) — 60일 범위 −121.2~−39.1.</span></div><div class="why"><b>리스크</b><span>12/4 한국 10년 −4.0bp · 미국 10년 −7.8bp로 미국이 3.8bp 더 강했다 — 12/1 종가 이후 사흘 동안 한국 10년 +6.2bp · 미국 −5.4bp.</span></div></div>
+      </div>
+      <div class="ply minor">
+        <div class="rk">4</div>
+        <div class="ph"><span class="badge obs">정리 완료</span><span class="nm">델타(2Y · 10Y 매수)</span><span class="sb">10/20 종가부터 · 11/5 종가 기준 정리</span></div>
+        <div class="lv4"><span><i>진입</i><b>4.78 · 5.11</b></span><span><i>정리</i><b>4.463 · 4.837</b></span><span><i>현재</i><b>4.798 · 5.013</b></span><span><i>타겟</i><b>4.37~4.41 · 4.75</b></span></div>
+        <div class="pn u">+32 · +28bp</div>
+        <div class="ws"><div class="why"><b>근거</b><span>정리 레벨 대비 2Y +33.5bp · 10Y +17.6bp.</span></div><div class="why"><b>리스크</b><span>2Y는 진입 레벨 4.78 위 1.8bp, 10Y는 5.11 아래 9.8bp.</span></div></div>
+      </div>
+      <div class="dont"><span class="dk">하지 않는다</span><span class="dx">요건 미달 커브 포지션(2-10 · 10-30)</span></div>
+    </div>
+    <p style="margin:8px 0 0;font-size:11px;color:var(--ink3)">※ 커브 · 선물 · 금리 레벨의 괴리가 크거나 추세가 나온 포지션만 적는다. 요건 미달 — 2-10 21.45(z −1.28) · 5-10 16.20(z −0.83) · 10-30 35.85(z +0.03) · 2-5-10 10.95(z +1.11). 2-10 스티프너는 15~16까지 좁혀질 때 진입하는 계획이라 아직 올리지 않는다.</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">04</span> 매크로 현안 &amp; 커브 괴리</h3>
+    <div class="mc">
+      <div class="box">
+        <p><b>12/4 — 11월 고용이 감소로 나오며 금리 하락, 5년이 가장 강세.</b> 11월 비농업 고용은 −0.6만으로 시장 전망(+9만 안팎)을 크게 밑돌았고 9~10월은 합산 7.8만 하향. 12월 50bp 인상 반영은 5% 미만으로 줄어 25bp 인상이 기본. 종가 <b>2Y 4.798 · 5Y 4.851 · 10Y 5.013 · 30Y 5.371</b> — 2년 −8.0bp · 5년 −9.2bp · 10년 −7.8bp · 30년 −5.4bp. 2-5 5.25(−1.15) · 2-10 21.45(+0.20) · 5-10 16.20(+1.35) · 10-30 35.85(+2.45). → 2년은 60일 평균(4.723) 위 7.5bp, 10년은 평균(5.037) 아래 2.4bp.</p>
+        <p><b>시장 — 다우 −0.77% · S&amp;P500 −1.47% · 나스닥 −2.37% · WTI 83.15(−1.43%) · VIX 21.67.</b> AI 관련 우려가 다시 부각되며 기술주 중심으로 급락 — 대형 AI 기업의 4분기 매출 목표 미달 보도와 대형 반도체 기업의 분기보고서 제출 지연이 겹쳤다. 비트코인은 지난주 5만 달러를 내준 뒤 주말 4.2만 달러 부근까지 내렸다가 4.6만 달러대 — 양자컴퓨터에 따른 암호 체계 우려에 현물 ETF 자금 유출과 차입 매수 포지션의 연쇄 청산이 겹쳤다. 달러/엔 161.05(+0.33). 한국은 12/4 코스피 −5.01% 속 국고 3년 −2.8bp · 10년 −4.0bp · 30년 −6.0bp, KR10−US10 −109.6(+3.8). → 일정은 12/9 FOMC(결과는 한국시간 12/10 새벽) · 12/10 11월 CPI.</p>
+        <p><b>뷰 — 금리가 오르면 뒤쪽이 취약, 2년 4.83~4.85부터는 앞쪽 위주 델타 보유.</b> 12/4 고용 부진에 2년 4.878 → 4.798(−8.0bp) · 10년 5.091 → 5.013(−7.8bp)로 판단 적중 — 2년 종가는 진입 구간보다 3.2~5.2bp 아래. 앞쪽은 12월 인상과 1월 추가 인상까지 상당 부분 반영(2년은 인상 후 정책금리 중간값 4.125% 대비 +67bp). 금리 상승의 드라이버는 주식 강세 재개와 발행 증가로 뒤쪽 재료이고, 캐리를 고려해도 앞쪽이 유리. 증액은 FOMC 전후 소폭 · CPI 전까지 완료 — 이번에는 FOMC보다 CPI가 관건이며 전체 지수는 낮게 나올 가능성이 높으나 초점은 근원. 커브는 2-10이 15~16까지 좁혀지면 스티프너(2년 매수 · 10년 매도) 진입 · 손절 3bp, 10년 5.10 상회 시 10년 매도분 환매. 인상 사이클에서는 커브가 역전까지 갈 수 있어 손절은 타이트하게. → <b>오늘 예상 밴드 2Y 4.776~4.849 · 10Y 4.9774~5.056.</b></p>
+      </div>
+      <div class="box">
+        <table class="ctable">
+          <thead><tr><th>커브</th><th>12-04(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead>
+          <tbody>
+            <tr><td>2-5</td><td>5.2</td><td class="cool">−1.1</td><td class="zbar">−1.33σ</td></tr>
+            <tr><td>2-10</td><td>21.4</td><td class="hot">+0.2</td><td class="zbar">−1.28σ</td></tr>
+            <tr><td>5-10</td><td>16.2</td><td class="hot">+1.4</td><td class="zbar">−0.83σ</td></tr>
+            <tr><td>10-30</td><td>35.9</td><td class="hot">+2.5</td><td class="zbar">+0.03σ</td></tr>
+            <tr><td>2-5-10 버터</td><td>10.9</td><td class="hot">+2.5</td><td class="zbar">+1.11σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ <b>12-04 미국 국채 현물 금리</b> 기준 · z는 <b>60영업일 롤링</b> · 10-20 · 20-30은 제외<br>※ <b>2-5 5.25(−1.15) · 2-10 21.45(+0.20)</b> · 5-10 16.20(+1.35) · 10-30 35.85(+2.45) · 2-5-10 10.95(+2.50)<br>※ 절대 레벨 <b>2년 4.798 · 10년 5.013</b> — 60일 z +0.65 / −0.19 · 60일 레인지 2Y 4.395~4.932 · 10Y 4.790~5.287</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script>
+(function(){
+  var sel=document.getElementById('histsel'); if(!sel) return;
+  var inArc=location.pathname.indexOf('/archive/')>=0;
+  var root=inArc?'../../':'';
+  var parts=location.pathname.split('/');
+  var page=parts[parts.length-1]||'index.html';
+  fetch(root+'archive/dates.json?_='+Date.now()).then(function(r){return r.json();}).then(function(dates){
+    var cur=inArc?location.pathname.split('/archive/')[1].split('/')[0]:'latest';
+    var h='<option value="latest"'+(cur==='latest'?' selected':'')+'>최신</option>';
+    dates.slice().sort().reverse().forEach(function(d){h+='<option value="'+d+'"'+(cur===d?' selected':'')+'>'+d+'</option>';});
+    sel.innerHTML=h;
+    sel.onchange=function(){
+      var v=sel.value;
+      location.href=(v==='latest')?(root+page):(root+'archive/'+v+'/'+page);
+    };
+  }).catch(function(){ if(sel.parentNode) sel.parentNode.style.display='none'; });
+})();
+</script>
+<script>
+(function(){
+  var ko=true;
+  var L=ko?['펼치기 ▾','접기 ▴']:['Show ▾','Hide ▴'];
+  Array.prototype.forEach.call(document.querySelectorAll('section'),function(sec){
+    if(sec.closest&&sec.closest('aside'))return;
+    var h=sec.querySelector(':scope>.sec-h'),n=h&&h.querySelector('.n');
+    if(!n||parseInt(n.textContent,10)<3)return;
+    sec.classList.add('fold','closed');
+    var t=document.createElement('span');t.className='fold-t';h.appendChild(t);
+    h.setAttribute('role','button');h.tabIndex=0;
+    function upd(){t.textContent=sec.classList.contains('closed')?L[0]:L[1];h.setAttribute('aria-expanded',!sec.classList.contains('closed'));}
+    function tog(){sec.classList.toggle('closed');upd();}
+    h.addEventListener('click',tog);
+    h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}});
+    upd();
+  });
+})();
+</script>
