@@ -1,0 +1,661 @@
+<title>KTB Desk · 2026-12-08</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b;
+    --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;
+    --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+    --sans:system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root{
+      --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+      --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+      --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+      --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}}
+  :root[data-theme="light"]{
+    --bg:#f5f3ec; --panel:#fffdf8; --panel2:#efece2; --ink:#1c2129; --ink2:#4a525e; --ink3:#828b98;
+    --line:#ddd8ca; --line2:#e9e5d8; --gold:#9a7320; --gold-soft:#c8a24a;
+    --long:#1f7a5c; --long-bg:#e2efe7; --short:#b23b3b; --short-bg:#f4e3e0; --flat:#9a7320; --flat-bg:#f0e8d4;
+    --up:#1f7a5c; --down:#b23b3b; --rate:#7a5bb2; --rate-bg:#ece5f5; --cpi:#2f6fb0; --cpi-bg:#e2edf6; --auc:#9a7320; --auc-bg:#f0e8d4;}
+  :root[data-theme="dark"]{
+    --bg:#0e1218; --panel:#161c25; --panel2:#1c232e; --ink:#e8eaed; --ink2:#a7b0bd; --ink3:#6b7480;
+    --line:#2a323d; --line2:#232b35; --gold:#d7ad52; --gold-soft:#8a6d2b;
+    --long:#3fae83; --long-bg:#16302a; --short:#e0716e; --short-bg:#331f1f; --flat:#d7ad52; --flat-bg:#2c2718;
+    --up:#3fae83; --down:#e0716e; --rate:#b49ae0; --rate-bg:#241d33; --cpi:#6ea8db; --cpi-bg:#16273a; --auc:#d7ad52; --auc-bg:#2c2718;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1400px;margin:0 auto;padding:26px 22px 46px}
+  section{margin-top:22px}
+  .sec-h{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:10px;margin:0 0 12px}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .sec-h .n{font-family:var(--mono);color:var(--ink3);font-weight:600}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
+  .mast h1{margin:0;font-size:24px;letter-spacing:-.01em;font-weight:800}
+  .mast .sub{color:var(--ink2);font-size:12.5px;margin-top:4px}
+  .upd{display:inline-block;margin-top:9px;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);background:var(--flat-bg);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 12px}
+  .upd b{color:var(--ink);font-weight:800}
+  .contact{margin-top:7px;font-size:11.5px;color:var(--ink2)}
+  .contact b{color:var(--ink);font-weight:600}
+  .contact a{color:var(--gold);text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  .contact .sep{color:var(--line);margin:0 8px}
+  .brand{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+  .brand .emblem{height:26px;width:auto;flex:none;display:block}
+  .brand .bn{font-size:14.5px;font-weight:800;letter-spacing:-.01em;color:#00857a}
+  .brand .bn .en{color:var(--ink3);font-weight:600;font-size:11.5px;margin-left:6px;letter-spacing:.01em}
+  @media (prefers-color-scheme:dark){.brand .bn{color:#2fb3a6}}
+  :root[data-theme="dark"] .brand .bn{color:#2fb3a6}
+  :root[data-theme="light"] .brand .bn{color:#00857a}
+  .lang{display:flex;gap:5px;justify-content:flex-end;margin-bottom:7px}
+  .lang a{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);text-decoration:none;padding:1px 7px;border:1px solid var(--line);border-radius:4px}
+  .lang a.on{color:var(--gold);border-color:var(--gold-soft)}
+  .histwrap{display:flex;justify-content:flex-end;align-items:center;gap:5px;margin-bottom:7px;font-size:11px;color:var(--ink3)}
+  .histwrap select{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--ink2);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:2px 5px;cursor:pointer}
+  .asof{text-align:right;font-size:11.5px;color:var(--ink2);line-height:1.7}
+  .asof .d{font-family:var(--mono);color:var(--ink);font-size:13px;font-weight:700}
+  .tag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:3px;padding:1px 6px}
+
+  .keys{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap}
+  .keychip{flex:1;min-width:158px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:9px 13px}
+  .keychip.hot{border-left-color:var(--down)}
+  .keychip .dd{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);letter-spacing:.03em}
+  .keychip.hot .dd{color:var(--down)}
+  .keychip .ev{font-size:13px;font-weight:600;margin-top:2px}
+  .keychip .dt{font-family:var(--mono);font-size:10.5px;color:var(--ink3);margin-top:1px}
+
+  .cal{columns:2;column-gap:16px}
+  @media(max-width:720px){.cal{columns:1}}
+  .cal .row{break-inside:avoid;display:flex;align-items:center;gap:9px;padding:5px 0;border-bottom:1px solid var(--line2);font-size:12.5px}
+  .cal .cd{font-family:var(--mono);font-weight:700;color:var(--ink);white-space:nowrap;font-size:12px}
+  .cal .cw{color:var(--ink3);font-size:11px}
+  .pill{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;white-space:nowrap}
+  .pill.auc{color:var(--auc);background:var(--auc-bg)} .pill.rate{color:var(--rate);background:var(--rate-bg)} .pill.cpi{color:var(--cpi);background:var(--cpi-bg)} .pill.fut{color:var(--long);background:var(--long-bg)}
+  .cal .ev{color:var(--ink2)}
+  .cal .row.today{background:var(--panel2);border-radius:5px;padding-left:6px;padding-right:6px}
+
+  .mc{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+  @media(max-width:820px){.mc{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .box p{margin:0 0 8px;font-size:13px;color:var(--ink2)} .box p:last-child{margin-bottom:0} .box p b{color:var(--ink)}
+  .ctable{width:100%;border-collapse:collapse;font-size:12.5px}
+  .ctable th,.ctable td{padding:5px 8px;text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line2)}
+  .ctable th{font-family:var(--sans);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .ctable td:first-child,.ctable th:first-child{text-align:left;font-weight:700;color:var(--ink)}
+  .ctable tr:last-child td{border-bottom:0}
+  .zbar{color:var(--short);font-weight:700} .hot{color:var(--down)} .cool{color:var(--up)}
+
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 13px 11px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .chd{display:flex;justify-content:space-between;align-items:baseline}
+  .chd .name{font-weight:800;font-size:16px}
+  .chd .name span{color:var(--ink3);font-weight:500;font-size:11px;margin-left:2px}
+  .chd .px{font-family:var(--mono);font-size:18px;font-weight:800}
+  .pxwrap{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15}
+  .pxsub{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--ink3);margin-top:1px}
+  .pxsub b{color:var(--gold)}
+  .bands{display:flex;flex-direction:column;gap:9px}
+  .bd .bl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;flex-wrap:wrap;gap:0 6px}
+  .bd .bl .k{font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:700}
+  .bd .bl .r{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--ink)}
+  .bd .bl .r .lo{color:var(--long)} .bd .bl .r .hi{color:var(--short)} .bd .bl .r .sep{color:var(--ink3);margin:0 3px}
+  .track{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--long) 22%,transparent),var(--panel2),color-mix(in srgb,var(--short) 22%,transparent));border:1px solid var(--line2)}
+  .dot{position:absolute;top:50%;width:11px;height:11px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--gold-soft)}
+  .pos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:9px;border-top:1px solid var(--line2)}
+  .badge{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:5px;white-space:nowrap}
+  .badge.long{color:var(--long);background:var(--long-bg)} .badge.short{color:var(--short);background:var(--short-bg)} .badge.flat{color:var(--flat);background:var(--flat-bg)}
+  .pos .act{font-size:11.5px;color:var(--ink);font-weight:600}
+  .pos .meta{flex-basis:100%;font-family:var(--mono);font-size:10px;color:var(--ink3);text-align:left;line-height:1.55}
+
+  .low{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.low{grid-template-columns:1fr}}
+  .flow table{width:100%;border-collapse:collapse;font-size:12px}
+  .flow th,.flow td{padding:6px 9px;text-align:right;font-family:var(--mono);border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+  .flow th{font-family:var(--sans);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .flow td:first-child,.flow th:first-child{text-align:left;color:var(--ink2)}
+  .flow tr:last-child td{border-bottom:0}
+  .flow .pl{color:var(--up)} .flow .mn{color:var(--down)}
+  .pv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .pv li{display:flex;gap:9px;font-size:12.5px;color:var(--ink2)}
+  .pv .t{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink);background:var(--panel2);border:1px solid var(--line2);border-radius:4px;padding:1px 6px;height:fit-content;white-space:nowrap;min-width:44px;text-align:center}
+  .pv b{color:var(--ink)}
+  .live{font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:#fff;background:var(--down);padding:1px 7px;border-radius:3px;vertical-align:middle}
+  @media(prefers-reduced-motion:no-preference){.live{animation:pulse 2.2s infinite}}
+  @keyframes pulse{50%{opacity:.45}}
+  .feed-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+  .feed-item{display:flex;gap:13px;padding:10px 15px;border-bottom:1px solid var(--line2)}
+  .feed-item:last-child{border-bottom:0}
+  .feed-item:first-child{background:color-mix(in srgb,var(--gold) 6%,transparent)}
+  .feed-item.urgent{background:color-mix(in srgb,var(--short) 12%,transparent)}
+  .ubadge{font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--down);padding:1px 5px;border-radius:3px;margin-right:5px;vertical-align:middle}
+  .feed-time{font-family:var(--mono);font-size:11px;color:var(--ink3);white-space:nowrap;min-width:104px;font-weight:600;padding-top:1px}
+  .feed-msg{font-size:13px;color:var(--ink);white-space:pre-wrap;line-height:1.55}
+  .feed-empty{padding:16px;color:var(--ink3);font-size:12.5px;text-align:center}
+  .foot{margin-top:20px;font-size:11px;color:var(--ink3);line-height:1.7;border-top:1px solid var(--line);padding-top:12px}
+  .foot b{color:var(--ink2)}
+  .cols{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:24px;align-items:start}
+  .colmain{min-width:0}
+  .colside{position:sticky;top:14px;align-self:start;min-width:0}
+  .colside section{margin-top:0}
+  .colside .feed-list{max-height:calc(100vh - 46px);overflow-y:auto;overscroll-behavior:contain}
+  .colside .feed-item{flex-direction:column;gap:4px;padding:11px 14px}
+  .colside .feed-time{min-width:0;font-size:10.5px}
+  .colside .feed-msg{font-size:12.5px;line-height:1.5}
+  .feed-body{flex:1;min-width:0}
+  .feed-msg.clip{max-height:16.5em;overflow:hidden;position:relative}
+  .feed-msg.clip:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.4em;background:linear-gradient(to bottom,transparent,var(--panel))}
+  .feed-item:first-child .feed-msg.clip:after{background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--gold) 6%,var(--panel)))}
+  .feed-more{margin-top:7px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--gold);background:none;border:1px solid var(--line);border-radius:4px;padding:3px 9px;cursor:pointer}
+  .feed-more:hover{border-color:var(--gold-soft)}
+  @media(max-width:1180px){.cols{grid-template-columns:1fr}.colside{position:static}.colside section{margin-top:22px}.colside .feed-list{max-height:none}.colside .feed-item{flex-direction:row;gap:13px}.colside .feed-time{min-width:104px;font-size:11px}.colside .feed-msg{font-size:13px}}
+  @media print{.cols{display:block}.colside{position:static}.colside section{margin-top:22px}.colside .feed-list{max-height:none;overflow:visible}.feed-msg.clip{max-height:none}.feed-msg.clip:after{display:none}.feed-more{display:none}}
+  /* fold */
+  section.fold>.sec-h{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+  section.fold>.sec-h::after{order:1}
+  section.fold>.sec-h .fold-t{order:2;font-family:var(--mono);font-size:10px;font-weight:600;color:var(--ink2);text-transform:none;letter-spacing:0;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card,transparent);white-space:nowrap}
+  section.fold.closed>.sec-h{margin-bottom:0}
+  section.fold.closed>.sec-h .fold-t{color:var(--gold);border-color:var(--gold)}
+  section.fold.closed>*:not(.sec-h){display:none}
+  @media print{section.fold.closed>*:not(.sec-h){display:block}section.fold>.sec-h .fold-t{display:none}}
+  /* trd */
+  .tcard .bands{gap:12px}
+  .trd{display:flex;flex-direction:column;gap:5px}
+  .trd .trh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .trd .tn{font-weight:800;font-size:13px;color:var(--ink)} .trd .tn span{color:var(--ink3);font-weight:500;font-size:10.5px;margin-left:3px}
+  .trd .tp{font-family:var(--mono);font-size:12.5px;font-weight:800;white-space:nowrap} .trd .tp.u{color:var(--up)} .trd .tp.d{color:var(--down)}
+  .trd .trl{font-family:var(--mono);font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums} .trd .trl b{color:var(--ink);font-size:13.5px} .trd .trl .arr{color:var(--ink3);margin:0 5px}
+  .trd .track{background:linear-gradient(90deg,color-mix(in srgb,var(--short) 22%,transparent),var(--panel2),color-mix(in srgb,var(--long) 22%,transparent))}
+  .trd .tick{position:absolute;top:-4px;width:2px;height:14px;border-radius:1px;background:var(--ink3);transform:translateX(-50%)}
+  .trd .trm{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-family:var(--mono);font-size:10px;color:var(--ink3);white-space:nowrap}
+  .trd .trm .ok{color:var(--up);font-weight:700;overflow:hidden;text-overflow:ellipsis}
+  /* v1110 */
+  .play{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:14px 16px 12px}
+  .play .pk{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .play .pv1{margin:5px 0 0;font-size:20px;line-height:1.38;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+  .play .pv1 em{font-style:normal;color:var(--gold);white-space:nowrap}
+  .play .psub{margin:6px 0 0;font-size:12.5px;color:var(--ink2)}
+  .plays{margin-top:12px}
+  .play{container-type:inline-size}
+  .ply{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,1.15fr) minmax(64px,auto);grid-template-areas:"rk ph lv pn" ". ws ws ws";gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
+  .ply .rk{grid-area:rk;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink3)}
+  .ply .ph{grid-area:ph;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px}
+  .ply .nm{font-size:14.5px;font-weight:800;color:var(--ink)}
+  .ply .sb{font-size:10.5px;color:var(--ink3)}
+  .ply .ws{grid-area:ws;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .ply .why{font-size:11.5px;line-height:1.45;color:var(--ink2);display:flex;gap:7px}
+  .ply .why b{flex:none;min-width:36px;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink3);padding-top:1px}
+  .ply .lv4{grid-area:lv;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .ply .lv4 span{display:flex;flex-direction:column;gap:1px;background:var(--panel2);border-radius:6px;padding:5px 6px;min-width:0}
+  .ply .lv4 i{font-style:normal;font-size:9.5px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ply .lv4 b{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.25}
+  .ply .pn{grid-area:pn;font-family:var(--mono);font-size:14px;font-weight:800;text-align:right;color:var(--ink2);white-space:nowrap}
+  .ply .pn.u{color:var(--up)} .ply .pn.d{color:var(--down)}
+  @container (max-width:700px){.ply{grid-template-columns:18px minmax(0,1fr) auto;grid-template-areas:"rk ph pn" "lv lv lv" "ws ws ws"}.ply .pn{font-size:13px}}
+  @container (max-width:420px){.ply .lv4{gap:4px}.ply .lv4 span{padding:4px 5px}.ply .lv4 b{font-size:11px}.ply .lv4 i{font-size:9px}.ply.minor .ws{display:none}.ply .nm{font-size:14px}}
+  .play.top{padding:12px 14px 4px}
+  .rgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .rg{background:var(--panel2);border-radius:8px;padding:8px 11px;display:flex;flex-direction:column;gap:1px;min-width:0}
+  .rg .rk2{font-size:10.5px;font-weight:700;color:var(--ink3);letter-spacing:.03em}
+  .rg .rv{font-family:var(--mono);font-size:19px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.3}
+  .rg .rv .lo{color:var(--long)} .rg .rv .hi{color:var(--short)} .rg .rv i{font-style:normal;font-weight:500;color:var(--ink3);margin:0 5px}
+  .rg .rs{font-family:var(--mono);font-size:10.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .rg .rs b{color:var(--gold)}
+  .rg.sm .rv{font-size:15px;line-height:1.65}
+  .p3h{margin:10px 0 5px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+  .p3r{display:grid;grid-template-columns:14px auto auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm lv pn";gap:3px 9px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2)}
+  .p3r .rk{grid-area:rk;font-family:var(--mono);font-size:12.5px;font-weight:800;color:var(--ink3)}
+  .p3r .badge{grid-area:bd} .p3r .nm{grid-area:nm;font-size:14px;font-weight:800;white-space:nowrap}
+  .p3r .lvt{grid-area:lv;min-width:0;font-size:12px;color:var(--ink2)} .p3r .lvt b{color:var(--ink);font-family:var(--mono);font-size:12px}
+  .p3r .pn{grid-area:pn;font-family:var(--mono);font-size:13px;font-weight:800;color:var(--ink2);white-space:nowrap;text-align:right}
+  .p3r .pn.u{color:var(--up)} .p3r .pn.d{color:var(--down)}
+  @container (max-width:640px){.p3r{grid-template-columns:14px auto minmax(0,1fr) auto;grid-template-areas:"rk bd nm pn" ". lv lv lv"}.p3r .nm{white-space:normal}}
+  @container (max-width:420px){.rgs{grid-template-columns:1fr 1fr;gap:6px}.rg{padding:7px 9px}.rg .rv{font-size:15px}.rg .rv i{margin:0 3px}.rg.sm .rv{font-size:13px}}
+  .play.dtl{margin-top:0;border-top:1px solid var(--line);padding-top:2px}
+  .play.dtl .ply:first-child{border-top:0}
+  .badge.obs{color:var(--ink2);background:var(--panel2)}
+  .dont{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-top:10px;border-top:1px solid var(--line2);font-size:11.5px}
+  .dont .dk{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--short)}
+  .dont .dx{color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  .dont .dx::before{content:"✕ ";color:var(--short);font-weight:700}
+  @media(max-width:560px){.play{padding:12px 12px 10px}.play .pv1{font-size:17px}}
+  .nums{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:12px}
+  .num{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-width:0}
+  .num .k{font-size:10px;font-weight:700;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .num .v{font-family:var(--mono);font-size:14.5px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3;white-space:nowrap}
+  .num .c{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--ink3);white-space:nowrap}
+  .num .c.u{color:var(--up)} .num .c.d{color:var(--down)}
+  @media(max-width:1500px){.nums{grid-template-columns:repeat(5,minmax(0,1fr))}}
+  @media(max-width:560px){.nums{gap:5px}.num{padding:6px 6px}.num .v{font-size:12px}.num .c{font-size:10px}.num .k{font-size:9.5px}}
+  .play+.nums+.keys,.nums+.keys{margin-top:10px}
+  .keychip.hot{color:var(--ink)}
+  @media(max-width:560px){.mast .sub{display:none}.keychip{min-width:100%}}
+  .lad{display:flex;flex-direction:column}
+  .lr{display:grid;grid-template-columns:36px 1fr 1.35fr 50px;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line2);font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+  .lr:last-child{border-bottom:0}
+  .lr span{text-align:right} .lr span:first-child{text-align:left}
+  .lr.lh{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.05em;color:var(--ink3);padding-top:0}
+  .lr .lt{font-weight:800;color:var(--ink)}
+  .lr .la i{font-style:normal;font-size:10px;color:var(--ink3);margin-left:3px}
+  .lr .ld{font-weight:800;color:var(--up)}
+  .lr.near{background:var(--flat-bg);border-radius:5px;padding-left:6px;padding-right:6px;border-bottom-color:transparent}
+  .lr.near .ld{color:var(--gold)}
+  /* /v1110 */
+</style>
+
+<div class="wrap">
+  <div class="mast">
+    <div>
+      <h1>KTB Desk</h1>
+      <div class="sub">Calendar · Curve dislocations · Level bands &amp; positioning · Flows · Review/Preview</div>
+      <div class="upd">Updated daily <b>08:30~09:00</b> KST · reflects the prior 19:30 NY close</div>
+    </div>
+    <div class="asof">
+      <div class="lang"><a class="on" href="en.html">KTB</a><a href="us_en.html">UST</a><a href="index.html">KO</a><a class="on" href="en.html">EN</a></div>
+      <div class="histwrap">📅 <select id="histsel" aria-label="Past reports"><option>Past reports</option></select></div>
+      <span class="tag">Desk Daily</span><br>
+      Report <span class="d">2026-12-08 (Tue)</span><br>
+      Based on 12-07 close
+    </div>
+  </div>
+
+  <div class="cols">
+  <div class="colmain">
+  <!--BODY-->
+  <section class="play top">
+    <div class="rgs">
+      <div class="rg"><span class="rk2">3Y fut · expected band</span><span class="rv"><b class="lo">103.46</b><i>~</i><b class="hi">103.74</b></span><span class="rs">exp. open <b>103.64</b> (+7 ticks)</span></div>
+      <div class="rg"><span class="rk2">10Y fut · expected band</span><span class="rv"><b class="lo">108.93</b><i>~</i><b class="hi">109.80</b></span><span class="rs">exp. open <b>109.62</b> (+32 ticks)</span></div>
+      <div class="rg sm"><span class="rk2">UST 2Y · exp. band</span><span class="rv"><b class="lo">4.776</b><i>~</i><b class="hi">4.849</b></span><span class="rs">12/7 close 4.791 · −0.7bp</span></div>
+      <div class="rg sm"><span class="rk2">UST 10Y · exp. band</span><span class="rv"><b class="lo">4.9774</b><i>~</i><b class="hi">5.056</b></span><span class="rs">12/7 close 4.994 · −1.9bp</span></div>
+    </div>
+    <div class="p3h">RECOMMENDED POSITIONS · WITH DECEMBER-ROLL (12/15) SEASONALITY — 2016–2025</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">Paid off</span><span class="nm">US front-end-centred duration</span><span class="lvt"><b>recommended 12/1 · entry at a 2Y of 4.83~4.85 → 4.791 at the 12/7 close — the call paid off</b> · −8.7bp from 4.878 on 12/3 (the 10Y also 5.091 → 4.994 · −9.7bp) · the back end is the more vulnerable part when yields rise — front-end-centred · add modestly around the FOMC, finish before CPI</span><span class="pn u">+3.9~+5.9bp gain</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">US</span><span class="nm">US 2-5 steepener</span><span class="lvt"><b>recommended at the 11/25 close · 4.85bp (11/24 close) → 3.65bp at the 12/7 close</b> · into a loss on a 1.60bp narrowing on 12/7 (2Y −0.7 · 5Y −2.3) · 250-day low 2.4 · widened ahead of the December roll in 7 years of 10 — small size</span><span class="pn d">−1.20bp loss</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge obs">Roll</span><span class="nm">Futures 3-10 steepener</span><span class="lvt"><b>recommended on the morning of 11/24 · 18.7 → 13.9 at the 12/7 close</b> · 1.2bp narrower on 12/7 — a rally led by 5–10Y (implied yields −4.2 in the 3Y contract · −5.4 in the 10Y) · cash 3-10 at 16.9 (−1.1) · widened from the roll to year-end in 5 of the last 6 years — small size, add around the roll (12/15)</span><span class="pn d">−4.8bp loss</span></div>
+      <div class="p3r"><span class="rk">4</span><span class="badge obs">Small</span><span class="nm">Cash switch 26-5 → 25-4</span><span class="lvt"><b>recommended on the morning of 11/24 · 1.1 → 3.9bp at the 12/7 close</b> · 1.6bp wider on 12/7 (26-5 −3.6 · 25-4 −2.0) · <b>25-4, the line bought, is in the 12/16 KTB buyback (KRW 0.2tn)</b> — small size</span><span class="pn d">−2.8bp loss</span></div>
+      <div class="p3r"><span class="rk">5</span><span class="badge obs">Dropped</span><span class="nm">3-10-30 butterfly — short 10Y</span><span class="lvt"><b>dropped at the 12/1 close of −13.0 with a 7.5bp gain (recommended 11/24 at −5.5)</b> · −6.2 on 12/7 — left on, it would have given back 6.8bp in four days · 30Y 26-8 from a 3.870 award to 3.977</span><span class="pn u">+7.5bp gain</span></div>
+  </section>
+
+  <div class="nums">
+    <div class="num"><div class="k">KTB 3Y</div><div class="v">3.701</div><div class="c u">−3.6bp</div></div>
+    <div class="num"><div class="k">KTB 10Y</div><div class="v">3.870</div><div class="c u">−4.7bp</div></div>
+    <div class="num"><div class="k">KTB 30Y</div><div class="v">3.977</div><div class="c u">−3.5bp</div></div>
+    <div class="num"><div class="k">3Y fut</div><div class="v">103.57</div><div class="c u">+12 ticks</div></div>
+    <div class="num"><div class="k">10Y fut</div><div class="v">109.30</div><div class="c u">+47 ticks</div></div>
+    <div class="num"><div class="k">UST 2Y</div><div class="v">4.791</div><div class="c u">−0.7bp</div></div>
+    <div class="num"><div class="k">UST 10Y</div><div class="v">4.994</div><div class="c u">−1.9bp</div></div>
+    <div class="num"><div class="k">USD/KRW</div><div class="v">1,314.4</div><div class="c f">−8.3</div></div>
+    <div class="num"><div class="k">WTI</div><div class="v">81.59</div><div class="c f">−1.88%</div></div>
+    <div class="num"><div class="k">KOSPI</div><div class="v">5,224</div><div class="c f">−0.34%</div></div>
+  </div>
+
+  <div class="keys">
+    <div class="keychip hot"><div class="dd">View</div><div class="ev"><b>The US call to hold front-end-centred duration from a 2Y of 4.83~4.85 is still paying — 2Y 4.791 · 10Y 4.994 (−8.7 · −9.7bp from 12/3).</b> In Korea the back end is the driver and the turn to steepening is under way as December begins (the 11/30 call, kept) — on 12/7 a rally led by 5–10Y took 3-10 to 16.9 (−1.1) and 10-30 to 10.7 (+1.2); over the four days since the 12/1 close the 3Y is +1.3 · the 10Y +1.5 · the 30Y +8.5bp. Adding to 3-10 waits for the roll (12/15)</div><div class="dt">today 3Y 103.46~103.74 · 10Y 108.93~109.80</div></div>
+    <div class="keychip hot"><div class="dd">12-07 Korea</div><div class="ev">The rally ran on across the curve, 5–10Y the most — <b>3Y 3.701 (−3.6) · 10Y 3.870 (−4.7) · 30Y 3.977 (−3.5)</b> · 3Y fut +12 ticks · 10Y fut +47, both closing at the high. The KRW 0.5tn KTB 3Y 26-12 auction cleared at 3.700 and the line closed at 3.671. Offshore −267 in the 3Y contract · −4,086 in the 10Y · the 10Y contract's cheapness shrank from 4.0 to 0.2 ticks</div><div class="dt">3-10 16.9 · 10-30 10.7</div></div>
+    <div class="keychip"><div class="dd">Today · issuance mix</div><div class="ev"><b>KTB International Conference today — the 2027 KTB issuance split by maturity is released after the close · RBA decision at 12:30 KST (the market expects a hold) · Japan 30Y auction result around 12:35.</b> Overnight in the US, a reversal in oil (WTI 81.59 · −1.88%) and a strong 3Y auction took the 2Y to 4.791 (−0.7) · the 10Y to 4.994 (−1.9) · Nasdaq −1.49%. KR10−US10 −112.4 (−2.8)</div><div class="dt">12/9 FOMC · 12/10 US CPI</div></div>
+  </div>
+
+  <section>
+    <h3 class="sec-h"><span class="n">01</span> Level Bands &amp; Award Barriers</h3>
+    <div class="cards">
+
+      <div class="card">
+        <div class="chd"><div class="name">3Y <span>KTB Fut · Dec</span></div><div class="pxwrap"><span class="px">103.57</span><span class="pxsub">Exp. open <b>103.64</b> <span style="color:var(--up)">(+7 ticks)</span></span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">Daily exp. band</span><span class="r"><span class="lo">103.46</span><span class="sep">~</span><span class="hi">103.74</span></span></div>
+            <div class="track"><div class="dot" style="left:39%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">12/7 high–low</span><span class="r"><span class="lo">103.44</span><span class="sep">~</span><span class="hi">103.57</span></span></div>
+            <div class="track"><div class="dot" style="left:100%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge obs">Little room in the front end</span><span class="act">1.6 ticks rich · 3.731%</span><span class="meta">12/7 103.44~103.57 (open 103.52 · 13 ticks) · closed at the high · inside the 12/7 expected band of 103.39~103.63 (the low 5 ticks above its floor · the high 6 ticks below its ceiling) · the 3Y benchmark at 3.701 sits at the 12/7 award of 3.700 for the new 26-12<br>offshore −267 (net 254,999) · securities +1,101 · banks +382 · open interest −14,147</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">10Y <span>KTB Fut · Dec</span></div><div class="pxwrap"><span class="px">109.30</span><span class="pxsub">Exp. open <b>109.62</b> <span style="color:var(--up)">(+32 ticks)</span></span></div></div>
+        <div class="bands">
+          <div class="bd">
+            <div class="bl"><span class="k">Daily exp. band</span><span class="r"><span class="lo">108.93</span><span class="sep">~</span><span class="hi">109.80</span></span></div>
+            <div class="track"><div class="dot" style="left:42%"></div></div>
+          </div>
+          <div class="bd">
+            <div class="bl"><span class="k">12/7 high–low</span><span class="r"><span class="lo">108.82</span><span class="sep">~</span><span class="hi">109.30</span></span></div>
+            <div class="track"><div class="dot" style="left:100%"></div></div>
+          </div>
+        </div>
+        <div class="pos"><span class="badge obs">The back end is the driver</span><span class="act">0.2 ticks cheap · 3.870%</span><span class="meta">12/7 108.82~109.30 (open 109.08 · 48 ticks) · closed at the high · inside the 12/7 expected band of 108.76~109.55 (the low 6 ticks above its floor · the high 25 ticks below its ceiling) · 10Y 3.870 is −11.5bp under the 11/16 award of 3.985<br>offshore −4,086 (net 121,428) · securities +3,265 · banks +238 · open interest −4,250 · KR10−US10 −112.4bp</span></div>
+      </div>
+
+      <div class="card">
+        <div class="chd"><div class="name">Award barriers <span>current yield − latest award</span></div></div>
+        <div class="lad">
+          <div class="lr lh"><span>Tenor</span><span>Now</span><span>Award</span><span>Gap</span></div>
+          <div class="lr near"><span class="lt">2Y</span><span>3.737</span><span class="la">3.690 <i>11/30</i></span><span class="ld">+4.7</span></div>
+          <div class="lr near"><span class="lt">3Y</span><span>3.671</span><span class="la">3.700 <i>12/7</i></span><span class="ld">−2.9</span></div>
+          <div class="lr"><span class="lt">5Y</span><span>3.767</span><span class="la">3.715 <i>11/23</i></span><span class="ld">+5.2</span></div>
+          <div class="lr"><span class="lt">10Y</span><span>3.870</span><span class="la">3.985 <i>11/16</i></span><span class="ld">−11.5</span></div>
+          <div class="lr near"><span class="lt">20Y</span><span>4.006</span><span class="la">4.000 <i>11/24</i></span><span class="ld">+0.6</span></div>
+          <div class="lr"><span class="lt">30Y</span><span>3.977</span><span class="la">3.870 <i>12/1</i></span><span class="ld">+10.7</span></div>
+          <div class="lr"><span class="lt">50Y</span><span>3.929</span><span class="la">4.040 <i>11/13</i></span><span class="ld">−11.1</span></div>
+        </div>
+        <div class="pos"><span class="badge flat">3Y · 10Y · 50Y below award</span><span class="act">30Y +10.7bp · 5Y +5.2bp · 2Y +4.7bp</span><span class="meta">30Y 26-8 at 3.977 is +10.7bp over the 12/1 highest accepted yield of 3.870 (+14.2bp the day before) · 5Y 26-9 at 3.767 is +5.2bp over the 11/23 award of 3.715 · 2Y 26-7 at 3.737 is +4.7bp over the 11/30 award of 3.690 · 20Y 26-10 at 4.006 is +0.6bp over the 11/24 award of 4.000<br>the 3Y row uses the 12/7 award (new 26-12 at 3.700 · KRW 0.5tn) — 26-12 at 3.671 is −2.9bp under it · the benchmark 26-5 at 3.701 is +5.1bp over its 11/9 award of 3.650 · 10Y 26-6 −11.5bp · new 26-13 at 3.797 (award 3.940, −14.3bp) · 50Y −11.1bp</span></div>
+      </div>
+
+    </div>
+    <p style="margin:10px 0 0;font-size:11px;color:var(--ink3)">※ The daily expected bands are the desk's own calls (expected open 3Y 103.64 · 10Y 109.62). The second band is the <b>12/7 high–low</b> (3Y 103.44~103.57 · 10Y 108.82~109.30). The dot is the <b>12-07 close</b>. Award barriers show current yield minus the latest award (bp) — positive means a yield above the award, where the auction paper is at a loss. The 3Y row uses the 12/7 award (the new 26-12 at 3.700 · KRW 0.5tn), the 30Y the 12/1 award (26-8, highest accepted 3.870 · weighted average 3.868 · bid-to-cover 267.0%), the 2Y the 11/30 award (26-7 at 3.690), the 20Y the 11/24 award (26-10 at 4.000) and the 50Y the 11/13 award (26-11 at 4.040).</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">02</span> Upcoming Calendar</h3>
+    <div class="cal">
+      <div class="row today"><span class="cd">12/8</span><span class="cw">Tue</span><span class="pill cpi">Event</span><span class="ev"><b>KTB International Conference — the 2027 KTB issuance split by maturity is released after the close</b> <span class="cw">RBA decision 12:30 KST (the market expects a hold · press conference 13:30) · Japan 30Y auction result around 12:35 · the budget deal cut net issuance by KRW 17.5tn · at last year's announcement a smaller ultra-long share weakened the 10Y and strengthened the 30Y</span></span></div>
+      <div class="row"><span class="cd">12/9</span><span class="cw">Wed</span><span class="pill rate">Rate</span><span class="ev"><b>FOMC (SEP) — result early on 12/10 KST</b> <span class="cw">a 25bp hike is the base case (50bp priced at under 5%) · 12/9 MSB 2Y 2.0tn</span></span></div>
+      <div class="row"><span class="cd">12/10</span><span class="cw">Thu</span><span class="pill cpi">Data</span><span class="ev"><b>US November CPI (22:30 KST) · KTB redemptions</b> <span class="cw">the market expects CPI at 0.2% MoM · redemptions include 23-10 (KRW 12.6tn) and 16-8 (12.3tn) · 12/11 KTB 50Y 26-11 0.15tn</span></span></div>
+      <div class="row"><span class="cd">12/14</span><span class="cw">Mon</span><span class="pill auc">Auction</span><span class="ev"><b>KTB 10Y 26-13, KRW 0.4tn — auctioned in the new line</b> <span class="cw">awarded 3.940 on 11/16 · 26-13 at 3.797 · 12/15 KTB futures December roll · 12/16 KTB buyback 0.2tn (25-6 · 23-1 · 25-4) · MSB 3Y 0.7tn</span></span></div>
+      <div class="row"><span class="cd">12/21</span><span class="cw">Mon</span><span class="pill auc">Auction</span><span class="ev"><b>KTB 5Y 26-9, KRW 0.2tn</b> <span class="cw">awarded 3.715 on 11/23 · 26-9 at 3.767 · 12/22 KTB 20Y 26-10 0.15tn (awarded 4.000 on 11/24)</span></span></div>
+      <div class="row"><span class="cd">1/14</span><span class="cw">Thu</span><span class="pill rate">Rate</span><span class="ev"><b>First BOK meeting of 2027</b> <span class="cw">then 2/25 (revised forecasts) · 4/9 · 5/27 (revised forecasts) — the meeting seen as the peak of the rally is 2/25 at the earliest, more likely 5/27</span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">03</span> Recommended Positions in Detail</h3>
+    <div class="play dtl">
+      <div class="ply">
+        <div class="rk">1</div>
+        <div class="ph"><span class="badge long">US</span><span class="nm">US front-end-centred duration — long, centred on the 2Y</span><span class="sb">recommended 12/1 · entry at a 2Y of 4.83~4.85 → 4.791 at the 12/7 close · +3.9~+5.9bp gain — add modestly around the FOMC, finish before CPI</span></div>
+        <div class="lv4"><span><i>Entry</i><b>2Y 4.83~4.85</b></span><span><i>12/7 close</i><b>4.791</b></span><span><i>60d average</i><b>4.730</b></span><span><i>Adding</i><b>around FOMC · before CPI</b></span></div>
+        <div class="pn u">+3.9~+5.9bp gain</div>
+        <div class="ws"><div class="why"><b>Why</b><span>The back end is the more vulnerable part when yields rise — from a 2Y of 4.83~4.85, front-end-centred duration is worth holding. The call paid off on 12/4, when US November payrolls of −6K took the 2Y from 4.878 to 4.798, and on 12/7 the 2Y closed at 4.791 (−0.7), 3.9–5.9bp below the entry zone; the 10Y has fallen from 5.091 on 12/3 to 4.994 (−9.7bp). The 2Y is 67bp above the post-hike policy-rate midpoint of 4.125%, and the front end is also the better place to be on carry.</span></div><div class="why"><b>Risk</b><span>FOMC 12/9 (result early on 12/10 KST) · CPI 12/10 — add modestly around the FOMC and finish before CPI. This time CPI matters more than the FOMC (core rather than headline). On 12/7 the 5Y (−2.3bp) and the 10Y (−1.9bp) fell more than the 2Y (−0.7bp).</span></div></div>
+      </div>
+      <div class="ply">
+        <div class="rk">2</div>
+        <div class="ph"><span class="badge long">US</span><span class="nm">US 2-5 steepener — long 2Y · short 5Y</span><span class="sb">recommended at the 11/25 close · entry 4.85bp → 3.65bp at the 12/7 close · −1.20bp loss — small size</span></div>
+        <div class="lv4"><span><i>UST 2-5</i><b>3.65bp</b></span><span><i>60d z</i><b>−1.55</b></span><span><i>60d average</i><b>12.5</b></span><span><i>250d range</i><b>2.4~27.4</b></span></div>
+        <div class="pn d">−1.20bp loss</div>
+        <div class="ws"><div class="why"><b>Why</b><span>UST 2-5 at 3.65bp (−1.60) is 1.20bp narrower than the entry level (4.85) — on 12/7 the 2Y fell 0.7bp and the 5Y 2.3bp, turning a 0.40bp gain into a 1.20bp loss. 2-10 at 20.25 (−1.20) · 5-10 at 16.60 (+0.40) · 2-5-10 at 12.95 (+2.00). Ahead of the December roll it widened in 7 years of 10.</span></div><div class="why"><b>Risk</b><span>The 250-day low of 2.4 is 1.25bp away. If the 5Y leads another fall in yields at the 12/9 FOMC or the 12/10 CPI, the spread can narrow further — kept small.</span></div></div>
+      </div>
+      <div class="ply">
+        <div class="rk">3</div>
+        <div class="ph"><span class="badge long">Curve</span><span class="nm">Futures 3-10 steepener — long 3Y · short 10Y contract</span><span class="sb">recommended on the morning of 11/24 · entry 18.7 → 13.9 at the 12/7 close · −4.8bp loss · the turn to steepening is expected to get under way as December begins — small size, add around the roll (12/15)</span></div>
+        <div class="lv4"><span><i>Cash 3-10</i><b>16.9</b></span><span><i>Futures 3-10</i><b>13.9</b></span><span><i>60d average</i><b>31.4 · 26.4</b></span><span><i>IRS 3-10</i><b>1.0</b></span></div>
+        <div class="pn d">−4.8bp loss</div>
+        <div class="ws"><div class="why"><b>Why</b><span>On 12/7 cash 3-10 was 16.9 (−1.1) and futures 3-10 13.9 (−1.2) — the loss widened from 3.6bp to 4.8bp. In a rally led by 5–10Y the 10Y (−4.7bp) fell more than the 3Y (−3.6bp), and the 10Y contract closed at its high. Cash 3-10 is 2.7bp above its 250-day low of 14.2 (11/27), in the bottom 2% of 250 days; futures 3-10 is near its 60-day low of 13.8. From the December roll to year-end it widened in 5 of the last 6 years (+7.4bp on average).</span></div><div class="why"><b>Risk</b><span>From this point to the roll (12/15) cash 3-10 narrowed in 7 years of 10 (−1.4bp on average) — the time to add is around the roll. Offshore has sold 35,911 3Y contracts in four days and its net long of 254,999 is still large. The 2027 issuance split by maturity, released after today's close, is a variable. IRS 3-10 is 1.0bp.</span></div></div>
+      </div>
+      <div class="ply minor">
+        <div class="rk">4</div>
+        <div class="ph"><span class="badge obs">Switch</span><span class="nm">Cash switch 26-5 → 25-4 — sell the 3Y benchmark · buy 25-4</span><span class="sb">recommended on the morning of 11/24 · entry 1.1 → 3.9bp at the 12/7 close · −2.8bp loss · 25-4 is in the 12/16 KTB buyback — small size</span></div>
+        <div class="lv4"><span><i>25-4 − 26-5</i><b>+3.9bp</b></span><span><i>3M average</i><b>−8.2</b></span><span><i>3M z</i><b>+1.72</b></span><span><i>12/16 buyback</i><b>KRW 0.2tn</b></span></div>
+        <div class="pn d">−2.8bp loss</div>
+        <div class="ws"><div class="why"><b>Why</b><span>25-4 at 3.740 yields 3.9bp more than the 3Y benchmark 26-5 at 3.701 — on the 3M average it yielded 8.2bp less (z +1.72). The spread widened 1.6bp on 12/7 (26-5 −3.6 · 25-4 −2.0), taking the loss from 1.2bp to 2.8bp. 25-4 is one of the lines in the KRW 0.2tn KTB buyback on 12/16 (25-6 · 23-1 · 25-4).</span></div><div class="why"><b>Risk</b><span>26-5, the line sold, is in the 3Y futures basket and tends to get richer ahead of the 12/15 roll — the 3Y contract closed at its high, 1.6 ticks rich. On 12/7 asset managers (−96bn) and insurers and pensions (−58bn) were net sellers of 26-5, and borrow in 26-5 rose 340bn (to 1,261bn · 6.63%). The buyback is small at KRW 0.2tn across three lines.</span></div></div>
+      </div>
+      <div class="ply minor">
+        <div class="rk">5</div>
+        <div class="ph"><span class="badge obs">Dropped</span><span class="nm">3-10-30 butterfly — short 10Y · long 3Y + 30Y</span><span class="sb">recommended on the morning of 11/24 · entry −5.5 → −13.0 at the 12/1 close · dropped from the recommended positions with a +7.5bp gain (written up 12/3)</span></div>
+        <div class="lv4"><span><i>Entry</i><b>−5.5 (11/24)</b></span><span><i>Dropped</i><b>−13.0 (12/1 close)</b></span><span><i>12/4</i><b>−8.5</b></span><span><i>12/7</i><b>−6.2</b></span></div>
+        <div class="pn u">+7.5bp gain</div>
+        <div class="ws"><div class="why"><b>Why dropped</b><span>After the 12/1 30Y auction the call was to "sell the 30Y into a strong auction", and as the butterfly carries a long 30Y leg it was dropped at the 12/1 close of −13.0, a 7.5bp gain. Since then 26-8 rose from its highest accepted yield of 3.870 to 4.072 on 12/3 before closing at 3.977 on 12/7 (+10.7bp over the award), and the butterfly is at −6.2 — left on, it would have given back 6.8bp in four days, leaving a gain of only 0.7bp.</span></div><div class="why"><b>Next</b><span>The US 2-5 steepener (3.65 · a 1.20bp loss) and Korean 3-10 around the roll (12/15). 10-30 at 10.7 is 7.0bp above its 60-day low of 3.7 (12/1); 3-10 at 16.9 is in the bottom 2% of 250 days.</span></div></div>
+      </div>
+      <div class="dont"><span class="dk">NOT DOING</span><span class="dx">Adding to steepening positions before the 12/15 roll</span><span class="dx">Calling the peak of the rally before chip prices fall</span><span class="dx">Positions below the bar (20-30 · 10-30 · 3-5-10)</span></div>
+    </div>
+    <p style="margin:8px 0 0;font-size:11px;color:var(--ink3)">※ Only positions where a curve, futures or yield level is far out of line, or a trend has formed, are listed. Left out as below the bar — 20-30 at −2.9 (z −1.05) · 10-30 at 10.7 (z −0.19) · 3-5-10 at 3.7 (z +0.19) · futures basis trades (the 3Y contract 1.6 ticks rich · the 10Y 0.2 ticks cheap).</p>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">04</span> Macro Issues &amp; Curve Dislocations</h3>
+    <div class="mc">
+      <div class="box">
+        <p><b>12/7 — the rally ran on across the curve, led by 5–10Y; both contracts closed at the high.</b> KOSPI 5,223.94 (−0.34%) · KOSDAQ −0.58% · USD/KRW 1,314.4 (−8.3). KTB <b>3Y 3.701 (−3.6) · 10Y 3.870 (−4.7) · 30Y 3.977 (−3.5)</b>, 3Y fut +12 ticks (103.57) · 10Y fut +47 (109.30) — the 3Y contract opened at 103.52 and dipped to 103.44, the 10Y opened at 109.08 and dipped to 108.82, and both rose to close at the day's high. 3-10 at 16.9 (−1.1) · 10-30 at 10.7 (+1.2) · 20-30 at −2.9 (+0.5). The KRW 0.5tn KTB 3Y 26-12 auction cleared at 3.700 — the line closed at 3.671, 2.9bp below the award. Overnight in the US, oil rose on news of an attack on a tanker in the Middle East and then reversed as Saudi Arabia cut its January selling price to Asia (WTI 81.59 · −1.88%), and the 3Y auction went well; the UST 2Y closed at 4.791 (−0.7) and the 10Y at 4.994 (−1.9), with the S&amp;P 500 −1.02% and Nasdaq −1.49%.</p>
+        <p><b>View — the back end is the driver; the turn to steepening as December begins (the 11/30 call, kept).</b> On 12/7 a rally led by 5–10Y narrowed 3-10 to 16.9 (−1.1) and widened 10-30 to 10.7 (+1.2); over the four days since the 12/1 close the 3Y is up 1.3bp, the 10Y 1.5bp and the 30Y 8.5bp — weaker the further out. Sell the 30Y into a strong auction — 26-8 at 3.977 is 10.7bp above the 12/1 highest accepted yield of 3.870. The 3-10-30 butterfly, dropped from the recommendations at the 12/1 close (−13.0) with a 7.5bp gain, is at −6.2 — left on, it would have given back 6.8bp in four days. In the US the call to hold front-end-centred duration from a 2Y of 4.83~4.85 is still paying — the 2Y at 4.791 and the 10Y at 4.994 are down 8.7bp and 9.7bp from 12/3, and the 2Y close is 3.9–5.9bp below the entry zone. On the 11/23 call of US bonds over Korean bonds, the Korean 10Y is up 1.5bp since the 12/1 close against a 7.3bp fall in the UST 10Y. The US 2-5 steepener is at 3.65 (−1.60), 1.20bp narrower than the 4.85 entry and now at a loss. Korean 3-10 at 16.9 is in the bottom 2% of 250 days — the time to add is around the roll (12/15). → Today 3Y 103.46~103.74 (expected open 103.64) · 10Y 108.93~109.80 (expected open 109.62), UST 2Y 4.776~4.849 · 10Y 4.9774~5.056.</p>
+        <p><b>Futures — the 10Y contract from 4.0 to 0.2 ticks cheap · the 3Y from 1.0 to 1.6 ticks rich; offshore sold 4,086 10Y contracts.</b> Offshore −267 in the 3Y contract · −4,086 in the 10Y — its net long in the 3Y contract is down 35,911 in four days from the six-month high of 290,910 (12/1) to 254,999, and in the 10Y it is down 7,450 in two days to 121,428. Securities firms +1,101 · +3,265, banks +382 · +238; open interest −14,147 in the 3Y · −4,250 in the 10Y. Implied yields fell 4.2bp in the 3Y contract and 5.4bp in the 10Y, more than cash (3Y −3.6 · 10Y −4.7), so the 10Y close narrowed to 1.8 ticks below the cash price (−6.0 ticks on 12/4). Futures 3-10 at 13.9 (−1.2) is near its 60-day low of 13.8.</p>
+        <p><b>Flows · award levels · calendar — offshore selling concentrated in up to 1Y and turned to net selling in the ultra-long end; the issuance split by maturity comes after today's close.</b> Offshore sold a net KRW 334bn of KTBs in cash (up to 1Y −250 · up to 10Y −40 · beyond 10Y −34) — 22-1 −150 · 25-6 −100; in the ultra-long end it sold 26-8 (−38) and bought 26-2 (+17) and 26-10 (+13). Insurers and pensions bought +28bn beyond 10Y (insurers −33 · pensions +61) — 26-8 +52 · 26-10 +31. Above their latest awards: the 30Y +10.7bp, the 5Y +5.2bp, the 2Y +4.7bp and the 20Y +0.6bp; the new 3Y 26-12 is 2.9bp below its 12/7 award of 3.700. The KTB International Conference today releases the 2027 issuance split by maturity after the close · RBA at 12:30 KST (the market expects a hold) · Japan 30Y auction result around 12:35 · KTB redemptions on 12/10. At a press meeting on 12/7 one BOK board member warned of financial-stability risks when low rates last a long time. In the US, the FOMC is on 12/9 (result early on 12/10 KST) and CPI on 12/10 — KR10−US10 −112.4 (−2.8). The rally peaks at the BOK meeting where a fall in chip prices is written into the growth forecast (2/25 at the earliest · more likely 5/27).</p>
+      </div>
+      <div class="box">
+        <table class="ctable">
+          <thead><tr><th>Curve</th><th>12-07 (bp)</th><th>DTD</th><th>z (60d)</th></tr></thead>
+          <tbody>
+            <tr><td>3Y−base</td><td>45.1</td><td class="cool">−3.6</td><td class="zbar">−1.76σ</td></tr>
+            <tr><td>2-3</td><td>−3.6</td><td class="cool">−1.7</td><td class="zbar">−1.62σ</td></tr>
+            <tr><td>Fut 3-10</td><td>13.9</td><td class="cool">−1.2</td><td class="zbar">−1.53σ</td></tr>
+            <tr><td>3-10-30 fly</td><td>−6.2</td><td class="hot">+2.3</td><td class="zbar">+1.47σ</td></tr>
+            <tr><td>2-5</td><td>3.0</td><td class="cool">−2.4</td><td class="zbar">−1.46σ</td></tr>
+            <tr><td>5-10</td><td>10.3</td><td class="cool">−0.4</td><td class="zbar">−1.35σ</td></tr>
+            <tr><td>3-10</td><td>16.9</td><td class="cool">−1.1</td><td class="zbar">−1.35σ</td></tr>
+            <tr><td>3-5</td><td>6.6</td><td class="cool">−0.7</td><td class="zbar">−1.27σ</td></tr>
+            <tr><td>5-10-30 fly</td><td>0.4</td><td class="hot">+1.6</td><td class="zbar">+1.24σ</td></tr>
+            <tr><td>3-30</td><td>27.6</td><td class="hot">+0.1</td><td class="zbar">−1.15σ</td></tr>
+            <tr><td>10-20-30 fly</td><td>−16.5</td><td class="cool">−0.2</td><td class="zbar">−1.13σ</td></tr>
+            <tr><td>20-30</td><td>−2.9</td><td class="hot">+0.5</td><td class="zbar">−1.05σ</td></tr>
+            <tr><td>5-30</td><td>21.0</td><td class="hot">+0.8</td><td class="zbar">−1.00σ</td></tr>
+            <tr><td>30-50</td><td>−4.8</td><td>0.0</td><td class="zbar">+0.39σ</td></tr>
+            <tr><td>2-3-5 fly</td><td>10.2</td><td class="hot">+1.0</td><td class="zbar">−0.24σ</td></tr>
+            <tr><td>10-30</td><td>10.7</td><td class="hot">+1.2</td><td class="zbar">−0.19σ</td></tr>
+            <tr><td>3-5-10 fly</td><td>3.7</td><td class="hot">+0.3</td><td class="zbar">+0.19σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ Curves use <b>12-07 KTB benchmark cash yields</b> (three-agency average · 2Y = 26-7) · z is a <b>60-business-day rolling</b> measure on the desk's own history<br>※ <b>3-10 16.9 (−1.1)</b> — 2.7bp above the 250-day low of 14.2 (11/27) · 3-5 6.6 (−0.7) · 2-3 −3.6 (−1.7) · 2-5 3.0 (−2.4) · <b>futures 3-10 13.9 (−1.2)</b> · 5-10 10.3 (−0.4) · 3-30 27.6 (+0.1)<br>※ <b>3-10-30 −6.2 (+2.3)</b> — top 2% of 250 days · 5-10-30 0.4 (+1.6) · 3-5-10 3.7 (+0.3) · <b>10-30 10.7 (+1.2)</b> — 7.0bp above the 60-day low of 3.7 (12/1) · 20-30 −2.9 (+0.5) · <b>3Y over base 45.1 (−3.6)</b> · KR10−US10 −112.4 (−2.8) · bond-swap 3Y −3.1 (−1.4) · 10Y −19.0 (−0.6) · IRS 3-10 1.0 (−0.3) · CD over base 16.0 (unchanged)</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">05</span> Futures Fair Value &amp; Basket <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">12-07 · Dec 2026 contract · 7 days left</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Contract</th><th>Close</th><th>Cash price</th><th>Market basis</th><th>Fair value</th><th>Rich/cheap</th></tr></thead>
+          <tbody>
+            <tr><td>3Y <span style="color:var(--ink3);font-size:10px">KTB3F2612 · implied 3.731%</span></td><td>103.57</td><td>103.567</td><td class="pl">+0.3 ticks</td><td>103.554</td><td class="mn">1.6 ticks rich</td></tr>
+            <tr><td>10Y <span style="color:var(--ink3);font-size:10px">KTB10F2612 · implied 3.870%</span></td><td>109.30</td><td>109.318</td><td class="mn">−1.8 ticks</td><td>109.302</td><td class="pl">0.2 ticks cheap</td></tr>
+          </tbody>
+        </table>
+        <table style="margin-top:10px">
+          <thead><tr><th>Basket</th><th>Spot</th><th>Forward</th><th>F−S</th><th>Borrow share</th><th>Offshore share</th></tr></thead>
+          <tbody>
+            <tr><td>3Y · 25-10</td><td>3.700</td><td>3.706</td><td>+0.6</td><td>10.65%</td><td>15.18%</td></tr>
+            <tr><td>3Y · 26-5 <span style="color:var(--ink3);font-size:10px">3Y bmk · awarded 3.650 on 11/9</span></td><td>3.701</td><td>3.706</td><td>+0.5</td><td>6.63%</td><td>8.67%</td></tr>
+            <tr><td>3Y · 26-3 <span style="color:var(--ink3);font-size:10px">old 5Y bmk</span></td><td>3.795</td><td>3.799</td><td>+0.4</td><td>8.65%</td><td>42.23%</td></tr>
+            <tr><td>10Y · 25-11</td><td>3.865</td><td>3.867</td><td>+0.2</td><td>2.30%</td><td>33.21%</td></tr>
+            <tr><td>10Y · 26-6 <span style="color:var(--ink3);font-size:10px">10Y bmk · awarded 3.985 on 11/16</span></td><td>3.870</td><td>3.872</td><td>+0.2</td><td>2.03%</td><td>32.17%</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>The 10Y contract from 4.0 to 0.2 ticks cheap · the 3Y from 1.0 to 1.6 ticks rich.</b> The 3Y contract rose 12 ticks and the 10Y 47 — the 3Y from a low of 103.44 and the 10Y from a low of 108.82, both closing at the high (103.57 · 109.30). Offshore −267 · −4,086; securities firms +1,101 · +3,265 · banks +382 · +238. Implied yields of 3.731 (−4.2) in the 3Y contract · 3.870 (−5.4) in the 10Y, against −3.6 in the 3Y benchmark and −4.7 in the 10Y — futures rose more than cash, all but erasing the 10Y contract's cheapness, and the closes stand at +0.3 ticks (3Y) and −1.8 ticks (10Y) to the cash price (−0.6 · −6.0 on 12/4). PVBP 3Y 2.8739 · 10Y 8.6774, 7 days to the 12/15 roll<br>· <b>In the March contract's 3Y basket 26-9 replaces 26-3</b> — 26-9 at 3.767 yields 2.8bp less than 26-3 at 3.795 (0.5bp on 11/30 → 2.3bp wider in December), which lowers the basket's average yield by 0.93bp, about +2.7 ticks of fair value. Each 1bp in the 26-9 · 26-3 spread is worth about 0.96 ticks (PVBP 2.8739 ÷ 3 lines)<br>· 12/7 high–low 3Y 103.44~103.57 (open 103.52, 13 ticks) · 10Y 108.82~109.30 (open 109.08, 48 ticks) · volume 140,776 · 84,000 · open interest 3Y 480,210 (−14,147) · 10Y 231,435 (−4,250)</p>
+      </div>
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Pair (right − left)</th><th>Spread</th><th>1D</th><th>3M avg</th><th>z (3M)</th></tr></thead>
+          <tbody>
+            <tr><td>25-10 vs <b>26-5</b> <span style="color:var(--ink3);font-size:10px">3Y bmk · awarded 3.650 on 11/9</span></td><td>0.1</td><td class="pl">−0.1</td><td>5.0</td><td class="zbar">−1.80σ</td></tr>
+            <tr><td>25-4 vs <b>26-5</b> <span style="color:var(--ink3);font-size:10px">3Y bmk · awarded 3.650 on 11/9</span></td><td>−3.9</td><td class="pl">−1.6</td><td>8.2</td><td class="zbar">−1.72σ</td></tr>
+            <tr><td>26-3 vs <b>26-9</b> <span style="color:var(--ink3);font-size:10px">5Y bmk · awarded 3.715 on 11/23</span></td><td>−2.8</td><td class="mn">+0.2</td><td>0.1</td><td class="zbar">−1.63σ</td></tr>
+            <tr><td>26-7 vs <b>25-4</b> <span style="color:var(--ink3);font-size:10px">11/18 · 12/16 buyback line</span></td><td>0.3</td><td class="pl">−0.1</td><td>−3.6</td><td class="zbar">+1.55σ</td></tr>
+            <tr><td>25-4 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">old 5Y bmk · basket</span></td><td>5.5</td><td class="pl">−2.5</td><td>24.5</td><td>−1.43σ</td></tr>
+            <tr><td>25-10 vs <b>26-3</b> <span style="color:var(--ink3);font-size:10px">old 5Y bmk · basket</span></td><td>9.5</td><td class="pl">−1.0</td><td>21.4</td><td>−1.32σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>The rally was led by 5–10Y lines; the off-the-runs 25-4 and 24-12 and the 2Y benchmark moved less.</b> The 10Y basket line 25-11 at 3.865 (−5.2) · the 10Y benchmark 26-6 at 3.870 (−4.7) · the old 5Y benchmark 26-3 at 3.795 (−4.5) · the 5Y benchmark 26-9 at 3.767 (−4.3) · the 3Y benchmark 26-5 at 3.701 (−3.6) · the basket line 25-10 at 3.700 (−3.5), against 25-4 at 3.740 (−2.0) · the 2Y benchmark 26-7 at 3.737 (−1.9) · 24-12 at 3.715 (−0.7). 26-5 yields 3.9bp less than 25-4 (8.2bp more on the 3M average · z −1.72) — 1.6bp wider in a day. 25-4 is in the 12/16 KTB buyback (KRW 0.2tn · 25-6 · 23-1 · 25-4). 26-3 yields 9.5bp more than 25-10 (3M average 21.4bp · z −1.32) — 1.0bp narrower on the day, with borrow up 108bn (to 1,866bn). 26-9 yields 2.8bp less than 26-3 (0.1bp more on the 3M average · z −1.63). The 2Y benchmark 26-7 is 4.7bp above its 11/30 award of 3.690. The new 3Y 26-12 is marked at 3.671 (−4.1) — 2.9bp below its 12/7 award of 3.700 and 3.0bp below the benchmark 26-5. The new 10Y 26-13 is marked at 3.797 (−4.8) — 14.3bp below its 3.940 award and 7.3bp below the benchmark 26-6 · auction on 12/14<br>· z is an approximation: the 11/5 3M statistics plus the twenty days since (no line-by-line marks for 11/18 and 11/19)</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">06</span> Flows · Futures Positioning</h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Offshore futures net (contracts)</th><th>3Y</th><th>10Y</th></tr></thead>
+          <tbody>
+            <tr><td>Day (12-07)</td><td class="mn">−267</td><td class="mn">−4,086</td></tr>
+            <tr><td>Net position (cumulative)</td><td class="pl">+254,999</td><td class="pl">+121,428</td></tr>
+            <tr><td>5 days</td><td class="mn">−33,577</td><td class="mn">−6,954</td></tr>
+            <tr><td>10 days</td><td class="pl">+15,154</td><td class="pl">+18,810</td></tr>
+            <tr><td>20 days</td><td class="pl">+56,388</td><td class="pl">+32,264</td></tr>
+          </tbody>
+        </table>
+        <table style="margin-top:10px">
+          <thead><tr><th>By investor (12-07)</th><th>3Y</th><th>10Y</th></tr></thead>
+          <tbody>
+            <tr><td>Offshore</td><td class="mn">−267</td><td class="mn">−4,086</td></tr>
+            <tr><td>Securities</td><td class="pl">+1,101</td><td class="pl">+3,265</td></tr>
+            <tr><td>Banks</td><td class="pl">+382</td><td class="pl">+238</td></tr>
+            <tr><td>Asset mgrs</td><td class="mn">−653</td><td class="pl">+579</td></tr>
+            <tr><td>Insurers</td><td class="mn">−490</td><td class="pl">+53</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11.5px;color:var(--ink3)"><b>Offshore −267 in the 3Y · −4,086 in the 10Y — its 3Y net long is down 35,911 in four days from the six-month high of 290,910 to 254,999 · net 121,428 in the 10Y (−7,450 in two days).</b> Over five days −33,577 in the 3Y · −6,954 in the 10Y; over twenty days +56,388 · +32,264. Securities +1,101 (net −218,486) · +3,265; banks +382 · +238; asset managers −653 · +579; insurers −490 · +53. Open interest −14,147 in the 3Y · −4,250 in the 10Y. In cash, offshore sold a net KRW 334bn of KTBs; holdings KRW 349.1tn.</p>
+      </div>
+      <div class="box">
+        <ul class="pv">
+          <li><span class="t">Review</span><span>12-07 KTB <b>2Y −1.9 · 3Y −3.6 · 5Y −4.3 · 10Y −4.7 · 20Y −4.0 · 30Y −3.5 · 50Y −3.5bp</b>, 3Y fut +12 ticks (103.57) · 10Y fut +47 (109.30). KOSPI 5,223.9 (−0.34%) · KOSDAQ 707.3 (−0.58%) · USD/KRW 1,314.4 (−8.3). KTB 3Y 26-12 (KRW 0.5tn) awarded at 3.700. UST 2Y 4.791 (−0.7) · 10Y 4.994 (−1.9) · Dow −0.67% · Nasdaq −1.49% · S&amp;P 500 −1.02% · WTI 81.59 (−1.88%).</span></li>
+          <li><span class="t">Borrow</span><span><b>Higher: the 3Y benchmark 26-5 +340bn (to 1,261bn · 6.63%) · 25-8 +117 (1,365bn · 8.50%) · the old 5Y benchmark 26-3 +108 (1,866bn · 8.65%) · the 30Y benchmark 26-8 +98 (2,636bn · 21.86% — +391bn over the week).</b> The 3Y basket line 25-10 +80 · the 10Y benchmark 26-6 +55 · the 20Y benchmark 26-10 +18 · 25-11 +17. Repaid: the 2Y benchmark 26-7 −48 (53bn · 0.52%) · 25-4 −10 (642bn · 2.36%) · 26-9 −5 · 26-2 −1.</span></li>
+          <li><span class="t">Cash</span><span><b>Offshore −KRW 334bn in KTBs (up to 1Y −250 · up to 5Y −8 · up to 10Y −40 · beyond 10Y −34)</b>; five days −1,412bn · holdings KRW 349.1tn. By line it sold 22-1 −150 · 25-6 −100 · 26-6 −49 · 26-8 −38 · 20-4 −11 and bought 26-2 +17 · 26-10 +13 · 26-13 +10 · 91-day MSBs +50. Banks +36bn in KTBs (up to 1Y −96 · up to 10Y +87 · MSBs +600 · agencies +21 · other bonds +561) · insurers −51bn (up to 3Y −48 · beyond 10Y −33) · pensions −87bn (up to 1Y −100 · beyond 10Y +61) · asset managers +16bn (up to 1Y +78 · beyond 10Y −80 · other bonds +315). MMFs KRW 295.5tn (−1.4tn · as of 12/4).</span></li>
+          <li><span class="t">Strategy</span><span><b>The back end is the driver — the 11/30 call that the turn to steepening gets under way as December begins is kept. On 12/7 a rally led by 5–10Y narrowed 3-10 to 16.9 (−1.1) and futures 3-10 to 13.9 (−1.2) and widened 10-30 to 10.7 (+1.2); over the four days since the 12/1 close the 3Y is +1.3 · the 10Y +1.5 · the 30Y +8.5bp. Sell the 30Y into a strong auction — 26-8 at 3.977 is 10.7bp above its 3.870 award. The 3-10-30 butterfly, dropped from the recommendations with a 7.5bp gain as of the 12/1 close, is at −6.2; left on, it would have given back 6.8bp. In the US the back end is the more vulnerable part when yields rise — the call that front-end-centred duration is worth holding from a UST 2Y of 4.83~4.85 paid off (2Y 4.791 · 10Y 4.994 — −8.7 · −9.7bp from 12/3); the US 2-5 steepener is at 3.65 (−1.60). Adding to Korean 3-10 waits for the roll (12/15). Today 3Y 103.46~103.74 (expected open 103.64) · 10Y 108.93~109.80 (expected open 109.62), UST 2Y 4.776~4.849 · 10Y 4.9774~5.056.</b></span></li>
+          <li><span class="t">Credit</span><span><b>Strength centred on 1–2Y, with finance-company paper still firm — commercial banks have little room left to issue this year.</b> In 1Y, demand for commercial and policy bank paper continued, with policy bank paper about 2bp through marks; 2Y policy bank paper traded around the 2Y MSB level, while 2–3Y commercial bank paper was slightly weaker than the benchmark. Commercial banks have used up most of their shelf-registration limits, leaving little room for further issuance this year. In agencies, high-yielding 1Y names drew demand and traded as much as KRW 5 over marks, and 2–3Y zero-risk-weight names traded around the benchmark. Finance-company paper traded about KRW 2 over in 1Y; buying in 2–3Y eased a little, though 3Y capital-company paper traded 4bp through the benchmark and some new issues priced 5–6bp through marks. The backdrop is money being put to work by insurers' retirement-pension accounts and by pension funds, and buying that front-runs the new-year effect. 91-day CP 3.92 (unchanged). Spreads — bank AAA 3Y 34.4 (+0.2) · card AA+ 49.8 (+0.2) · agency AAA 32.3 (+0.3) · AA corporates 60.1 (unchanged).</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">07</span> OTC Cash Flows — Offshore vs Domestic <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">12-07 · KRW 100mn · KTBs</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Maturity bucket</th><th>Offshore, day</th><th>Offshore, five days (12/1–12/7)</th></tr></thead>
+          <tbody>
+            <tr><td>Up to 1Y</td><td class="mn">−2,500</td><td class="mn">−366</td></tr>
+            <tr><td>Up to 2Y</td><td class="pl">+6</td><td class="mn">−5,502</td></tr>
+            <tr><td>Up to 3Y</td><td class="mn">−40</td><td class="mn">−569</td></tr>
+            <tr><td>Up to 5Y</td><td class="mn">−76</td><td class="mn">−3,341</td></tr>
+            <tr><td>Up to 10Y</td><td class="mn">−399</td><td class="mn">−3,324</td></tr>
+            <tr><td>Beyond 10Y</td><td class="mn">−336</td><td class="mn">−1,019</td></tr>
+            <tr><td><b>KTBs total</b></td><td class="mn"><b>−3,344</b></td><td class="mn"><b>−14,122</b></td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>Selling was concentrated in up to 1Y — 22-1 −150bn · 25-6 −100bn — the part of the curve facing the 12/10 KTB redemptions.</b> Up to 10Y it sold the 10Y benchmark 26-6 (−49); beyond 10Y it was −34bn — selling the 30Y benchmark 26-8 (−38) against buying 26-2 (+17) and 26-10 (+13), a turn to net selling after three days of net buying (−102bn over five days). It bought the new 10Y 26-13 (+10). In futures −267 in the 3Y · −4,086 in the 10Y. On the day MSBs +50bn (91-day) · other bonds +20bn; over five days MSBs −50bn. Holdings KRW 349.1tn (349.4tn on 12/4).</p>
+      </div>
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Investor (12-07)</th><th>KTBs total</th><th style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px">Beyond 10Y</th></tr></thead>
+          <tbody>
+            <tr><td>Insurers</td><td class="mn">−507</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−330</td></tr>
+            <tr><td>Pensions</td><td class="mn">−872</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="pl">+605</td></tr>
+            <tr><td>Banks</td><td class="pl">+355</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="pl">+230</td></tr>
+            <tr><td>Asset mgrs</td><td class="pl">+157</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−795</td></tr>
+            <tr><td>Offshore</td><td class="mn">−3,344</td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn">−336</td></tr>
+            <tr><td><b>Total</b></td><td class="mn"><b>−4,211</b></td><td style="text-align:left;color:var(--ink2);border-left:1px solid var(--line2);padding-left:14px" class="mn"><b>−626</b></td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>Insurers and pensions +28bn beyond 10Y — insurers −33 · pensions +61; by line the 30Y benchmark 26-8 +52bn · the 20Y benchmark 26-10 +31.</b> They also bought the 10Y benchmark 26-6 (+35) and sold 24-4 (−70) and 26-5 (−58). Over five days insurers were +643bn beyond 10Y and pensions +479bn. Pensions sold 100bn of KTBs and 120bn of agencies up to 1Y. Banks +36bn in KTBs (bought 24-4 +60 · sold 22-1 −150 · 26-12 −25) · MSBs +600bn (91-day +530) · agencies +21bn · other bonds +561bn. Asset managers +16bn in KTBs (bought 26-9 +64 · 22-1 +50 · sold 26-5 −96 · 26-3 −30) · agencies +65bn · other bonds +315bn. MMFs KRW 295.5tn (−1.4tn · as of 12/4).</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="sec-h"><span class="n">08</span> Securities Lending Balances <span style="font-family:var(--mono);font-size:10px;color:var(--ink3);text-transform:none;letter-spacing:0">as of 12-07 · KRW 100mn</span></h3>
+    <div class="low">
+      <div class="box flow">
+        <table>
+          <thead><tr><th>Line</th><th>Balance</th><th>vs outstanding</th><th>DTD</th><th>Week</th><th>Month</th></tr></thead>
+          <tbody>
+            <tr><td>26-8 <span style="color:var(--ink3);font-size:10px">30Y bmk · awarded 3.870 on 12/1</span></td><td>26,355</td><td>21.86%</td><td class="mn">+980</td><td class="mn">+3,910</td><td class="mn">+8,653</td></tr>
+            <tr><td>26-2 <span style="color:var(--ink3);font-size:10px">old 30Y bmk</span></td><td>23,840</td><td>8.38%</td><td class="pl">−10</td><td>0</td><td class="pl">−3,190</td></tr>
+            <tr><td>25-10 <span style="color:var(--ink3);font-size:10px">3Y fut basket</span></td><td>20,570</td><td>10.65%</td><td class="mn">+800</td><td class="pl">−230</td><td class="pl">−4,480</td></tr>
+            <tr><td>26-3 <span style="color:var(--ink3);font-size:10px">old 5Y bmk · basket</span></td><td>18,657</td><td>8.65%</td><td class="mn">+1,079</td><td class="mn">+3,484</td><td class="mn">+2,268</td></tr>
+            <tr><td>25-8</td><td>13,654</td><td>8.50%</td><td class="mn">+1,170</td><td class="mn">+1,623</td><td class="mn">+7,613</td></tr>
+            <tr><td>26-5 <span style="color:var(--ink3);font-size:10px">3Y bmk · awarded 3.650 on 11/9</span></td><td>12,610</td><td>6.63%</td><td class="mn">+3,400</td><td class="mn">+2,270</td><td class="pl">−2,310</td></tr>
+            <tr><td>25-3</td><td>12,187</td><td>5.94%</td><td>0</td><td class="mn">+228</td><td class="pl">−1,977</td></tr>
+            <tr><td>26-1 <span style="color:var(--ink3);font-size:10px">11/18 buyback line</span></td><td>7,112</td><td>3.78%</td><td class="mn">+2</td><td class="pl">−392</td><td class="mn">+4,835</td></tr>
+            <tr><td>25-4 <span style="color:var(--ink3);font-size:10px">11/18 · 12/16 buyback line</span></td><td>6,424</td><td>2.36%</td><td class="pl">−100</td><td class="pl">−1,799</td><td class="pl">−2,029</td></tr>
+            <tr><td>26-9 <span style="color:var(--ink3);font-size:10px">5Y bmk · awarded 3.715 on 11/23</span></td><td>6,112</td><td>5.53%</td><td class="pl">−50</td><td class="mn">+1,089</td><td class="pl">−4,268</td></tr>
+            <tr><td>24-7 <span style="color:var(--ink3);font-size:10px">10/21 buyback line</span></td><td>6,099</td><td>5.87%</td><td class="mn">+100</td><td class="pl">−75</td><td class="pl">−1,653</td></tr>
+            <tr><td>25-11 <span style="color:var(--ink3);font-size:10px">10Y fut basket</span></td><td>4,065</td><td>2.30%</td><td class="mn">+170</td><td class="pl">−500</td><td class="pl">−3,340</td></tr>
+            <tr><td>26-6 <span style="color:var(--ink3);font-size:10px">10Y bmk · awarded 3.985 on 11/16</span></td><td>4,030</td><td>2.03%</td><td class="mn">+550</td><td class="pl">−410</td><td class="pl">−3,980</td></tr>
+            <tr><td>25-9 <span style="color:var(--ink3);font-size:10px">old 20Y bmk</span></td><td>3,870</td><td>5.97%</td><td>0</td><td class="pl">−150</td><td class="pl">−1,170</td></tr>
+            <tr><td>25-5 <span style="color:var(--ink3);font-size:10px">off-the-run 10Y</span></td><td>3,511</td><td>2.60%</td><td>0</td><td class="pl">−230</td><td class="pl">−1,670</td></tr>
+            <tr><td>24-11</td><td>2,744</td><td>1.67%</td><td>0</td><td class="mn">+20</td><td class="mn">+20</td></tr>
+            <tr><td>26-10 <span style="color:var(--ink3);font-size:10px">20Y bmk · awarded 4.000 on 11/24</span></td><td>2,120</td><td>7.04%</td><td class="mn">+180</td><td class="mn">+940</td><td class="pl">−910</td></tr>
+            <tr><td>26-7 <span style="color:var(--ink3);font-size:10px">2Y bmk · awarded 3.690 on 11/30</span></td><td>527</td><td>0.52%</td><td class="pl">−477</td><td class="pl">−1,027</td><td class="pl">−437</td></tr>
+            <tr><td>26-12 <span style="color:var(--ink3);font-size:10px">new 3Y line · awarded 3.700 on 12/7</span></td><td>500</td><td>3.13%</td><td>0</td><td>0</td><td class="mn">+500</td></tr>
+            <tr><td>26-11 <span style="color:var(--ink3);font-size:10px">50Y bmk · awarded 4.040 on 11/13</span></td><td>0</td><td>0.00%</td><td>0</td><td>0</td><td class="pl">−700</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:9px 0 0;font-size:11px;color:var(--ink3)"><b>Higher: the 3Y benchmark 26-5 +340bn (to 1,261bn · 6.63%) · 25-8 +117 (1,365bn · 8.50%) · the old 5Y benchmark 26-3 +108 (1,866bn · 8.65%) · the 30Y benchmark 26-8 +98 (2,636bn · 21.86% — +391bn over the week).</b> The 3Y basket line 25-10 +80 (2,057bn · 10.65%) · the 10Y benchmark 26-6 +55 (403bn · 2.03%) · the 20Y benchmark 26-10 +18 (212bn · 7.04%) · the 10Y basket line 25-11 +17 (407bn · 2.30%) · 24-7 +10. Repaid: the 2Y benchmark 26-7 −48bn (to 53bn · 0.52%) · 25-4 −10 (642bn · 2.36%) · the 5Y benchmark 26-9 −5 · 26-2 −1. The new 3Y 26-12 is unchanged at 50bn (3.13% of the line — the share fell as the 12/7 auction amount was listed).</p>
+      </div>
+    </div>
+  </section>
+  </div><!--/colmain-->
+  <aside class="colside">
+  <section>
+    <h3 class="sec-h"><span class="n">09</span> Live Feed <span class="live">LIVE</span></h3>
+    <div id="feed" class="feed-list"><div class="feed-empty">Loading…</div></div>
+  </section>
+  </aside>
+  </div><!--/cols-->
+  <script>
+  (function(){
+    var el=document.getElementById('feed');
+    function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+    function fmt(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+    function render(d){
+      var es=(d&&d.entries)||[];
+      if(!es.length){el.innerHTML='<div class="feed-empty">No updates yet.</div>';return;}
+      el.innerHTML=es.map(function(e){return '<div class="feed-item'+(e.u?' urgent':'')+'"><div class="feed-time">'+esc(e.t)+'</div><div class="feed-body"><div class="feed-msg clip">'+(e.u?'<span class="ubadge">URGENT</span>':'')+fmt(e.m)+'</div></div></div>';}).join('');
+      Array.prototype.forEach.call(el.querySelectorAll('.feed-msg.clip'),function(m){
+        if(m.scrollHeight<=m.clientHeight+4){m.classList.remove('clip');return;}
+        var b=document.createElement('button');b.className='feed-more';b.textContent='More';
+        b.onclick=function(){b.textContent=m.classList.toggle('clip')?'More':'Less';};
+        m.parentNode.appendChild(b);});
+    }
+    function load(){fetch('../../feed_en.json?_='+Date.now()).then(function(r){return r.json();}).then(render).catch(function(){el.innerHTML='<div class="feed-empty">Could not load feed.</div>';});}
+    load();setInterval(load,60000);
+  })();
+  </script>
+
+</div>
+<script>
+(function(){
+  var sel=document.getElementById('histsel'); if(!sel) return;
+  var inArc=location.pathname.indexOf('/archive/')>=0;
+  var root=inArc?'../../':'';
+  var parts=location.pathname.split('/');
+  var page=parts[parts.length-1]||'index.html';
+  fetch(root+'archive/dates.json?_='+Date.now()).then(function(r){return r.json();}).then(function(dates){
+    var cur=inArc?location.pathname.split('/archive/')[1].split('/')[0]:'latest';
+    var h='<option value="latest"'+(cur==='latest'?' selected':'')+'>Latest</option>';
+    dates.slice().sort().reverse().forEach(function(d){h+='<option value="'+d+'"'+(cur===d?' selected':'')+'>'+d+'</option>';});
+    sel.innerHTML=h;
+    sel.onchange=function(){
+      var v=sel.value;
+      location.href=(v==='latest')?(root+page):(root+'archive/'+v+'/'+page);
+    };
+  }).catch(function(){ if(sel.parentNode) sel.parentNode.style.display='none'; });
+})();
+</script>
+<script>
+(function(){
+  var ko=false;
+  var L=ko?['펼치기 ▾','접기 ▴']:['Show ▾','Hide ▴'];
+  Array.prototype.forEach.call(document.querySelectorAll('section'),function(sec){
+    if(sec.closest&&sec.closest('aside'))return;
+    var h=sec.querySelector(':scope>.sec-h'),n=h&&h.querySelector('.n');
+    if(!n||parseInt(n.textContent,10)<3)return;
+    sec.classList.add('fold','closed');
+    var t=document.createElement('span');t.className='fold-t';h.appendChild(t);
+    h.setAttribute('role','button');h.tabIndex=0;
+    function upd(){t.textContent=sec.classList.contains('closed')?L[0]:L[1];h.setAttribute('aria-expanded',!sec.classList.contains('closed'));}
+    function tog(){sec.classList.toggle('closed');upd();}
+    h.addEventListener('click',tog);
+    h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}});
+    upd();
+  });
+})();
+</script>
