@@ -260,6 +260,12 @@
   .curvebox+p{margin:8px 0 0;font-size:10px;color:var(--ink3)}
   .play.top.plist{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
   section[data-fold] .keys{margin-top:0}
+  .curvepos{grid-template-columns:1fr 1.05fr;align-items:start}
+  .curvepos .box{padding:8px 12px} .curvepos .ctable th,.curvepos .ctable td{padding:4px 8px}
+  .curvepos .play.top.plist{margin-top:0;padding:8px 14px 4px} .curvepos .p3h{margin-top:2px}
+  .cmore{margin-top:4px} .cmore summary{cursor:pointer;font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);padding:4px 8px;list-style:none} .cmore summary::-webkit-details-marker{display:none}
+  .cmore .ctable{table-layout:fixed} .curvepos .box>.ctable{table-layout:fixed}
+  @media print{.cmore>*{display:block}}
   /* /v1110 */
 </style>
 
@@ -304,15 +310,25 @@
     <div class="num"><div class="k">한-미 10년</div><div class="v">−136.7</div><div class="c f">−1.9</div></div>
   </div>
 
-  <div class="pstrip"><span class="pk">포지션</span><span class="pp"><b>미 앞쪽 델타 → 스팁 전환</b><i class="pn u">+15.2~17.2bp</i></span><span class="pp"><b>미 2-10 스티프너</b><i class="pn u">+0.75bp</i></span><span class="pp"><b>미 2-5 스티프너</b><i class="pn d">−3.90bp 손실</i></span><span class="pp"><b>선물 3-10 스티프너</b><i class="pn u">롤 뒤 +7.9bp</i></span></div>
   <div class="keys">
     <div class="keychip"><div class="dd">오늘 일정</div><div class="ev"><b>미래대응기금 공식 집행 시작 · 22:30 미 3분기 GDP 성장률(3차) · 11월 근원 PCE 물가.</b> 국내 입찰은 입력 자료에 없다. 지난밤 미국은 보합권 혼조 — 2년 4.849(−0.7) · 10년 5.018(+0.3) · 30년 5.417(+1.65), 12월 컨퍼런스보드 소비자신뢰지수는 92.2(전월 수정치 102.4 · 시장 예상 102.0)로 급락했고 브렌트유는 +3.6%(93.90달러). 낙찰 금리 위에 있는 구간은 10년 +1.1bp · 50년 +1.9bp 둘뿐이고 20년 −2.0bp · 30년 −4.0bp · 5년 −4.9bp. IRS 2년 3.5325(−3.25) · 3년 3.490(−3.25) · 5년 3.485(−2.75) · 10년 3.510(−2.75)</div><div class="dt">다음 금통위 1/14</div></div>
   </div>
 
   <section>
-    <h3 class="sec-h"><span class="n">01</span> 커브 괴리</h3>
-    <div class="low curvebox"><div class="box"><table class="ctable"><thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead><tbody><tr><td>3-5-10 버터</td><td>1.7</td><td class="hot">+1.9</td><td class="zbar">+2.09σ</td></tr><tr><td>3Y−기준</td><td>21.8</td><td class="cool">−4.7</td><td class="zbar">−1.81σ</td></tr><tr><td>2-3</td><td>−8.7</td><td class="cool">−0.5</td><td class="zbar">−1.31σ</td></tr><tr><td>2-5</td><td>−0.4</td><td class="hot">+0.1</td><td class="zbar">−1.14σ</td></tr><tr><td>3-5</td><td>8.3</td><td class="hot">+0.6</td><td class="zbar">−0.97σ</td></tr><tr><td>선물 3-10</td><td>15.7</td><td class="hot">+1.2</td><td class="zbar">−0.81σ</td></tr><tr><td>10-20-30 버터</td><td>−21.9</td><td class="hot">+2.0</td><td class="zbar">−0.59σ</td></tr><tr><td>20-30</td><td>−2.0</td><td class="hot">+0.2</td><td class="zbar">−0.59σ</td></tr><tr><td>5-10</td><td>10.0</td><td class="hot">+2.5</td><td class="zbar">+0.54σ</td></tr></tbody></table></div><div class="box"><table class="ctable"><thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead><tbody><tr><td>5-10-30 버터</td><td>7.9</td><td class="cool">−4.1</td><td class="zbar">−0.46σ</td></tr><tr><td>5-30</td><td>27.9</td><td class="hot">+0.9</td><td class="zbar">+0.43σ</td></tr><tr><td>3-10</td><td>18.3</td><td class="hot">+3.1</td><td class="zbar">−0.36σ</td></tr><tr><td>3-30</td><td>36.2</td><td class="hot">+1.5</td><td class="zbar">−0.35σ</td></tr><tr><td>3-10-30 버터</td><td>−0.4</td><td class="cool">−4.7</td><td class="zbar">+0.34σ</td></tr><tr><td>30-50</td><td>−7.1</td><td>0.0</td><td class="zbar">−0.30σ</td></tr><tr><td>2-3-5 버터</td><td>17.0</td><td class="hot">+1.1</td><td class="zbar">+0.05σ</td></tr><tr><td>10-30</td><td>17.9</td><td class="cool">−1.6</td><td class="zbar">−0.02σ</td></tr></tbody></table></div></div>
-    <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ 커브는 <b>12-22 국고 지표물 현물 금리</b> 기준(3사 평균 · 2년 26-7 · 3년 26-12 · 10년 26-13) — z는 12/10 지표 교체 전 이력을 12/9 종가의 신 · 구 지표 금리차(3년 3.5bp · 10년 7.5bp)만큼 옮겨 계산한 <b>60영업일 롤링</b><br>※ <b>2-3 −8.7(−0.5) · 3Y−기준금리 21.8(−4.7)</b> — 3Y−기준금리는 12/16의 250일 최저(21.5)에 0.3bp 차이 · 2-3은 250일 최저(−11.9)보다 3.2bp 위 · 2-5 −0.4(+0.1) · 3-5 8.3(+0.6) · 3-10 18.3(+3.1) · 3-30 36.2(+1.5) · <b>선물 3-10 15.7(+1.2)</b> — 3월물 기준 · 구지표 기준 현물 3-10은 16.3(+1.9)<br>※ <b>3-5-10 1.7(+1.9) · 3-10-30 −0.4(−4.7)</b> — 3-5-10은 60일 z +2.09 · 3-10-30은 250일 상위 3.2% · 5-10-30 7.9(−4.1)는 상위 7.6% · 2-3-5 17.0(+1.1)은 상위 3.6% · 5-10 10.0(+2.5) · 10-30 17.9(−1.6) · 20-30 −2.0(+0.2) · 30-50 −7.1(0.0) · <b>KR10−US10 −136.7(−1.9)</b> — 250일 최저 경신(직전 −135.5) · 본드스왑 3년 +2.2(+1.45) · 10년 −14.1(−1.15) · IRS 3-10 +2.0(+0.5) · CD−기준금리 17.0(0.0)</p>
+    <h3 class="sec-h"><span class="n">01</span> 커브 괴리 · 추천 포지션</h3>
+    <div class="mc curvepos">
+    <div class="box">
+        <table class="ctable"><thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead><tbody><tr><td>3-5-10 버터</td><td>1.7</td><td class="hot">+1.9</td><td class="zbar">+2.09σ</td></tr><tr><td>3Y−기준</td><td>21.8</td><td class="cool">−4.7</td><td class="zbar">−1.81σ</td></tr><tr><td>2-3</td><td>−8.7</td><td class="cool">−0.5</td><td class="zbar">−1.31σ</td></tr><tr><td>2-5</td><td>−0.4</td><td class="hot">+0.1</td><td class="zbar">−1.14σ</td></tr><tr><td>3-5</td><td>8.3</td><td class="hot">+0.6</td><td class="zbar">−0.97σ</td></tr><tr><td>선물 3-10</td><td>15.7</td><td class="hot">+1.2</td><td class="zbar">−0.81σ</td></tr><tr><td>10-20-30 버터</td><td>−21.9</td><td class="hot">+2.0</td><td class="zbar">−0.59σ</td></tr><tr><td>20-30</td><td>−2.0</td><td class="hot">+0.2</td><td class="zbar">−0.59σ</td></tr><tr><td>5-10</td><td>10.0</td><td class="hot">+2.5</td><td class="zbar">+0.54σ</td></tr><tr><td>5-10-30 버터</td><td>7.9</td><td class="cool">−4.1</td><td class="zbar">−0.46σ</td></tr></tbody></table><details class="cmore"><summary>나머지 7개 ▾</summary><table class="ctable"><tbody><tr><td>5-30</td><td>27.9</td><td class="hot">+0.9</td><td class="zbar">+0.43σ</td></tr><tr><td>3-10</td><td>18.3</td><td class="hot">+3.1</td><td class="zbar">−0.36σ</td></tr><tr><td>3-30</td><td>36.2</td><td class="hot">+1.5</td><td class="zbar">−0.35σ</td></tr><tr><td>3-10-30 버터</td><td>−0.4</td><td class="cool">−4.7</td><td class="zbar">+0.34σ</td></tr><tr><td>30-50</td><td>−7.1</td><td>0.0</td><td class="zbar">−0.30σ</td></tr><tr><td>2-3-5 버터</td><td>17.0</td><td class="hot">+1.1</td><td class="zbar">+0.05σ</td></tr><tr><td>10-30</td><td>17.9</td><td class="cool">−1.6</td><td class="zbar">−0.02σ</td></tr></tbody></table></details>
+        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ 커브는 <b>12-22 국고 지표물 현물 금리</b> 기준(3사 평균 · 2년 26-7 · 3년 26-12 · 10년 26-13) — z는 12/10 지표 교체 전 이력을 12/9 종가의 신 · 구 지표 금리차(3년 3.5bp · 10년 7.5bp)만큼 옮겨 계산한 <b>60영업일 롤링</b><br>※ <b>2-3 −8.7(−0.5) · 3Y−기준금리 21.8(−4.7)</b> — 3Y−기준금리는 12/16의 250일 최저(21.5)에 0.3bp 차이 · 2-3은 250일 최저(−11.9)보다 3.2bp 위 · 2-5 −0.4(+0.1) · 3-5 8.3(+0.6) · 3-10 18.3(+3.1) · 3-30 36.2(+1.5) · <b>선물 3-10 15.7(+1.2)</b> — 3월물 기준 · 구지표 기준 현물 3-10은 16.3(+1.9)<br>※ <b>3-5-10 1.7(+1.9) · 3-10-30 −0.4(−4.7)</b> — 3-5-10은 60일 z +2.09 · 3-10-30은 250일 상위 3.2% · 5-10-30 7.9(−4.1)는 상위 7.6% · 2-3-5 17.0(+1.1)은 상위 3.6% · 5-10 10.0(+2.5) · 10-30 17.9(−1.6) · 20-30 −2.0(+0.2) · 30-50 −7.1(0.0) · <b>KR10−US10 −136.7(−1.9)</b> — 250일 최저 경신(직전 −135.5) · 본드스왑 3년 +2.2(+1.45) · 10년 −14.1(−1.15) · IRS 3-10 +2.0(+0.5) · CD−기준금리 17.0(0.0)</p>
+      </div>
+    <div class="play top plist">
+      <div class="p3h">추천 포지션 · 12월 롤(12/15) 계절성 반영 — 2016~2025년</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">미국</span><span class="nm">미 앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">미국</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge long">미국</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
+      <div class="p3r"><span class="rk">4</span><span class="badge long">본격 진입</span><span class="nm">선물 3-10 스티프너</span><span class="lvt"><b>롤오버 종료 뒤 본격 진입 — 12/15 종가 7.8 → 12/22 종가 15.7(3월물) · +7.9bp</b> · 현물 3-10은 6.5 → 18.3(+11.8bp) · 롤 뒤 연말까지 최근 6년 중 5번 확대 · 11/24 추천 소규모분(진입 18.7)은 −3.0bp · <b>오늘 중으로 매수 다리를 3년에서 2년(26-7)으로 교체</b> — 2-10 스티프너(9.6)로 전환</span><span class="pn u">롤 뒤 +7.9bp</span></div>
+    </div>
+    </div>
   </section>
   <section>
     <h3 class="sec-h"><span class="n">02</span> 레벨 밴드 &amp; 낙찰 barrier</h3>
@@ -519,17 +535,10 @@
     </div>
   </section>
   <section data-fold="1">
-    <h3 class="sec-h"><span class="n">08</span> 추천 포지션 · 뷰</h3>
+    <h3 class="sec-h"><span class="n">08</span> 추천 포지션 상세 · 뷰</h3>
     <div class="keys">
     <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>미 2-10은 16.90(+1.00) — 스티프너는 기준 16.15 대비 +0.75bp로 하루 만에 이익 구간 복귀 · 유지(12/15 판단) — 미국도 지금 레벨을 지키면 스팁이라는 판단. 2-5는 0.95(+0.35). 앞쪽 델타(2년 매수)는 12/16 스팁으로 전환 — 12/15 종가 4.678 기준 +15.2~17.2bp, 전환 뒤 2년 +17.1bp(4.849) · 2-10 +1.15bp(15.75 → 16.90).</b> 한국은 드라이버는 뒤쪽, 12월 스팁 전환(11/30 판단 유지) — 3-10 18.3(+3.1) · 10-30 17.9(−1.6), 스티프너는 롤오버 종료 뒤 본격 진입 — 12/15 종가 대비 선물 3-10 +7.9bp(7.8 → 15.7) · 현물 +11.8bp(6.5 → 18.3). <b>오늘 중으로 매수 다리를 3년에서 2년(26-7)으로 교체 — 2-10 스티프너로 전환.</b> 3년−기준금리 21.8bp는 250일 최저(21.5)에 0.3bp 차이 · 2-3 −8.7은 250일 하위 3.6% · 2-10 9.6.</div><div class="dt">오늘 3선 104.05~104.27 · 10선 110.52~111.28</div></div>
     <div class="keychip hot"><div class="dd">12-22 한국</div><div class="ev">코스피 −2.21% 속 전 구간 강세 · 3~5년 주도 — <b>2년 26-7 3.555(−4.2) · 3년 26-12 3.468(−4.7) · 5년 26-9 3.551(−4.1) · 10년 26-13 3.651(−1.6) · 20년 3.850(−3.4) · 30년 3.830(−3.2) · 50년 3.759(−3.2)</b> · 3선 +12틱(104.15) · 10선 +26틱(110.90). 10선 시가 110.56은 예상 시초와 같았고 고가 110.93은 12/22 예상 밴드 상단과 같았다 · 3선은 시가 104.01(예상 시초보다 2틱 위) · 종가가 상단 104.12를 3틱 넘었다. 외국인 3선 −11,502 · 10선 −1,365, 증권 +9,969 · +817. 국고 20년 26-10 0.15조 낙찰 3.870 · 종가 3.850은 낙찰 아래 2.0bp</div><div class="dt">3-10 18.3 · 10-30 17.9</div></div>
-    </div>
-    <div class="play top plist">
-    <div class="p3h">추천 포지션 · 12월 롤(12/15) 계절성 반영 — 2016~2025년</div>
-      <div class="p3r"><span class="rk">1</span><span class="badge long">미국</span><span class="nm">미 앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
-      <div class="p3r"><span class="rk">2</span><span class="badge long">미국</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
-      <div class="p3r"><span class="rk">3</span><span class="badge long">미국</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
-      <div class="p3r"><span class="rk">4</span><span class="badge long">본격 진입</span><span class="nm">선물 3-10 스티프너</span><span class="lvt"><b>롤오버 종료 뒤 본격 진입 — 12/15 종가 7.8 → 12/22 종가 15.7(3월물) · +7.9bp</b> · 현물 3-10은 6.5 → 18.3(+11.8bp) · 롤 뒤 연말까지 최근 6년 중 5번 확대 · 11/24 추천 소규모분(진입 18.7)은 −3.0bp · <b>오늘 중으로 매수 다리를 3년에서 2년(26-7)으로 교체</b> — 2-10 스티프너(9.6)로 전환</span><span class="pn u">롤 뒤 +7.9bp</span></div>
     </div>
 
     <div class="play dtl">

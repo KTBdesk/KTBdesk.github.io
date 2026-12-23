@@ -207,6 +207,12 @@
   .curvebox+p{margin:8px 0 0;font-size:10px;color:var(--ink3)}
   .play.top.plist{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
   section[data-fold] .keys{margin-top:0}
+  .curvepos{grid-template-columns:1fr 1.05fr;align-items:start}
+  .curvepos .box{padding:8px 12px} .curvepos .ctable th,.curvepos .ctable td{padding:4px 8px}
+  .curvepos .play.top.plist{margin-top:0;padding:8px 14px 4px} .curvepos .p3h{margin-top:2px}
+  .cmore{margin-top:4px} .cmore summary{cursor:pointer;font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);padding:4px 8px;list-style:none} .cmore summary::-webkit-details-marker{display:none}
+  .cmore .ctable{table-layout:fixed} .curvepos .box>.ctable{table-layout:fixed}
+  @media print{.cmore>*{display:block}}
   /* /v1110 */
 </style>
 
@@ -247,10 +253,10 @@
     <div class="num"><div class="k">원달러</div><div class="v">1,339.3</div><div class="c f">+6.9</div></div>
   </div>
 
-  <div class="pstrip"><span class="pk">포지션</span><span class="pp"><b>앞쪽 델타 → 스팁 전환</b><i class="pn u">+15.2~17.2bp</i></span><span class="pp"><b>미 2-10 스티프너</b><i class="pn u">+0.75bp</i></span><span class="pp"><b>미 2-5 스티프너</b><i class="pn d">−3.90bp 손실</i></span></div>
   <section>
-    <h3 class="sec-h"><span class="n">01</span> 커브 괴리</h3>
-    <div class="curvebox"><div class="box">
+    <h3 class="sec-h"><span class="n">01</span> 커브 괴리 · 추천 포지션</h3>
+    <div class="mc curvepos">
+    <div class="box">
         <table class="ctable">
           <thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead>
           <tbody>
@@ -262,7 +268,14 @@
           </tbody>
         </table>
         <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ <b>12-22 미국 국채 현물 금리</b> 기준 · z는 <b>60영업일 롤링</b> · 10-20 · 20-30은 제외<br>※ <b>2-5 0.95(+0.35) · 2-10 16.90(+1.00)</b> — 12/14의 250일 최저(−2.85 · 13.05)보다 3.80 · 3.85bp 위 · 5-10 15.95(+0.65) · 10-30 39.85(+1.35) · 2-5-10 15.00(+0.30)<br>※ 절대 레벨 <b>2년 4.849 · 10년 5.018</b> — 60일 z +1.05 / −0.12 · 60일 레인지 2Y 4.463~4.932 · 10Y 4.835~5.287 · 30Y 5.228~5.673</p>
-      </div></div>
+      </div>
+    <div class="play top plist">
+      <div class="p3h">추천 포지션</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">델타</span><span class="nm">앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">커브</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge long">커브</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 진입 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 2년 매수 · 5년 매도 · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 · 60일 z −1.27 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
+    </div>
+    </div>
   </section>
   <section>
     <h3 class="sec-h"><span class="n">02</span> 레벨 밴드</h3>
@@ -328,17 +341,11 @@
     </div>
   </section>
   <section data-fold="1">
-    <h3 class="sec-h"><span class="n">04</span> 추천 포지션 · 뷰</h3>
+    <h3 class="sec-h"><span class="n">04</span> 추천 포지션 상세 · 뷰</h3>
     <div class="keys">
     <div class="keychip hot"><div class="dd">12-22 미국</div><div class="ev">증시 약세와 유가 급등이 맞서 보합권 혼조 — <b>2년 4.849(−0.7) · 5년 4.859(−0.35) · 10년 5.018(+0.3) · 30년 5.417(+1.65)</b>, 앞쪽은 내리고 뒤쪽은 올랐다. 12월 컨퍼런스보드 소비자신뢰지수가 92.2(전월 수정치 102.4 · 시장 예상 102.0)로 급락했으나, 중동 지역 에너지 시설 · 유조선 피격으로 브렌트유가 3.6% 오른 93.90달러를 기록해 금리 하락 폭을 제한했다. 2-10 16.90(+1.00) · 2-5 0.95(+0.35) · 종가는 2Y · 10Y 모두 12/22 예상 밴드 안</div><div class="dt">나스닥 −1.08% · S&amp;P500 −0.42%</div></div>
     <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>2-10 스티프너는 16.90으로 기준 16.15 대비 +0.75bp — 하루 만에 이익 구간으로 돌아왔다 · 12/14 종가에 손절(3bp) 기준에 닿았지만 유지했고 12/15 15.75 · 12/16 19.50 · 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90 · 지금 레벨을 지키면 스팁이라는 판단.</b> 앞쪽 델타(2년 매수 · 진입 4.83~4.85)는 12/16 스팁으로 전환 — 12/15 종가 4.678 기준 +15.2~17.2bp, 전환 뒤 2년 +17.1bp · 2-10 +1.15bp. 2-5 스티프너는 0.95(−3.90bp). <b>뉴욕 연은 RMP 재개(12/14~1/14 100억 달러 · 재투자 포함 224억 달러) — 임팩트 있는 재료로 판단</b></div><div class="dt">오늘 2Y 4.788~4.905 · 10Y 4.955~5.115</div></div>
     <div class="keychip"><div class="dd">시장</div><div class="ev">나스닥 24,746.0(−1.08%) · S&amp;P500 7,318.1(−0.42%) · 다우 49,781.2(−0.04%) · WTI 84.34(+3.27%) · 비트코인 48,806(+8.36%) · 달러인덱스 106.13(−0.03%) · 원달러 1,339.3(+6.9 · 야간 1,336.9) · 독일 10년 3.255(+3.2) · 영국 10년 5.043(+1.1) · 호주 10년 4.819(+2.3) · 일본 10년 2.715(+1.4) · <b>KR10−US10 −136.7</b></div><div class="dt">오늘 22:30 미 3분기 GDP(3차) · 11월 근원 PCE</div></div>
-    </div>
-    <div class="play top plist">
-    <div class="p3h">추천 포지션</div>
-      <div class="p3r"><span class="rk">1</span><span class="badge long">델타</span><span class="nm">앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
-      <div class="p3r"><span class="rk">2</span><span class="badge long">커브</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
-      <div class="p3r"><span class="rk">3</span><span class="badge long">커브</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 진입 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 2년 매수 · 5년 매도 · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 · 60일 z −1.27 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
     </div>
 
     <div class="play dtl">

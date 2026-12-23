@@ -207,6 +207,12 @@
   .curvebox+p{margin:8px 0 0;font-size:10px;color:var(--ink3)}
   .play.top.plist{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
   section[data-fold] .keys{margin-top:0}
+  .curvepos{grid-template-columns:1fr 1.05fr;align-items:start}
+  .curvepos .box{padding:8px 12px} .curvepos .ctable th,.curvepos .ctable td{padding:4px 8px}
+  .curvepos .play.top.plist{margin-top:0;padding:8px 14px 4px} .curvepos .p3h{margin-top:2px}
+  .cmore{margin-top:4px} .cmore summary{cursor:pointer;font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--gold);padding:4px 8px;list-style:none} .cmore summary::-webkit-details-marker{display:none}
+  .cmore .ctable{table-layout:fixed} .curvepos .box>.ctable{table-layout:fixed}
+  @media print{.cmore>*{display:block}}
   /* /v1110 */
 </style>
 
@@ -247,10 +253,10 @@
     <div class="num"><div class="k">USD/KRW</div><div class="v">1,339.3</div><div class="c f">+6.9</div></div>
   </div>
 
-  <div class="pstrip"><span class="pk">POSITIONS</span><span class="pp"><b>Front-end duration → steepener</b><i class="pn u">+15.2~17.2bp</i></span><span class="pp"><b>US 2-10 steepener</b><i class="pn u">+0.75bp</i></span><span class="pp"><b>US 2-5 steepener</b><i class="pn d">−3.90bp loss</i></span></div>
   <section>
-    <h3 class="sec-h"><span class="n">01</span> Curve Dislocations</h3>
-    <div class="curvebox"><div class="box">
+    <h3 class="sec-h"><span class="n">01</span> Curve Dislocations · Positions</h3>
+    <div class="mc curvepos">
+    <div class="box">
         <table class="ctable">
           <thead><tr><th>Curve</th><th>12-22 (bp)</th><th>DTD</th><th>z (60d)</th></tr></thead>
           <tbody>
@@ -262,7 +268,14 @@
           </tbody>
         </table>
         <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ <b>12-22 US Treasury cash yields</b> · z is a <b>60-business-day rolling</b> measure · 10-20 and 20-30 are left out<br>※ <b>2-5 0.95 (+0.35) · 2-10 16.90 (+1.00)</b> — 3.80 and 3.85bp above the 250-day lows of 12/14 (−2.85 · 13.05) · 5-10 15.95 (+0.65) · 10-30 39.85 (+1.35) · 2-5-10 15.00 (+0.30)<br>※ Outright <b>2Y 4.849 · 10Y 5.018</b> — 60-day z +1.05 / −0.12 · 60-day ranges 2Y 4.463~4.932 · 10Y 4.835~5.287 · 30Y 5.228~5.673</p>
-      </div></div>
+      </div>
+    <div class="play top plist">
+      <div class="p3h">RECOMMENDED POSITIONS</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">Duration</span><span class="nm">Front-end duration → steepener</span><span class="lvt"><b>recommended 12/1 · entry at a 2Y of 4.83~4.85 → 4.678 at the 12/15 close</b> · switched into a steepener on 12/16 · since then the 2Y +17.1bp (4.849) · 2-10 from 15.75 to 16.90 (+1.15bp) — the call paid</span><span class="pn u">+15.2~17.2bp</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">Curve</span><span class="nm">US 2-10 steepener</span><span class="lvt"><b>recommended on the morning of 12/10 · entry zone 15~16 — reference 16.15 → 16.90 at the 12/22 close (+1.00)</b> · long 2Y · short 10Y · <b>kept after going through the 3bp stop at the 12/14 close — 17.50 on 12/17 · 16.30 on 12/18 · 15.90 on 12/21 · 16.90 on 12/22</b> · cover the 10Y short if the 10Y rises above 5.10</span><span class="pn u">+0.75bp</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge long">Curve</span><span class="nm">US 2-5 steepener</span><span class="lvt"><b>recommended at the 11/25 close · entry 4.85bp (11/24 close) → 0.95bp at the 12/22 close</b> · long 2Y · short 5Y · +0.35bp on 12/22 (2Y −0.7 · 5Y −0.35) · 3.80bp above the 250-day low of −2.85 on 12/14 · 60-day z −1.27 — small size</span><span class="pn d">−3.90bp loss</span></div>
+    </div>
+    </div>
   </section>
   <section>
     <h3 class="sec-h"><span class="n">02</span> Level Bands</h3>
@@ -328,17 +341,11 @@
     </div>
   </section>
   <section data-fold="1">
-    <h3 class="sec-h"><span class="n">04</span> Positions · View</h3>
+    <h3 class="sec-h"><span class="n">04</span> Positions in Detail · View</h3>
     <div class="keys">
     <div class="keychip hot"><div class="dd">12-22 US</div><div class="ev">Mixed around unchanged as weaker equities met a jump in oil — <b>2Y 4.849 (−0.7) · 5Y 4.859 (−0.35) · 10Y 5.018 (+0.3) · 30Y 5.417 (+1.65)</b>, the front end lower and the back end higher. The December Conference Board consumer confidence index dropped to 92.2 (revised 102.4 the month before · market expected 102.0), but attacks on energy facilities and tankers in the Middle East lifted Brent 3.6% to USD 93.90 and limited the fall in yields. 2-10 at 16.90 (+1.00) · 2-5 at 0.95 (+0.35) · both closes are inside the 12/22 expected bands</div><div class="dt">Nasdaq −1.08% · S&amp;P 500 −0.42%</div></div>
     <div class="keychip hot"><div class="dd">View</div><div class="ev"><b>The 2-10 steepener at 16.90 is 0.75bp above the 16.15 reference — back in profit after one session · it went through its 3bp stop at the 12/14 close, was kept, and closed 15.75 on 12/15, 19.50 on 12/16, 17.50 on 12/17, 16.30 on 12/18, 15.90 on 12/21 and 16.90 on 12/22 · the call is that holding current levels means steepening.</b> The front-end duration position (long 2Y · entry 4.83~4.85) was switched into a steepener on 12/16 — +15.2~17.2bp at the 12/15 close of 4.678; since the switch the 2Y is +17.1bp and 2-10 +1.15bp. The 2-5 steepener is at 0.95 (−3.90bp). <b>New York Fed RMPs resumed (USD 10bn from 12/14 to 1/14 · USD 22.4bn with reinvestments) — the call is that this matters</b></div><div class="dt">today 2Y 4.788~4.905 · 10Y 4.955~5.115</div></div>
     <div class="keychip"><div class="dd">Markets</div><div class="ev">Nasdaq 24,746.0 (−1.08%) · S&amp;P 500 7,318.1 (−0.42%) · Dow 49,781.2 (−0.04%) · WTI 84.34 (+3.27%) · Bitcoin 48,806 (+8.36%) · dollar index 106.13 (−0.03%) · USD/KRW 1,339.3 (+6.9 · 1,336.9 in the night session) · Bund 10Y 3.255 (+3.2) · gilt 10Y 5.043 (+1.1) · ACGB 10Y 4.819 (+2.3) · JGB 10Y 2.715 (+1.4) · <b>KR10−US10 −136.7</b></div><div class="dt">today 22:30 KST US Q3 GDP (third) · November core PCE</div></div>
-    </div>
-    <div class="play top plist">
-    <div class="p3h">RECOMMENDED POSITIONS</div>
-      <div class="p3r"><span class="rk">1</span><span class="badge long">Duration</span><span class="nm">Front-end duration → steepener</span><span class="lvt"><b>recommended 12/1 · entry at a 2Y of 4.83~4.85 → 4.678 at the 12/15 close</b> · switched into a steepener on 12/16 · since then the 2Y +17.1bp (4.849) · 2-10 from 15.75 to 16.90 (+1.15bp) — the call paid</span><span class="pn u">+15.2~17.2bp</span></div>
-      <div class="p3r"><span class="rk">2</span><span class="badge long">Curve</span><span class="nm">US 2-10 steepener</span><span class="lvt"><b>recommended on the morning of 12/10 · entry zone 15~16 — reference 16.15 → 16.90 at the 12/22 close (+1.00)</b> · long 2Y · short 10Y · <b>kept after going through the 3bp stop at the 12/14 close — 17.50 on 12/17 · 16.30 on 12/18 · 15.90 on 12/21 · 16.90 on 12/22</b> · cover the 10Y short if the 10Y rises above 5.10</span><span class="pn u">+0.75bp</span></div>
-      <div class="p3r"><span class="rk">3</span><span class="badge long">Curve</span><span class="nm">US 2-5 steepener</span><span class="lvt"><b>recommended at the 11/25 close · entry 4.85bp (11/24 close) → 0.95bp at the 12/22 close</b> · long 2Y · short 5Y · +0.35bp on 12/22 (2Y −0.7 · 5Y −0.35) · 3.80bp above the 250-day low of −2.85 on 12/14 · 60-day z −1.27 — small size</span><span class="pn d">−3.90bp loss</span></div>
     </div>
 
     <div class="play dtl">
