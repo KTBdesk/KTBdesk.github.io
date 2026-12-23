@@ -197,6 +197,16 @@
   .lr .ld{font-weight:800;color:var(--up)}
   .lr.near{background:var(--flat-bg);border-radius:5px;padding-left:6px;padding-right:6px;border-bottom-color:transparent}
   .lr.near .ld{color:var(--gold)}
+  /* relayout 1223 */
+  .pstrip{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:10px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+  .pstrip .pk{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold);margin-right:2px}
+  .pstrip .pp{display:inline-flex;gap:7px;align-items:baseline;padding:2px 9px;border:1px solid var(--line2);border-radius:999px;font-size:12px}
+  .pstrip .pp b{font-weight:700} .pstrip .pp i{font-style:normal;font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--ink2)}
+  .pstrip .pp i.u{color:var(--up)} .pstrip .pp i.d{color:var(--down)}
+  .curvebox .box{padding:8px 12px} .curvebox .ctable th,.curvebox .ctable td{padding:4px 8px}
+  .curvebox+p{margin:8px 0 0;font-size:10px;color:var(--ink3)}
+  .play.top.plist{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
+  section[data-fold] .keys{margin-top:0}
   /* /v1110 */
 </style>
 
@@ -222,10 +232,6 @@
       <div class="rg"><span class="rk2">미 2Y 예상 밴드</span><span class="rv"><b class="lo">4.788</b><i>~</i><b class="hi">4.905</b></span><span class="rs">12/22 종가 4.849 · 60일 평균 4.747</span></div>
       <div class="rg"><span class="rk2">미 10Y 예상 밴드</span><span class="rv"><b class="lo">4.955</b><i>~</i><b class="hi">5.115</b></span><span class="rs">12/22 종가 5.018 · 60일 평균 5.034</span></div>
     </div>
-    <div class="p3h">추천 포지션</div>
-      <div class="p3r"><span class="rk">1</span><span class="badge long">델타</span><span class="nm">앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
-      <div class="p3r"><span class="rk">2</span><span class="badge long">커브</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
-      <div class="p3r"><span class="rk">3</span><span class="badge long">커브</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 진입 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 2년 매수 · 5년 매도 · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 · 60일 z −1.27 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
   </section>
 
   <div class="nums">
@@ -241,14 +247,25 @@
     <div class="num"><div class="k">원달러</div><div class="v">1,339.3</div><div class="c f">+6.9</div></div>
   </div>
 
-  <div class="keys">
-    <div class="keychip hot"><div class="dd">12-22 미국</div><div class="ev">증시 약세와 유가 급등이 맞서 보합권 혼조 — <b>2년 4.849(−0.7) · 5년 4.859(−0.35) · 10년 5.018(+0.3) · 30년 5.417(+1.65)</b>, 앞쪽은 내리고 뒤쪽은 올랐다. 12월 컨퍼런스보드 소비자신뢰지수가 92.2(전월 수정치 102.4 · 시장 예상 102.0)로 급락했으나, 중동 지역 에너지 시설 · 유조선 피격으로 브렌트유가 3.6% 오른 93.90달러를 기록해 금리 하락 폭을 제한했다. 2-10 16.90(+1.00) · 2-5 0.95(+0.35) · 종가는 2Y · 10Y 모두 12/22 예상 밴드 안</div><div class="dt">나스닥 −1.08% · S&amp;P500 −0.42%</div></div>
-    <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>2-10 스티프너는 16.90으로 기준 16.15 대비 +0.75bp — 하루 만에 이익 구간으로 돌아왔다 · 12/14 종가에 손절(3bp) 기준에 닿았지만 유지했고 12/15 15.75 · 12/16 19.50 · 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90 · 지금 레벨을 지키면 스팁이라는 판단.</b> 앞쪽 델타(2년 매수 · 진입 4.83~4.85)는 12/16 스팁으로 전환 — 12/15 종가 4.678 기준 +15.2~17.2bp, 전환 뒤 2년 +17.1bp · 2-10 +1.15bp. 2-5 스티프너는 0.95(−3.90bp). <b>뉴욕 연은 RMP 재개(12/14~1/14 100억 달러 · 재투자 포함 224억 달러) — 임팩트 있는 재료로 판단</b></div><div class="dt">오늘 2Y 4.788~4.905 · 10Y 4.955~5.115</div></div>
-    <div class="keychip"><div class="dd">시장</div><div class="ev">나스닥 24,746.0(−1.08%) · S&amp;P500 7,318.1(−0.42%) · 다우 49,781.2(−0.04%) · WTI 84.34(+3.27%) · 비트코인 48,806(+8.36%) · 달러인덱스 106.13(−0.03%) · 원달러 1,339.3(+6.9 · 야간 1,336.9) · 독일 10년 3.255(+3.2) · 영국 10년 5.043(+1.1) · 호주 10년 4.819(+2.3) · 일본 10년 2.715(+1.4) · <b>KR10−US10 −136.7</b></div><div class="dt">오늘 22:30 미 3분기 GDP(3차) · 11월 근원 PCE</div></div>
-  </div>
-
+  <div class="pstrip"><span class="pk">포지션</span><span class="pp"><b>앞쪽 델타 → 스팁 전환</b><i class="pn u">+15.2~17.2bp</i></span><span class="pp"><b>미 2-10 스티프너</b><i class="pn u">+0.75bp</i></span><span class="pp"><b>미 2-5 스티프너</b><i class="pn d">−3.90bp 손실</i></span></div>
   <section>
-    <h3 class="sec-h"><span class="n">01</span> 레벨 밴드</h3>
+    <h3 class="sec-h"><span class="n">01</span> 커브 괴리</h3>
+    <div class="curvebox"><div class="box">
+        <table class="ctable">
+          <thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead>
+          <tbody>
+            <tr><td>10-30</td><td>39.9</td><td class="hot">+1.4</td><td class="zbar">+1.32σ</td></tr>
+            <tr><td>2-5</td><td>0.9</td><td class="hot">+0.3</td><td class="zbar">−1.27σ</td></tr>
+            <tr><td>2-10</td><td>16.9</td><td class="hot">+1.0</td><td class="zbar">−1.26σ</td></tr>
+            <tr><td>2-5-10 버터</td><td>15.0</td><td class="hot">+0.3</td><td class="zbar">+1.20σ</td></tr>
+            <tr><td>5-10</td><td>15.9</td><td class="hot">+0.7</td><td class="zbar">−1.03σ</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ <b>12-22 미국 국채 현물 금리</b> 기준 · z는 <b>60영업일 롤링</b> · 10-20 · 20-30은 제외<br>※ <b>2-5 0.95(+0.35) · 2-10 16.90(+1.00)</b> — 12/14의 250일 최저(−2.85 · 13.05)보다 3.80 · 3.85bp 위 · 5-10 15.95(+0.65) · 10-30 39.85(+1.35) · 2-5-10 15.00(+0.30)<br>※ 절대 레벨 <b>2년 4.849 · 10년 5.018</b> — 60일 z +1.05 / −0.12 · 60일 레인지 2Y 4.463~4.932 · 10Y 4.835~5.287 · 30Y 5.228~5.673</p>
+      </div></div>
+  </section>
+  <section>
+    <h3 class="sec-h"><span class="n">02</span> 레벨 밴드</h3>
     <div class="cards">
 
       <div class="card">
@@ -299,9 +316,8 @@
     </div>
     <p style="margin:10px 0 0;font-size:11px;color:var(--ink3)">※ 데일리 예상 밴드는 담당자 제시값(2Y 4.788~4.905 · 10Y 4.955~5.115). dot은 <b>12-22 종가</b>.</p>
   </section>
-
-  <section>
-    <h3 class="sec-h"><span class="n">02</span> 다가오는 일정</h3>
+  <section data-fold="1">
+    <h3 class="sec-h"><span class="n">03</span> 다가오는 일정</h3>
     <div class="cal">
       <div class="row"><span class="cd">12/14</span><span class="cw">월</span><span class="pill rate">연은</span><span class="ev"><b>뉴욕 연은 RMP 재개 — 12/14~1/14 지급준비금 관리 목적 국채 매입 100억 달러</b> <span class="cw">만기 원금 재투자 124억 달러를 더해 224억 달러 매입 · 목적은 충분한 지급준비금 유지 · 이후 규모는 정해진 경로 없이 지급준비금 전망과 단기자금시장 여건에 따라 매월 조정</span></span></div>
       <div class="row"><span class="cd">12/17</span><span class="cw">목</span><span class="pill cpi">결과</span><span class="ev"><b>주간 신규 실업보험 청구 18.1만 건 — 1969년 이후 최저</b> <span class="cw">일부 지역 전산 장애로 청구 지연 가능성 · 나스닥 +4.14% · 당일 2년 +10.6 · 10년 +8.6 · 30년 +6.4bp</span></span></div>
@@ -311,9 +327,20 @@
       <div class="row today"><span class="cd">12/23</span><span class="cw">수</span><span class="pill cpi">지표</span><span class="ev"><b>미 3분기 GDP 성장률(3차) · 11월 근원 PCE 물가 — 22:30</b> <span class="cw">그 밖의 미 일정은 입력 자료에 없음 · 한국은 미래대응기금 공식 집행 시작</span></span></div>
     </div>
   </section>
+  <section data-fold="1">
+    <h3 class="sec-h"><span class="n">04</span> 추천 포지션 · 뷰</h3>
+    <div class="keys">
+    <div class="keychip hot"><div class="dd">12-22 미국</div><div class="ev">증시 약세와 유가 급등이 맞서 보합권 혼조 — <b>2년 4.849(−0.7) · 5년 4.859(−0.35) · 10년 5.018(+0.3) · 30년 5.417(+1.65)</b>, 앞쪽은 내리고 뒤쪽은 올랐다. 12월 컨퍼런스보드 소비자신뢰지수가 92.2(전월 수정치 102.4 · 시장 예상 102.0)로 급락했으나, 중동 지역 에너지 시설 · 유조선 피격으로 브렌트유가 3.6% 오른 93.90달러를 기록해 금리 하락 폭을 제한했다. 2-10 16.90(+1.00) · 2-5 0.95(+0.35) · 종가는 2Y · 10Y 모두 12/22 예상 밴드 안</div><div class="dt">나스닥 −1.08% · S&amp;P500 −0.42%</div></div>
+    <div class="keychip hot"><div class="dd">뷰</div><div class="ev"><b>2-10 스티프너는 16.90으로 기준 16.15 대비 +0.75bp — 하루 만에 이익 구간으로 돌아왔다 · 12/14 종가에 손절(3bp) 기준에 닿았지만 유지했고 12/15 15.75 · 12/16 19.50 · 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90 · 지금 레벨을 지키면 스팁이라는 판단.</b> 앞쪽 델타(2년 매수 · 진입 4.83~4.85)는 12/16 스팁으로 전환 — 12/15 종가 4.678 기준 +15.2~17.2bp, 전환 뒤 2년 +17.1bp · 2-10 +1.15bp. 2-5 스티프너는 0.95(−3.90bp). <b>뉴욕 연은 RMP 재개(12/14~1/14 100억 달러 · 재투자 포함 224억 달러) — 임팩트 있는 재료로 판단</b></div><div class="dt">오늘 2Y 4.788~4.905 · 10Y 4.955~5.115</div></div>
+    <div class="keychip"><div class="dd">시장</div><div class="ev">나스닥 24,746.0(−1.08%) · S&amp;P500 7,318.1(−0.42%) · 다우 49,781.2(−0.04%) · WTI 84.34(+3.27%) · 비트코인 48,806(+8.36%) · 달러인덱스 106.13(−0.03%) · 원달러 1,339.3(+6.9 · 야간 1,336.9) · 독일 10년 3.255(+3.2) · 영국 10년 5.043(+1.1) · 호주 10년 4.819(+2.3) · 일본 10년 2.715(+1.4) · <b>KR10−US10 −136.7</b></div><div class="dt">오늘 22:30 미 3분기 GDP(3차) · 11월 근원 PCE</div></div>
+    </div>
+    <div class="play top plist">
+    <div class="p3h">추천 포지션</div>
+      <div class="p3r"><span class="rk">1</span><span class="badge long">델타</span><span class="nm">앞쪽 델타 → 스팁 전환</span><span class="lvt"><b>12/1 추천 · 진입 2년 4.83~4.85 → 12/15 종가 4.678</b> · 12/16 스팁으로 전환 · 전환 뒤 2년 +17.1bp(4.849) · 2-10 15.75 → 16.90(+1.15bp) — 적중</span><span class="pn u">+15.2~17.2bp</span></div>
+      <div class="p3r"><span class="rk">2</span><span class="badge long">커브</span><span class="nm">미 2-10 스티프너</span><span class="lvt"><b>12/10 아침 추천 · 진입 구간 15~16 — 기준 16.15 → 12/22 종가 16.90(+1.00)</b> · 2년 매수 · 10년 매도 · <b>12/14 종가에 손절(3bp) 기준 도달 뒤 유지 — 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90</b> · 10년 5.10 상회 시 10년 매도분 환매</span><span class="pn u">+0.75bp</span></div>
+      <div class="p3r"><span class="rk">3</span><span class="badge long">커브</span><span class="nm">미 2-5 스티프너</span><span class="lvt"><b>11/25 마감 추천 · 진입 4.85bp(11/24 종가) → 12/22 종가 0.95bp</b> · 2년 매수 · 5년 매도 · 12/22 +0.35bp(2년 −0.7 · 5년 −0.35) · 12/14 250일 최저(−2.85)보다 3.80bp 위 · 60일 z −1.27 — 작게</span><span class="pn d">−3.90bp 손실</span></div>
+    </div>
 
-  <section>
-    <h3 class="sec-h"><span class="n">03</span> 추천 포지션 상세</h3>
     <div class="play dtl">
       <div class="ply">
         <div class="rk">1</div>
@@ -346,30 +373,14 @@
       <div class="dont"><span class="dk">하지 않는다</span><span class="dx">요건 미달 커브 포지션(5-10 · 10-30)</span></div>
     </div>
     <p style="margin:8px 0 0;font-size:11px;color:var(--ink3)">※ 커브 · 선물 · 금리 레벨의 괴리가 크거나 추세가 나온 포지션만 적는다. 요건 미달 — 5-10 15.95(z −1.03) · 10-30 39.85(z +1.32).</p>
-  </section>
-
-  <section>
-    <h3 class="sec-h"><span class="n">04</span> 매크로 현안 &amp; 커브 괴리</h3>
-    <div class="mc">
-      <div class="box">
+    </section>
+  <section data-fold="1">
+    <h3 class="sec-h"><span class="n">05</span> 매크로 현안</h3>
+    <div class="box">
         <p><b>12/22 — 증시 약세와 유가 급등이 맞서 보합권 혼조, 앞쪽은 내리고 뒤쪽은 올라 2-10은 16.90으로 1.00bp 확대.</b> 종가 <b>2Y 4.849 · 5Y 4.859 · 10Y 5.018 · 30Y 5.417</b> — 2년 −0.7bp · 5년 −0.35bp · 10년 +0.3bp · 20년 +1.55bp · 30년 +1.65bp. 12월 컨퍼런스보드 소비자신뢰지수는 전월 수정치 102.4에서 92.2로 급락해 시장 예상 102.0을 크게 밑돌았고, 고용이 충분하다는 응답은 30.1%에서 26.3%로 줄고 일자리를 구하기 어렵다는 응답은 17.9%에서 20.4%로 늘었다. 반면 중동 지역 에너지 시설과 유조선 피격으로 브렌트유가 3.6% 오른 93.90달러를 기록해 경기 둔화에 따른 금리 하락 폭을 제한했다. 미 재무부는 10~20년 구간 국채 60억 달러를 최대 한도로 바이백했다. 2-5 0.95(+0.35) · 2-10 16.90(+1.00) · 5-10 15.95(+0.65) · 10-30 39.85(+1.35). → 2년은 60일 평균(4.747) 위 10.2bp로 60일 최고(4.932)에 8.3bp 차이, 10년은 평균(5.034) 아래 1.6bp — 종가는 2Y · 10Y 모두 12/22 예상 밴드(4.80~4.893 · 4.9689~5.07) 안에서 끝났다.</p>
         <p><b>시장 — 나스닥 −1.08% · S&amp;P500 −0.42% · 다우 −0.04%, WTI +3.27%.</b> 비트코인 48,806(+8.36%) · WTI 84.34 · 달러인덱스 106.13(−0.03%) · 원달러 1,339.3(+6.9), 야간 1,336.9 · 독일 10년 3.255(+3.2) · 영국 10년 5.043(+1.1) · 호주 10년 4.819(+2.3) · 일본 10년 2.715(+1.4). 한국은 12/22 코스피 −2.21% 속에 국고 3년 −4.7bp · 10년 −1.6bp · 30년 −3.2bp로 강세였고, KR10−US10은 −136.7(−1.9)로 250일 최저(직전 −135.5)를 새로 썼다. 오늘 22:30 미 3분기 GDP 성장률(3차)과 11월 근원 PCE 물가가 나온다.</p>
         <p><b>뷰 — 기존 뷰 유지: 금리가 오르면 뒤쪽이 취약 · 2-10 스티프너 유지.</b> 2-10은 16.90(+1.00)으로 기준 16.15 대비 +0.75bp — 12/14 종가(13.05)에 손절 기준 3bp에 닿았지만 유지했고(지금 레벨을 지키면 스팁이라는 판단) 12/15 15.75 · 12/16 19.50 · 12/17 17.50 · 12/18 16.30 · 12/21 15.90 · 12/22 16.90으로 하루 만에 이익 구간으로 돌아왔다 · 10년 5.10 상회 시 10년 매도분 환매 — 10년은 5.018로 환매 레벨까지 8.2bp. 인상 사이클에서는 커브가 역전까지 갈 수 있다는 리스크는 그대로이고, 2-5는 0.95(진입 4.85 대비 −3.90bp). 앞쪽 델타(진입 2년 4.83~4.85)는 12/16 스팁으로 전환 — 12/15 종가 4.678 기준 +15.2~17.2bp, 전환 뒤 2년은 12/16 +3.2bp · 12/17 +10.6bp · 12/18 −0.2bp · 12/21 +4.3bp · 12/22 −0.7bp로 4.849 · 2-10은 15.75 → 16.90(+1.15bp). 12/3 대비로는 2년 −2.9 · 10년 −7.3bp. 뉴욕 연은 RMP(지급준비금 관리 목적 국채 매입) 재개(12/14~1/14 100억 달러 · 재투자 포함 224억 달러)는 임팩트 있는 재료로 판단. 2-5-10은 15.00(+0.30) — 12/14의 60일 최고(18.75) 아래 3.75bp. → <b>오늘 예상 밴드 2Y 4.788~4.905 · 10Y 4.955~5.115.</b></p>
       </div>
-      <div class="box">
-        <table class="ctable">
-          <thead><tr><th>커브</th><th>12-22(bp)</th><th>전일 대비</th><th>z(60d)</th></tr></thead>
-          <tbody>
-            <tr><td>10-30</td><td>39.9</td><td class="hot">+1.4</td><td class="zbar">+1.32σ</td></tr>
-            <tr><td>2-5</td><td>0.9</td><td class="hot">+0.3</td><td class="zbar">−1.27σ</td></tr>
-            <tr><td>2-10</td><td>16.9</td><td class="hot">+1.0</td><td class="zbar">−1.26σ</td></tr>
-            <tr><td>2-5-10 버터</td><td>15.0</td><td class="hot">+0.3</td><td class="zbar">+1.20σ</td></tr>
-            <tr><td>5-10</td><td>15.9</td><td class="hot">+0.7</td><td class="zbar">−1.03σ</td></tr>
-          </tbody>
-        </table>
-        <p style="margin:8px 0 0;font-size:10px;color:var(--ink3)">※ <b>12-22 미국 국채 현물 금리</b> 기준 · z는 <b>60영업일 롤링</b> · 10-20 · 20-30은 제외<br>※ <b>2-5 0.95(+0.35) · 2-10 16.90(+1.00)</b> — 12/14의 250일 최저(−2.85 · 13.05)보다 3.80 · 3.85bp 위 · 5-10 15.95(+0.65) · 10-30 39.85(+1.35) · 2-5-10 15.00(+0.30)<br>※ 절대 레벨 <b>2년 4.849 · 10년 5.018</b> — 60일 z +1.05 / −0.12 · 60일 레인지 2Y 4.463~4.932 · 10Y 4.835~5.287 · 30Y 5.228~5.673</p>
-      </div>
-    </div>
   </section>
 
 </div>
@@ -399,7 +410,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('section'),function(sec){
     if(sec.closest&&sec.closest('aside'))return;
     var h=sec.querySelector(':scope>.sec-h'),n=h&&h.querySelector('.n');
-    if(!n||parseInt(n.textContent,10)<3)return;
+    if(!n||!sec.hasAttribute('data-fold'))return;
     sec.classList.add('fold','closed');
     var t=document.createElement('span');t.className='fold-t';h.appendChild(t);
     h.setAttribute('role','button');h.tabIndex=0;
